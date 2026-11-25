@@ -321,6 +321,27 @@ export const RUSSIAN_TRANSLATIONS = Object.freeze({
     "RenderPilot автоматически устанавливает только 32-битный аддон. Для ветки x86-64 необходимо вручную установить renodx-sourceengine.addon64 и прокси-DLL DXVK.",
   "On first launch, the main menu may flicker before a save file is created.":
     "При первом запуске главное меню может мерцать до создания файла сохранения.",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "Скачайте аддон с GitHub, затем установите загруженный файл.",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "Некоторые пользователи сообщали о блокировке аккаунта при использовании этого мода, однако связь с RenoDX не подтверждена.",
+  "This game does not make use of HDR.": "Эта игра не задействует возможности HDR.",
+  "The image may appear relatively dim.": "Изображение может выглядеть довольно тусклым.",
+  "The RenoDX mod does not work with this game.": "Мод RenoDX не работает с этой игрой.",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "Нестандартный рендеринг препятствует работе мода RenoDX.",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "Выходные значения HDR ограничены, что снижает эффективность RenoDX.",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "Включите DirectX 11 в настройках лаунчера игры.",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot устанавливает только HDR-аддон (renodx-batmanac.addon32). Опциональный вспомогательный файл DLAA/FSR (renodx-batmanac-dlaa-host64.exe) и внешние DLL-библиотеки апскейлеров необходимо установить вручную из релиза на GitHub.",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "Во время использования этого мода избегайте сетевого режима из-за риска блокировки аккаунта.",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "Загрузитесь непосредственно в игровой процесс, чтобы переключение нативного HDR вступило в силу.",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "Интерфейс и некоторые графические эффекты вызывают ошибки тонального отображения; данная конфигурация прошла ограниченное тестирование.",
 });
 
 export const GERMAN_TRANSLATIONS = Object.freeze({
@@ -642,6 +663,28 @@ export const GERMAN_TRANSLATIONS = Object.freeze({
     "RenderPilot installiert automatisch nur das 32-Bit-Add-on. Der x86-64-Zweig erfordert die manuelle Installation von renodx-sourceengine.addon64 und einer DXVK-Proxy-DLL.",
   "On first launch, the main menu may flicker before a save file is created.":
     "Beim ersten Start kann das Hauptmenü flackern, bevor eine Speicherdatei erstellt wird.",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "Lade das Add-on von GitHub herunter und installiere die heruntergeladene Datei.",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "Einige Nutzer haben Kontosperrungen bei Verwendung dieser Mod gemeldet; ob RenoDX die Ursache war, ist jedoch unbestätigt.",
+  "This game does not make use of HDR.": "Dieses Spiel nutzt HDR nicht aus.",
+  "The image may appear relatively dim.": "Das Bild kann relativ dunkel wirken.",
+  "The RenoDX mod does not work with this game.":
+    "Die RenoDX-Mod funktioniert mit diesem Spiel nicht.",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "Benutzerdefiniertes Rendering verhindert die Funktion der RenoDX-Mod.",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "Die HDR-Ausgabe wird begrenzt, was die Wirkung von RenoDX einschränkt.",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "Aktiviere DirectX 11 in den Launcher-Einstellungen des Spiels.",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot installiert nur das HDR-Add-on (renodx-batmanac.addon32). Die optionale DLAA/FSR-Hilfsdatei (renodx-batmanac-dlaa-host64.exe) sowie externe Upscaler-DLLs müssen manuell aus dem GitHub-Release installiert werden.",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "Vermeide den Mehrspielermodus bei Verwendung dieser Mod aufgrund eines möglichen Kontobanns.",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "Lade eine Spielsitzung, damit die Umschaltung von nativem HDR wirksam wird.",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "Die Benutzeroberfläche und einige Grafikeffekte verursachen Tonemapping-Probleme; diese Konfiguration wurde nur begrenzt getestet.",
 });
 
 export const FRENCH_TRANSLATIONS = Object.freeze({
@@ -961,6 +1004,28 @@ export const FRENCH_TRANSLATIONS = Object.freeze({
     "RenderPilot installe automatiquement uniquement l'extension 32 bits. La branche x86-64 nécessite l'installation manuelle de renodx-sourceengine.addon64 et d'une DLL proxy DXVK.",
   "On first launch, the main menu may flicker before a save file is created.":
     "Au premier lancement, le menu principal peut scintiller avant la création d'un fichier de sauvegarde.",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "Téléchargez l'extension sur GitHub, puis installez le fichier téléchargé.",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "Certains utilisateurs ont signalé des bannissements de compte en utilisant ce mod, sans qu'il soit confirmé si RenoDX en est la cause.",
+  "This game does not make use of HDR.": "Ce jeu n'exploite pas le HDR.",
+  "The image may appear relatively dim.": "L'image peut paraître relativement sombre.",
+  "The RenoDX mod does not work with this game.":
+    "Le mod RenoDX ne fonctionne pas avec ce jeu.",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "Un rendu personnalisé empêche le mod RenoDX de fonctionner.",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "La sortie HDR est écrêtée, ce qui limite l'efficacité de RenoDX.",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "Activez DirectX 11 dans les paramètres du lanceur du jeu.",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot installe uniquement l'extension HDR (renodx-batmanac.addon32). L'exécutable auxiliaire DLAA/FSR facultatif (renodx-batmanac-dlaa-host64.exe) et les DLL d'upscaling externes doivent être installés manuellement depuis la release GitHub.",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "Évitez le mode multijoueur lorsque vous utilisez ce mod en raison d'un risque de bannissement de compte.",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "Chargez une partie pour que l'activation du HDR natif prenne effet.",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "L'interface et certains effets graphiques provoquent des problèmes de mappage des tons ; cette configuration n'a été testée que de manière limitée.",
 });
 
 export const SPANISH_TRANSLATIONS = Object.freeze({
@@ -1283,6 +1348,28 @@ export const SPANISH_TRANSLATIONS = Object.freeze({
     "RenderPilot solo instala automáticamente el complemento de 32 bits. La rama x86-64 requiere la instalación manual de renodx-sourceengine.addon64 y una DLL proxy de DXVK.",
   "On first launch, the main menu may flicker before a save file is created.":
     "Al iniciar el juego por primera vez, el menú principal puede parpadear antes de que se cree un archivo de guardado.",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "Obtén el complemento desde GitHub e instala el archivo descargado.",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "Algunos usuarios han informado bloqueos de cuenta al usar este mod, aunque no está confirmado si RenoDX fue la causa.",
+  "This game does not make use of HDR.": "Este juego no aprovecha el HDR.",
+  "The image may appear relatively dim.": "La imagen puede verse relativamente tenue.",
+  "The RenoDX mod does not work with this game.":
+    "El mod RenoDX no funciona con este juego.",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "El renderizado personalizado impide que el mod RenoDX funcione.",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "La salida HDR está limitada, lo que reduce la eficacia de RenoDX.",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "Activa DirectX 11 en la configuración del lanzador del juego.",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot solo instala el complemento HDR (renodx-batmanac.addon32). El ejecutable auxiliar opcional de DLAA/FSR (renodx-batmanac-dlaa-host64.exe) y las DLL externas de reescalado deben instalarse manualmente desde la versión de GitHub.",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "Evita el modo multijugador mientras usas este mod debido al posible riesgo de bloqueo de cuenta.",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "Carga una partida para que el cambio de HDR nativo surta efecto.",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "La interfaz y algunos efectos gráficos provocan problemas de mapeo tonal; esta configuración tiene pruebas limitadas.",
 });
 
 export const JAPANESE_TRANSLATIONS = Object.freeze({
@@ -1607,6 +1694,28 @@ export const JAPANESE_TRANSLATIONS = Object.freeze({
     "RenderPilot が自動インストールするのは 32 ビット版アドオンのみです。x86-64 ブランチでは renodx-sourceengine.addon64 と DXVK プロキシ DLL の手動インストールが必要です。",
   "On first launch, the main menu may flicker before a save file is created.":
     "初回起動時、セーブファイル作成前にメインメニューがちらつく場合があります。",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "GitHub からアドオンを入手し、ダウンロードしたファイルをインストールしてください。",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "この Mod の使用中にアカウント停止（BAN）が報告された例がありますが、RenoDX が原因かどうかは確認されていません。",
+  "This game does not make use of HDR.": "このゲームでは HDR が活かされません。",
+  "The image may appear relatively dim.": "画面が比較的暗く見える場合があります。",
+  "The RenoDX mod does not work with this game.":
+    "RenoDX Mod はこのゲームでは動作しません。",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "カスタムレンダリングのため RenoDX Mod は動作しません。",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "HDR 出力がクランプされているため、RenoDX の効果が制限されます。",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "ゲームのランチャー設定で DirectX 11 を有効にしてください。",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot は HDR アドオン（renodx-batmanac.addon32）のみをインストールします。任意の DLAA/FSR 補助実行ファイル（renodx-batmanac-dlaa-host64.exe）および外部アップスケーラー DLL は GitHub リリースから手動でインストールする必要があります。",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "アカウント停止（BAN）の可能性があるため、この Mod の使用中はマルチプレイヤーの利用を避けてください。",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "ネイティブ HDR の切り替えを反映するには、ゲームプレイ画面まで読み込んでください。",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "UI や一部のグラフィック効果によってトーンマッピングの問題が発生します。この構成の検証は限定的です。",
 });
 
 export const BRAZILIAN_PORTUGUESE_TRANSLATIONS = Object.freeze({
@@ -1928,6 +2037,28 @@ export const BRAZILIAN_PORTUGUESE_TRANSLATIONS = Object.freeze({
     "O RenderPilot instala automaticamente apenas o complemento de 32 bits. A ramificação x86-64 requer a instalação manual do renodx-sourceengine.addon64 e de uma DLL proxy do DXVK.",
   "On first launch, the main menu may flicker before a save file is created.":
     "Na primeira inicialização, o menu principal pode piscar antes da criação de um arquivo de salvamento.",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "Obtenha o complemento no GitHub e instale o arquivo baixado.",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "Alguns usuários relataram banimentos de conta ao usar este mod, embora não esteja confirmado se o RenoDX foi a causa.",
+  "This game does not make use of HDR.": "Este jogo não faz uso de HDR.",
+  "The image may appear relatively dim.": "A imagem pode parecer relativamente escura.",
+  "The RenoDX mod does not work with this game.":
+    "O mod RenoDX não funciona com este jogo.",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "A renderização personalizada impede o funcionamento do mod RenoDX.",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "A saída HDR é limitada, o que reduz a eficácia do RenoDX.",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "Ative o DirectX 11 nas configurações do inicializador do jogo.",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "O RenderPilot instala apenas o complemento HDR (renodx-batmanac.addon32). O executável auxiliar opcional de DLAA/FSR (renodx-batmanac-dlaa-host64.exe) e as DLLs externas de upscaling devem ser instalados manualmente a partir do lançamento no GitHub.",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "Evite o modo multijogador ao usar este mod devido ao risco de banimento da conta.",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "Carregue uma partida para que a alternância do HDR nativo entre em vigor.",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "A interface e alguns efeitos gráficos causam problemas de mapeamento de tons; esta configuração passou por testes limitados.",
 });
 
 export const SIMPLIFIED_CHINESE_TRANSLATIONS = Object.freeze({
@@ -2216,6 +2347,27 @@ export const SIMPLIFIED_CHINESE_TRANSLATIONS = Object.freeze({
     "RenderPilot 仅会自动安装 32 位插件。x86-64 分支需要手动安装 renodx-sourceengine.addon64 和 DXVK 代理 DLL。",
   "On first launch, the main menu may flicker before a save file is created.":
     "首次启动时，创建存档前主菜单可能会闪烁。",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "请从 GitHub 获取该插件，然后安装下载的文件。",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "部分用户报告在使用此 Mod 期间账号遭到封禁，但是否由 RenoDX 引起尚未证实。",
+  "This game does not make use of HDR.": "此游戏并未真正利用 HDR 效果。",
+  "The image may appear relatively dim.": "画面整体可能会显得偏暗。",
+  "The RenoDX mod does not work with this game.": "RenoDX Mod 无法在此游戏中运行。",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "非标准自定义渲染导致 RenoDX Mod 无法正常运行。",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "HDR 输出受限，从而削弱了 RenoDX 的效果。",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "在游戏的启动器设置中启用 DirectX 11。",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot 仅安装 HDR 插件（renodx-batmanac.addon32）。可选的 DLAA/FSR 辅助可执行文件（renodx-batmanac-dlaa-host64.exe）及外部超分 DLL 需从 GitHub 发布页手动安装。",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "由于存在账号被封禁的风险，使用此 Mod 时请避免进入多人模式。",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "请载入游戏画面，以使原生 HDR 开关生效。",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "UI 界面和部分画面特效会导致色调映射问题；此配置仅经过有限测试。",
 });
 
 export const TRADITIONAL_CHINESE_TRANSLATIONS = Object.freeze({
@@ -2504,4 +2656,25 @@ export const TRADITIONAL_CHINESE_TRANSLATIONS = Object.freeze({
     "RenderPilot 僅會自動安裝 32 位元外掛程式。x86-64 分支需要手動安裝 renodx-sourceengine.addon64 和 DXVK 代理 DLL。",
   "On first launch, the main menu may flicker before a save file is created.":
     "首次啟動時，建立存檔前主選單可能會閃爍。",
+  "Get the add-on from GitHub, then install the downloaded file.":
+    "請從 GitHub 取得該附加元件，然後安裝下載的檔案。",
+  "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.":
+    "部分使用者回報在使用此 Mod 期間帳號遭到封鎖，但是否由 RenoDX 引起尚未獲得證實。",
+  "This game does not make use of HDR.": "此遊戲並未真正利用 HDR 效果。",
+  "The image may appear relatively dim.": "畫面整體可能會顯得偏暗。",
+  "The RenoDX mod does not work with this game.": "RenoDX Mod 無法在此遊戲中運作。",
+  "Custom rendering prevents the RenoDX mod from working.":
+    "非標準自訂渲染導致 RenoDX Mod 無法正常運作。",
+  "HDR output is clamped, limiting the effectiveness of RenoDX.":
+    "HDR 輸出受限，進而削弱了 RenoDX 的效果。",
+  "Enable DirectX 11 in the game's launcher settings.":
+    "在遊戲的啟動器設定中啟用 DirectX 11。",
+  "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.":
+    "RenderPilot 僅會安裝 HDR 附加元件（renodx-batmanac.addon32）。選用的 DLAA/FSR 輔助執行檔（renodx-batmanac-dlaa-host64.exe）與外部升頻 DLL 須從 GitHub 發佈頁面手動安裝。",
+  "Avoid multiplayer while using this mod due to a potential account ban.":
+    "由於存在帳號遭封鎖的風險，使用此 Mod 時請避免遊玩多人模式。",
+  "Load into gameplay for the native HDR toggle to take effect.":
+    "請載入遊戲畫面，以使原生 HDR 開關生效。",
+  "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.":
+    "UI 介面與部分畫面特效會導致色調映射問題；此設定僅經過有限測試。",
 });

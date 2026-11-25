@@ -14,6 +14,7 @@ const FALLBACKS = Object.freeze({
     "HDR output is clamped, limiting the effectiveness of RenoDX.",
   "renodx.external.discord":
     "Get the add-on from Discord, then install the downloaded file.",
+  "renodx.external.github": "Get the add-on from GitHub, then install the downloaded file.",
   "renodx.external.nexus":
     "Get the add-on from Nexus Mods, then install the downloaded file.",
   "renodx.generic.unity": "Uses the shared Unity engine profile.",

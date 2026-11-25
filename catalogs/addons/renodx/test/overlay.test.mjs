@@ -8,6 +8,17 @@ function testRegistry() {
   return createMatchRegistry({
     targets: [
       {
+        id: "other-game",
+        rules: [
+          {
+            id: "steam-2",
+            kind: "steam_appid",
+            value: "2",
+            provenance: { source: "test", locator: "test" },
+          },
+        ],
+      },
+      {
         id: "test-game",
         rules: [
           {
@@ -166,5 +177,58 @@ test("validateOverlay rejects removed fields that have no publication contract",
         () => {},
       ),
     /split\[0\]\.notes_keys.*no RenoDX publication contract/,
+  );
+});
+
+test("validateOverlay accepts X86/X64 arch overrides and rejects invalid values", () => {
+  assert.doesNotThrow(() =>
+    validateOverlay(
+      { game: { arch: "X86", game_target_ids: ["test-game"] } },
+      new Set(["game"]),
+      testRegistry(),
+      () => {},
+    ),
+  );
+  assert.throws(
+    () =>
+      validateOverlay(
+        { game: { arch: "ARM", game_target_ids: ["test-game"] } },
+        new Set(["game"]),
+        testRegistry(),
+        () => {},
+      ),
+    /\.arch must be "X86" or "X64"/,
+  );
+  assert.doesNotThrow(() =>
+    validateOverlay(
+      {
+        collection: {
+          arch: "X86",
+          split: [
+            { suffix: "one", name: "One", game_target_ids: ["test-game"] },
+            { suffix: "two", name: "Two", arch: "X64", game_target_ids: ["other-game"] },
+          ],
+        },
+      },
+      new Set(["collection"]),
+      testRegistry(),
+      () => {},
+    ),
+  );
+  assert.throws(
+    () =>
+      validateOverlay(
+        {
+          collection: {
+            split: [
+              { suffix: "one", name: "One", arch: "ARM", game_target_ids: ["test-game"] },
+            ],
+          },
+        },
+        new Set(["collection"]),
+        testRegistry(),
+        () => {},
+      ),
+    /split\[0\]\.arch must be "X86" or "X64"/,
   );
 });

@@ -2315,6 +2315,20 @@
       ]
     },
     {
+      "id": "batman-arkham-city-goty",
+      "rules": [
+        {
+          "id": "steam-200260",
+          "kind": "steam_appid",
+          "value": "200260",
+          "provenance": {
+            "source": "steam-store-search",
+            "locator": "pending:renodx:batman-arkham-city-goty"
+          }
+        }
+      ]
+    },
+    {
       "id": "batman-arkham-knight",
       "rules": [
         {
@@ -19382,6 +19396,20 @@
           "provenance": {
             "source": "renodx-match-overlay",
             "locator": "catalogs/addons/renodx/match_overlay.json#sonic-unleashed-recompiled"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sonic-x-shadow-generations",
+      "rules": [
+        {
+          "id": "steam-2513280",
+          "kind": "steam_appid",
+          "value": "2513280",
+          "provenance": {
+            "source": "steam-store-search",
+            "locator": "pending:renodx:sonic-x-shadow-generations"
           }
         }
       ]

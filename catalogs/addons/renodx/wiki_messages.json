@@ -272,6 +272,14 @@
     "note": "Mod has great HDR, but breaks some customization menus."
   },
   {
+    "source_key": "main:warframe",
+    "game_id": "warframe",
+    "title": "Warframe",
+    "section": "main",
+    "profile_source": "game",
+    "note": "Mod works perfectly, but 2 users out of over 100 have been banned from the game. (we don't know if it's because of RenoDX or not.)"
+  },
+  {
     "source_key": "main:yakuza-kiwami-1",
     "game_id": "yakuza-kiwami-1",
     "title": "Yakuza Kiwami (1)",
@@ -2365,7 +2373,7 @@
     "title": "60 Parsecs!",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time"
+    "note": "Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:7-days-to-die",
@@ -2373,7 +2381,7 @@
     "title": "7 Days to Die",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "If using basic upscaler (Dynamic Resolution or Scale), Enable Swapchain Proxy."
+    "note": "Enable Swapchain Proxy if using a basic upscaler (Dynamic Resolution or Scale)."
   },
   {
     "source_key": "unity:a-short-hike",
@@ -2381,7 +2389,7 @@
     "title": "A Short Hike",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
+    "note": "32-bit. Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:actraiser-renaissance",
@@ -2389,7 +2397,7 @@
     "title": "Actraiser Renaissance",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R8G8B8A8_TYPELESS to Any Size. Swapchain Encoding: Gamma."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:aer-memories-of-old",
@@ -2405,7 +2413,7 @@
     "title": "Aeterna Noctis",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R8G8B8A8_TYPELESS to Output ratio or Any size"
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`."
   },
   {
     "source_key": "unity:afterparty",
@@ -2413,7 +2421,7 @@
     "title": "Afterparty",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:agatha-christie-death-on-the-nile",
@@ -2421,7 +2429,7 @@
     "title": "Agatha Christie - Death on the Nile",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:agent-a-a-puzzle-in-disguise",
@@ -2429,7 +2437,7 @@
     "title": "Agent A: A puzzle in disguise",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:akiba-s-trip-hellbound-debriefed",
@@ -2437,7 +2445,7 @@
     "title": "AKIBA'S TRIP: Hellbound & Debriefed",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:all-we-need",
@@ -2445,7 +2453,7 @@
     "title": "All We Need",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:altheia-the-wrath-of-aferi",
@@ -2453,7 +2461,7 @@
     "title": "Altheia: The Wrath of Aferi",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:american-fugitive",
@@ -2461,7 +2469,7 @@
     "title": "American Fugitive",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Game's Graphics Quality setting to Medium or above."
+    "note": "Enable Swapchain Proxy. Set Graphics Quality to Medium or above in-game."
   },
   {
     "source_key": "unity:amerzone-the-explorer-s-legacy-2025",
@@ -2469,7 +2477,7 @@
     "title": "Amerzone - The Explorer's Legacy (2025)",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:among-the-sleep-enhanced-edition",
@@ -2485,7 +2493,7 @@
     "title": "Anodyne 2: Return to Dust",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Enable Swapchain Proxy, Encoding: Gamma. Both compatibility offsets +1"
+    "note": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma. Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:aragami",
@@ -2493,7 +2501,7 @@
     "title": "Aragami",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/CG not in real time (restart level to reload)"
+    "note": "Tonemap/color grading not in real time. Restart the level to refresh."
   },
   {
     "source_key": "unity:aragami-2",
@@ -2501,7 +2509,7 @@
     "title": "Aragami 2",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT."
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:arkham-horror-mother-s-embrace",
@@ -2509,7 +2517,7 @@
     "title": "Arkham Horror: Mother's Embrace",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy."
+    "note": "Upgrade `R11G11B10_FLOAT`. Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:assault-android-cactus",
@@ -2517,7 +2525,7 @@
     "title": "Assault Android Cactus+",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Enable Swapchain Proxy"
+    "note": "32-bit. Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:atlyss",
@@ -2525,7 +2533,7 @@
     "title": "ATLYSS",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:atomic-owl",
@@ -2533,7 +2541,7 @@
     "title": "Atomic Owl",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT."
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:autonauts",
@@ -2565,7 +2573,7 @@
     "title": "Ball x Pit",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:batbarian-testament-of-the-primordials",
@@ -2573,7 +2581,7 @@
     "title": "Batbarian: Testament of the Primordials",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Increase R8G8B8A8_TYPELESS Upgrade to Any Size. Enable Swapchain Proxy."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:battlestar-galactica-deadlock",
@@ -2581,7 +2589,7 @@
     "title": "Battlestar Galactica Deadlock",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:before-your-eyes",
@@ -2597,7 +2605,7 @@
     "title": "Beholder",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Increase R8G8B8A8_TYPELESS Upgrade to Any Size. Enable Swapchain Proxy, Swapchain Encoding: Gamma"
+    "note": "32-bit. Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:beholder-2",
@@ -2621,7 +2629,7 @@
     "title": "Bendy and the Ink Machine",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Tonemap/color grading not in real time"
+    "note": "Enable Swapchain Proxy. Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:bendy-secrets-of-the-machine",
@@ -2629,7 +2637,7 @@
     "title": "Bendy: Secrets of the Machine",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:besiege",
@@ -2637,7 +2645,7 @@
     "title": "Besiege",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Swapchain Encoding: Gamma."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:beyond-galaxyland",
@@ -2645,7 +2653,7 @@
     "title": "Beyond Galaxyland",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:bionic-bay",
@@ -2653,7 +2661,7 @@
     "title": "Bionic Bay",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Not entirely playable yet"
+    "note": "Not entirely playable yet."
   },
   {
     "source_key": "unity:biped",
@@ -2661,7 +2669,7 @@
     "title": "Biped",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time (Load Save Point to refresh)"
+    "note": "Tonemap/color grading not in real time. Load a save point to refresh."
   },
   {
     "source_key": "unity:blackwind",
@@ -2677,7 +2685,7 @@
     "title": "Blasphemous",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:blazblue-entropy-effect",
@@ -2685,7 +2693,7 @@
     "title": "BlazBlue Entropy Effect",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:bloody-hell",
@@ -2693,7 +2701,7 @@
     "title": "Bloody Hell",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Both compatibility offsets +1"
+    "note": "Upgrade `R11G11B10_FLOAT`. Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:bloons-td-6",
@@ -2701,7 +2709,7 @@
     "title": "Bloons TD 6",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS to Any Size."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:bo-path-of-the-teal-lotus",
@@ -2709,7 +2717,7 @@
     "title": "Bō: Path of the Teal Lotus",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:bounty-star",
@@ -2717,7 +2725,7 @@
     "title": "Bounty Star",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:breachway",
@@ -2725,7 +2733,7 @@
     "title": "Breachway",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:bubsy-4d",
@@ -2733,7 +2741,7 @@
     "title": "Bubsy 4D",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:butcher-s-creek",
@@ -2749,7 +2757,7 @@
     "title": "Bye Sweet Carole",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT."
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:cakey-s-twisted-bakery",
@@ -2757,7 +2765,7 @@
     "title": "Cakey's Twisted Bakery",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:cat-quest-iii",
@@ -2765,7 +2773,7 @@
     "title": "Cat Quest III",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Swapchain encoding: gamma"
+    "note": "32-bit. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:chainstaff",
@@ -2781,7 +2789,7 @@
     "title": "Children of Morta",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:children-of-the-sun",
@@ -2789,7 +2797,7 @@
     "title": "Children of the Sun",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:circuit-superstars",
@@ -2797,7 +2805,7 @@
     "title": "Circuit Superstars",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:cloudpunk",
@@ -2805,7 +2813,7 @@
     "title": "Cloudpunk",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:cloverpit",
@@ -2813,7 +2821,7 @@
     "title": "Cloverpit",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Use DX11 (Second launch option)"
+    "note": "Use DX11 (second launch option)."
   },
   {
     "source_key": "unity:copycat",
@@ -2821,7 +2829,7 @@
     "title": "Copycat",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS"
+    "note": "Upgrade `R10G10B10A2_TYPELESS`."
   },
   {
     "source_key": "unity:core-keeper",
@@ -2829,7 +2837,7 @@
     "title": "Core Keeper",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`"
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`."
   },
   {
     "source_key": "unity:coridden",
@@ -2837,7 +2845,7 @@
     "title": "Coridden",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:creature-kitchen",
@@ -2845,7 +2853,7 @@
     "title": "Creature Kitchen",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`"
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
   },
   {
     "source_key": "unity:ctrl-alt-ego",
@@ -2853,7 +2861,7 @@
     "title": "Ctrl Alt Ego",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:cuphead",
@@ -2861,7 +2869,7 @@
     "title": "Cuphead",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:database-detective-minor-crimes",
@@ -2869,7 +2877,7 @@
     "title": "Database Detective: Minor Crimes",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Works out of the box, but very brightness limited (peaks around 220 nits)."
+    "note": "Works out of the box, but does not make use of HDR."
   },
   {
     "source_key": "unity:dave-the-diver",
@@ -2877,7 +2885,7 @@
     "title": "DAVE THE DIVER",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:deadcore-redux-demo",
@@ -2885,7 +2893,7 @@
     "title": "DeadCore Redux Demo",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time"
+    "note": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:deep-rock-survivor",
@@ -2893,7 +2901,7 @@
     "title": "Deep Rock Survivor",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:demon-tides",
@@ -2901,7 +2909,7 @@
     "title": "Demon Tides",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT."
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:digimon-world-next-order",
@@ -2917,7 +2925,7 @@
     "title": "Dino Topia",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:dracomaton",
@@ -2925,7 +2933,7 @@
     "title": "DRACOMATON",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:dragon-quest-builders",
@@ -2933,7 +2941,7 @@
     "title": "DRAGON QUEST BUILDERS",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Bloom in-game (can be disabled in addon)"
+    "note": "Enable Bloom in-game (can be disabled in addon)."
   },
   {
     "source_key": "unity:dread-delusion",
@@ -2941,7 +2949,7 @@
     "title": "Dread Delusion",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit"
+    "note": "32-bit."
   },
   {
     "source_key": "unity:dread-templar",
@@ -2949,7 +2957,7 @@
     "title": "Dread Templar",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Works out of the box. Crashes when any settings are applied/saved but settings are saved anyways."
+    "note": "Works out of the box. Game crashes when settings are applied, but they still save."
   },
   {
     "source_key": "unity:dreamfall-chapters-the-final-cut",
@@ -2957,7 +2965,7 @@
     "title": "Dreamfall Chapters - The Final Cut",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Game save preview pictures are broken."
+    "note": "Enable Swapchain Proxy. Save preview images are broken."
   },
   {
     "source_key": "unity:dredge",
@@ -2965,7 +2973,7 @@
     "title": "DREDGE",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit"
+    "note": "32-bit."
   },
   {
     "source_key": "unity:drova-forsaken-kin",
@@ -2973,7 +2981,7 @@
     "title": "Drova Forsaken Kin",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Use fullscreen windowed borderless. Swapchain encoding set to gamma."
+    "note": "Swapchain Encoding: Gamma. Use Borderless Windowed mode."
   },
   {
     "source_key": "unity:dungeons-2",
@@ -2981,7 +2989,7 @@
     "title": "Dungeons 2",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Scaling AND Tonemap offset = 1. Main Menu will be black, but everything is fine once loaded in game."
+    "note": "Both Compatibility Offsets +1. Main menu is black, but in-game is fine."
   },
   {
     "source_key": "unity:dungeons-3",
@@ -2989,7 +2997,7 @@
     "title": "Dungeons 3",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swampchain proxy on."
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:dungeons-4",
@@ -2997,7 +3005,7 @@
     "title": "Dungeons 4",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Change game's Brightness (Gamma) setting to refresh LUT"
+    "note": "Tonemap/color grading not in real time. Change Brightness (Gamma) in-game to refresh."
   },
   {
     "source_key": "unity:dusk",
@@ -3005,7 +3013,7 @@
     "title": "DUSK",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:dystopika",
@@ -3013,7 +3021,7 @@
     "title": "Dystopika",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT"
+    "note": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:eastern-exorcist",
@@ -3021,7 +3029,7 @@
     "title": "Eastern Exorcist",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Both compatibility offsets +1"
+    "note": "Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:eastshade",
@@ -3029,7 +3037,7 @@
     "title": "Eastshade",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Click Game Brightness setting and save to refresh LUT"
+    "note": "Tonemap/color grading not in real time. Change and save Brightness in-game to refresh."
   },
   {
     "source_key": "unity:egging-on",
@@ -3037,7 +3045,7 @@
     "title": "Egging On",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS"
+    "note": "Upgrade `R10G10B10A2_TYPELESS`."
   },
   {
     "source_key": "unity:eiyuden-chronicle-hundred-heroes",
@@ -3045,7 +3053,7 @@
     "title": "Eiyuden Chronicle: Hundred Heroes",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:eiyuden-chronicle-rising",
@@ -3053,7 +3061,7 @@
     "title": "Eiyuden Chronicle: Rising",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:el-paso-elsewhere",
@@ -3061,7 +3069,7 @@
     "title": "El Paso, Elsewhere",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:encased",
@@ -3069,7 +3077,7 @@
     "title": "Encased",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:end-transmission",
@@ -3077,7 +3085,7 @@
     "title": "End Transmission?",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT"
+    "note": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:enigma-of-fear",
@@ -3085,7 +3093,7 @@
     "title": "Enigma of Fear",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:enter-the-gungeon",
@@ -3101,7 +3109,7 @@
     "title": "Epistory - Typing Chronicles",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma"
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:ereban-shadow-legacy",
@@ -3109,7 +3117,7 @@
     "title": "Ereban - Shadow Legacy",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:exit-the-gungeon",
@@ -3125,7 +3133,7 @@
     "title": "Fabledom",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. (If game's Anti-aliasing is enabled, Compatibility Blit Copy: Scaling only)"
+    "note": "Upgrade `R11G11B10_FLOAT`. If in-game Anti-aliasing is enabled, Compatibility Blit Copy: Scaling Only."
   },
   {
     "source_key": "unity:fallen-aces",
@@ -3133,7 +3141,7 @@
     "title": "Fallen Aces",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Both compatibilty offsets +1"
+    "note": "Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:fantasy-general-ii",
@@ -3141,7 +3149,7 @@
     "title": "Fantasy General II",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:far-lone-sails",
@@ -3149,7 +3157,7 @@
     "title": "FAR: Lone Sails",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:fe",
@@ -3165,7 +3173,7 @@
     "title": "Firewatch",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:five-nights-at-freddy-s-into-the-pit",
@@ -3173,7 +3181,7 @@
     "title": "Five Nights at Freddy's: Into the Pit",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:flashback-2",
@@ -3181,7 +3189,7 @@
     "title": "Flashback 2",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:for-the-king",
@@ -3189,7 +3197,7 @@
     "title": "For The King",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:for-the-king-ii",
@@ -3197,7 +3205,7 @@
     "title": "For The King II",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time"
+    "note": "Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:forgotten-23",
@@ -3205,7 +3213,7 @@
     "title": "Forgotten 23",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:front-mission-2-remake",
@@ -3213,7 +3221,7 @@
     "title": "FRONT MISSION 2: Remake",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS"
+    "note": "Upgrade `R10G10B10A2_TYPELESS`."
   },
   {
     "source_key": "unity:furi",
@@ -3221,7 +3229,7 @@
     "title": "Furi",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:gamble-with-your-friends",
@@ -3237,7 +3245,7 @@
     "title": "Gatekeeper",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:ghost-of-a-tale",
@@ -3245,7 +3253,7 @@
     "title": "Ghost of a Tale",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Enable Bloom in-game (can be disabled in addon)"
+    "note": "Enable Swapchain Proxy. Enable Bloom in-game (can be disabled in addon)."
   },
   {
     "source_key": "unity:giggleland-terry-s-vegetable-patch",
@@ -3253,7 +3261,7 @@
     "title": "Giggleland: Terry’s Vegetable Patch",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:great-god-grove",
@@ -3261,7 +3269,7 @@
     "title": "Great God Grove",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT to Output Ratio"
+    "note": "Upgrade `R11G11B10_FLOAT` to `Output Ratio`."
   },
   {
     "source_key": "unity:green-hell",
@@ -3277,7 +3285,7 @@
     "title": "Gunfire Reborn",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade ??????????????"
+    "note": "Needs unknown resource upgrade."
   },
   {
     "source_key": "unity:halve-demo",
@@ -3285,7 +3293,7 @@
     "title": "Halve Demo",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:hardspace-shipbreaker",
@@ -3293,7 +3301,7 @@
     "title": "Hardspace: Shipbreaker",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:have-a-nice-death",
@@ -3301,7 +3309,7 @@
     "title": "Have a Nice Death",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Upgrade R11G11B10_FLOAT"
+    "note": "32-bit. Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:heart-of-the-machine",
@@ -3309,7 +3317,7 @@
     "title": "Heart of the Machine",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Compatibility Scaling Offset +1"
+    "note": "Compatibility Scaling Offset +1."
   },
   {
     "source_key": "unity:herdling",
@@ -3317,7 +3325,7 @@
     "title": "Herdling",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Disable games's native HDR from game's config file."
+    "note": "Disable native HDR in the game's config file."
   },
   {
     "source_key": "unity:hollow-cocoon",
@@ -3325,7 +3333,7 @@
     "title": "Hollow Cocoon",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Game's Rendering Quality setting should be 100%"
+    "note": "Upgrade `R11G11B10_FLOAT`. Set Rendering Quality to 100% in-game."
   },
   {
     "source_key": "unity:hordelord",
@@ -3333,7 +3341,7 @@
     "title": "Hordelord",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:house-flipper-2",
@@ -3341,7 +3349,7 @@
     "title": "House Flipper 2",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time (change game Saturation setting to refresh)"
+    "note": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time. Change Saturation in-game to refresh."
   },
   {
     "source_key": "unity:human-fall-flat",
@@ -3349,7 +3357,7 @@
     "title": "Human Fall Flat",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Enable Swapchain Proxy. Both compatibilty offsets +1"
+    "note": "32-bit. Enable Swapchain Proxy. Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:hunter-hunter-nen-impact",
@@ -3357,7 +3365,7 @@
     "title": "HUNTER×HUNTER NEN×IMPACT",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:i-have-no-mouth-and-i-must-scream",
@@ -3373,7 +3381,7 @@
     "title": "I Know a Guy: Shady Life Simulator",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:icey",
@@ -3381,7 +3389,7 @@
     "title": "ICEY",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma"
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:in-sound-mind",
@@ -3389,7 +3397,7 @@
     "title": "In Sound Mind",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:incision",
@@ -3397,7 +3405,7 @@
     "title": "INCISION",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:inscryption",
@@ -3405,7 +3413,7 @@
     "title": "Inscryption",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:inside",
@@ -3413,7 +3421,7 @@
     "title": "INSIDE",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Use the Luma Framework mod below"
+    "note": "Use the Luma Framework mod below."
   },
   {
     "source_key": "unity:jotunnslayer-hordes-of-hel",
@@ -3421,7 +3429,7 @@
     "title": "Jotunnslayer: Hordes of Hel",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time"
+    "note": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:katamari-damacy-reroll",
@@ -3429,7 +3437,7 @@
     "title": "Katamari Damacy REROLL",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:kaze-and-the-wild-masks",
@@ -3437,7 +3445,7 @@
     "title": "Kaze and the Wild Masks",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R8G8B8A8_TYPELESS to Any size"
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
   },
   {
     "source_key": "unity:keep-talking-and-nobody-explodes",
@@ -3445,7 +3453,7 @@
     "title": "Keep Talking and Nobody Explodes",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:kerbal-space-program",
@@ -3453,7 +3461,7 @@
     "title": "Kerbal Space Program",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:keywe",
@@ -3461,7 +3469,7 @@
     "title": "KeyWe",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time"
+    "note": "Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:kill-knight",
@@ -3469,7 +3477,7 @@
     "title": "KILL KNIGHT",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:killer-frequency",
@@ -3477,7 +3485,7 @@
     "title": "Killer Frequency",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:kona",
@@ -3485,7 +3493,7 @@
     "title": "Kona",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:lego-bricktales",
@@ -3493,7 +3501,7 @@
     "title": "LEGO® Bricktales",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade ??????????????"
+    "note": "Needs unknown resource upgrade."
   },
   {
     "source_key": "unity:lego-voyagers",
@@ -3501,7 +3509,7 @@
     "title": "LEGO® Voyagers",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:little-kitty-big-city",
@@ -3509,7 +3517,7 @@
     "title": "Little Kitty, Big City",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:little-noah-scion-of-paradise",
@@ -3517,7 +3525,7 @@
     "title": "Little Noah: Scion of Paradise",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:little-witch-in-the-woods",
@@ -3525,7 +3533,7 @@
     "title": "Little Witch in the Woods",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:lost-in-random",
@@ -3533,7 +3541,7 @@
     "title": "Lost In Random",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:lost-in-vivo",
@@ -3541,7 +3549,7 @@
     "title": "Lost In Vivo",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:lucius-iii",
@@ -3557,7 +3565,7 @@
     "title": "Lumines Arise",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT by Output Ratio"
+    "note": "Upgrade `R11G11B10_FLOAT` to `Output Ratio`."
   },
   {
     "source_key": "unity:lysfanga-the-time-shift-warrior",
@@ -3565,7 +3573,7 @@
     "title": "Lysfanga: The Time Shift Warrior",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Compatibilty Scaling offset +1."
+    "note": "Upgrade `R11G11B10_FLOAT`. Compatibility Scaling Offset +1."
   },
   {
     "source_key": "unity:mage-arena",
@@ -3573,7 +3581,7 @@
     "title": "Mage Arena",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade `R8G8R8A8_TYPELESS` `Any Size`"
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
   },
   {
     "source_key": "unity:mages-of-mystralia",
@@ -3581,7 +3589,7 @@
     "title": "Mages of Mystralia",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:mai-child-of-ages",
@@ -3589,7 +3597,7 @@
     "title": "Mai: Child of Ages",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:maid-of-sker",
@@ -3597,7 +3605,7 @@
     "title": "Maid of Sker",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:metal-hellsinger",
@@ -3605,7 +3613,7 @@
     "title": "Metal: Hellsinger",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:minishoot-adventures",
@@ -3613,7 +3621,7 @@
     "title": "Minishoot Adventures",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Compatibility Scaling offset +1."
+    "note": "Compatibility Scaling Offset +1."
   },
   {
     "source_key": "unity:monster-train",
@@ -3621,7 +3629,7 @@
     "title": "Monster Train",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade ??????????????"
+    "note": "Needs unknown resource upgrade."
   },
   {
     "source_key": "unity:monument-valley",
@@ -3629,7 +3637,7 @@
     "title": "Monument Valley",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:monument-valley-2",
@@ -3637,7 +3645,7 @@
     "title": "Monument Valley 2",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:moonlighter",
@@ -3645,7 +3653,7 @@
     "title": "Moonlighter",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "swapchain (enable proxy ?)"
+    "note": "Unknown if Swapchain Proxy is needed."
   },
   {
     "source_key": "unity:morbid-metal-demo",
@@ -3653,7 +3661,7 @@
     "title": "Morbid Metal (demo)",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade ??????????????"
+    "note": "Needs unknown resource upgrade."
   },
   {
     "source_key": "unity:mouthwashing",
@@ -3661,7 +3669,7 @@
     "title": "Mouthwashing",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Use borderless. Both compatibilty offsets +1. Upgrade R8G8B8A8_TYPELESS to Output Ratio."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio`. Both Compatibility Offsets +1. Use Borderless Windowed mode."
   },
   {
     "source_key": "unity:my-friend-pedro",
@@ -3669,7 +3677,7 @@
     "title": "My Friend Pedro",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Tonemap/CG not in real time (restart level to reload)"
+    "note": "Enable Swapchain Proxy. Tonemap/color grading not in real time. Restart the level to refresh."
   },
   {
     "source_key": "unity:my-friendly-neighborhood",
@@ -3677,7 +3685,7 @@
     "title": "My Friendly Neighborhood",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:my-summer-car",
@@ -3685,7 +3693,7 @@
     "title": "My Summer Car",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Disable in-game HDR. Enable Swapchain Proxy, Encoding: Gamma."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Disable in-game HDR."
   },
   {
     "source_key": "unity:necropolis-brutal-edition",
@@ -3693,7 +3701,7 @@
     "title": "NECROPOLIS: BRUTAL EDITION",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. ReShade can be [asi-loaded](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)"
+    "note": "32-bit. ReShade can be loaded with [ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)."
   },
   {
     "source_key": "unity:neon-abyss",
@@ -3701,7 +3709,7 @@
     "title": "Neon Abyss",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade Upgrade_R16G16B16A16_TYPELESS. Enable Swapchain Proxy"
+    "note": "Upgrade `R16G16B16A16_TYPELESS`. Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:neoverse",
@@ -3709,7 +3717,7 @@
     "title": "NEOVERSE",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:new-super-lucky-s-tale",
@@ -3717,7 +3725,7 @@
     "title": "New Super Lucky's Tale",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma"
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:no-rest-for-the-wicked",
@@ -3725,7 +3733,7 @@
     "title": "No Rest For The Wicked",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT (Output Ratio if using upscaling)"
+    "note": "Upgrade `R11G11B10_FLOAT` (to `Output Ratio` if using upscaling)."
   },
   {
     "source_key": "unity:nocturnal",
@@ -3733,7 +3741,7 @@
     "title": "Nocturnal",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS"
+    "note": "Upgrade `R10G10B10A2_TYPELESS`."
   },
   {
     "source_key": "unity:node-the-last-favor-of-the-antarii",
@@ -3741,7 +3749,7 @@
     "title": "NODE: The Last Favor of the Antarii",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:nottolot",
@@ -3749,7 +3757,7 @@
     "title": "NOTTOLOT",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Both compatibilty offsets +1."
+    "note": "Upgrade `R11G11B10_FLOAT`. Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:nova-lands",
@@ -3757,7 +3765,7 @@
     "title": "Nova Lands",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "swapchain (enable proxy ?)"
+    "note": "Unknown if Swapchain Proxy is needed."
   },
   {
     "source_key": "unity:observation",
@@ -3773,7 +3781,7 @@
     "title": "Oddworld: Soulstorm Enhanced Edition",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS. Tonemap/CG not in real time (restart checkpoint/level to reload)"
+    "note": "Upgrade `R10G10B10A2_TYPELESS`. Tonemap/color grading not in real time. Restart the checkpoint or level to refresh."
   },
   {
     "source_key": "unity:operation-wolf-returns-first-mission",
@@ -3781,7 +3789,7 @@
     "title": "Operation Wolf Returns: First Mission",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:order-13",
@@ -3789,7 +3797,7 @@
     "title": "ORDER 13",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time (change Brightness in game settings to reload)"
+    "note": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time. Change Brightness in-game to refresh."
   },
   {
     "source_key": "unity:outer-wilds",
@@ -3797,7 +3805,7 @@
     "title": "Outer Wilds",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time"
+    "note": "Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:overcooked",
@@ -3805,7 +3813,7 @@
     "title": "Overcooked",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Enable Swapchain Proxy, Encoding: Gamma"
+    "note": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:overcooked-2",
@@ -3813,7 +3821,7 @@
     "title": "Overcooked! 2",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:overcooked-all-you-can-eat",
@@ -3821,7 +3829,7 @@
     "title": "Overcooked! All You Can Eat",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. R8G8B8A8_TYPELESS Upgrade to Output ratio or Any Size"
+    "note": "64-bit. Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`. Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:oxenfree",
@@ -3829,7 +3837,7 @@
     "title": "Oxenfree",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:oxenfree-ii-lost-signals",
@@ -3837,7 +3845,7 @@
     "title": "OXENFREE II: Lost Signals",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:papers-please",
@@ -3845,7 +3853,7 @@
     "title": "Papers, Please",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma. Does not really work, output is clamped."
+    "note": "Swapchain Encoding: Gamma. Does not make use of HDR and color grading does not work (UI-based game)."
   },
   {
     "source_key": "unity:party-club",
@@ -3853,7 +3861,7 @@
     "title": "Party Club",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT"
+    "note": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:peak",
@@ -3861,7 +3869,7 @@
     "title": "PEAK",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Use DX11"
+    "note": "Use DX11."
   },
   {
     "source_key": "unity:phasmophobia",
@@ -3869,7 +3877,7 @@
     "title": "Phasmophobia",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Needs testing."
+    "note": "Lacks testing."
   },
   {
     "source_key": "unity:phoenix-wright-ace-attorney-trilogy",
@@ -3877,7 +3885,7 @@
     "title": "Phoenix Wright: Ace Attorney Trilogy",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma. Artwork is what it is."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Does not make use of HDR."
   },
   {
     "source_key": "unity:pillars-of-eternity",
@@ -3885,7 +3893,7 @@
     "title": "Pillars of Eternity",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Set swapchain encoding to Gamma. Set scaling and tonemap offset to 1."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Both Compatibility Offsets +1."
   },
   {
     "source_key": "unity:pillars-of-eternity-ii-deadfire",
@@ -3901,7 +3909,7 @@
     "title": "Playing Kafka",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:pony-island",
@@ -3909,7 +3917,7 @@
     "title": "Pony Island",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma. Not very impactful HDR."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Minimal HDR impact."
   },
   {
     "source_key": "unity:potion-craft-alchemist-simulator",
@@ -3917,7 +3925,7 @@
     "title": "Potion Craft: Alchemist Simulator",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Custom rendering, broken with the mod."
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Does not make use of HDR and color grading does not work (UI-based game). Some textures are broken."
   },
   {
     "source_key": "unity:praey-for-the-gods",
@@ -3933,7 +3941,7 @@
     "title": "Prince of Persia: The Lost Crown",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Color grading unaffected (other than Peak and UI Brightness). Use the Luma Framework mod below"
+    "note": "Color grading unaffected (except Peak and UI Brightness). Use the Luma Framework mod below."
   },
   {
     "source_key": "unity:quern-undying-thoughts",
@@ -3941,7 +3949,7 @@
     "title": "Quern - Undying Thoughts",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma"
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:rain-world",
@@ -3957,7 +3965,7 @@
     "title": "REKA",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:r-e-p-o",
@@ -3965,7 +3973,7 @@
     "title": "R.E.P.O.",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`"
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`."
   },
   {
     "source_key": "unity:return-of-the-obra-dinn",
@@ -3973,7 +3981,7 @@
     "title": "Return of the Obra Dinn",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Does not work."
+    "note": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma. Does not make use of HDR and color grading does not work."
   },
   {
     "source_key": "unity:reveil",
@@ -3981,7 +3989,7 @@
     "title": "REVEIL",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:road-96-mile-0",
@@ -3989,7 +3997,7 @@
     "title": "Road 96: Mile 0",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:road-redemption",
@@ -3997,7 +4005,7 @@
     "title": "Road Redemption",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time"
+    "note": "Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:ruined-king-a-league-of-legends-storytm",
@@ -4005,7 +4013,7 @@
     "title": "Ruined King: A League of Legends Story™",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Pause menu background is broken"
+    "note": "Pause menu background is broken."
   },
   {
     "source_key": "unity:satellite-reign",
@@ -4021,7 +4029,7 @@
     "title": "Sektori",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Upgrade R11G11B10_FLOAT"
+    "note": "32-bit. Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:shadow-labyrinth",
@@ -4029,7 +4037,7 @@
     "title": "Shadow Labyrinth",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:shadow-of-the-road-demo",
@@ -4037,7 +4045,7 @@
     "title": "Shadow of the Road (demo)",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:shadows-awakening",
@@ -4045,7 +4053,7 @@
     "title": "Shadows: Awakening",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Tonemap/color grading not in real time"
+    "note": "Tonemap/color grading not in real time."
   },
   {
     "source_key": "unity:shadows-of-doubt",
@@ -4053,7 +4061,7 @@
     "title": "Shadows of Doubt",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:shift-87",
@@ -4061,7 +4069,7 @@
     "title": "Shift 87",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:silver-pines",
@@ -4069,7 +4077,7 @@
     "title": "Silver Pines",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Flickering warning in addon, only in title menu on very first launch when no save file is created yet"
+    "note": "Addon shows a flickering warning in the title menu on first launch only (before a save file exists)."
   },
   {
     "source_key": "unity:skate-story",
@@ -4077,7 +4085,7 @@
     "title": "Skate Story",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Disable in-game HDR"
+    "note": "Upgrade `R11G11B10_FLOAT`. Disable in-game HDR."
   },
   {
     "source_key": "unity:sker-ritual",
@@ -4085,7 +4093,7 @@
     "title": "Sker Ritual",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Open game graphic settings and hit Apply to refresh Tonemap/Color grading."
+    "note": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time. Click Apply in graphics settings to refresh."
   },
   {
     "source_key": "unity:songs-of-silence",
@@ -4093,7 +4101,7 @@
     "title": "Songs Of Silence",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT. Compatibility Scaling offset +2."
+    "note": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`. Compatibility Scaling Offset +2."
   },
   {
     "source_key": "unity:soulstone-survivors",
@@ -4101,7 +4109,7 @@
     "title": "Soulstone Survivors",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:space-crew",
@@ -4109,7 +4117,7 @@
     "title": "Space Crew",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:spacebase-startopia",
@@ -4117,7 +4125,7 @@
     "title": "Spacebase Startopia",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:spellforce-conquest-of-eo",
@@ -4125,7 +4133,7 @@
     "title": "Spellforce Conquest of Eo",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "swapchain (enable proxy ?)"
+    "note": "Unknown if Swapchain Proxy is needed."
   },
   {
     "source_key": "unity:spiritfall",
@@ -4133,7 +4141,7 @@
     "title": "Spiritfall",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy"
+    "note": "Upgrade `R11G11B10_FLOAT`. Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:spooky-s-jump-scare-mansion-hd-renovation",
@@ -4157,7 +4165,7 @@
     "title": "Streets of Rogue",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:summoner-s-war-chronicles",
@@ -4165,7 +4173,7 @@
     "title": "Summoner's War: Chronicles",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Bloom in game settings."
+    "note": "Enable Bloom in-game."
   },
   {
     "source_key": "unity:sunless-skies-sovereign-edition",
@@ -4173,7 +4181,7 @@
     "title": "Sunless Skies: Sovereign Edition",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit"
+    "note": "32-bit."
   },
   {
     "source_key": "unity:super-crazy-rhythm-castle",
@@ -4181,7 +4189,7 @@
     "title": "SUPER CRAZY RHYTHM CASTLE",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:superhot",
@@ -4189,7 +4197,7 @@
     "title": "SUPERHOT",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "64 bit, Swapchain Encoding: Gamma."
+    "note": "64-bit. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:superhot-mind-control-delete",
@@ -4197,7 +4205,7 @@
     "title": "SUPERHOT: MIND CONTROL DELETE",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32 bit, Enable Swapchain Proxy, Swapchain Encoding: Gamma."
+    "note": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:sworn",
@@ -4205,7 +4213,7 @@
     "title": "SWORN",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:syberia-remastered",
@@ -4213,7 +4221,7 @@
     "title": "Syberia - Remastered",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:syberia-the-world-before",
@@ -4221,7 +4229,7 @@
     "title": "Syberia - The World Before",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:tainted-grail-conquest",
@@ -4229,7 +4237,7 @@
     "title": "Tainted Grail: Conquest",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:tales-of-berseria-remastered",
@@ -4237,7 +4245,7 @@
     "title": "Tales of Berseria Remastered",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS. FMV anime cutscenes also affected"
+    "note": "64-bit. Upgrade `R8G8B8A8_TYPELESS`. Enable Swapchain Proxy. Swapchain Encoding: Gamma. FMV anime cutscenes are also affected."
   },
   {
     "source_key": "unity:tales-of-the-shire-a-the-lord-of-the-ringstm-game",
@@ -4245,7 +4253,7 @@
     "title": "Tales of the Shire: A The Lord of The Rings™ Game",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS"
+    "note": "64-bit. Upgrade `R8G8B8A8_TYPELESS`. Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:tales-of-xillia-remastered",
@@ -4253,7 +4261,7 @@
     "title": "Tales of Xillia Remastered",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS"
+    "note": "64-bit. Upgrade `R8G8B8A8_TYPELESS`. Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:teenage-mutant-ninja-turtles-mutants-unleashed",
@@ -4261,7 +4269,7 @@
     "title": "Teenage Mutant Ninja Turtles: Mutants Unleashed",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:terratech",
@@ -4269,7 +4277,7 @@
     "title": "TerraTech",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy, Encoding: Gamma"
+    "note": "Enable Swapchain Proxy. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:thalassomania",
@@ -4277,7 +4285,7 @@
     "title": "Thalassomania",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS to Any Size."
+    "note": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:the-first-tree",
@@ -4293,7 +4301,7 @@
     "title": "The Karters 2: Turbo Charged",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:the-knightling",
@@ -4301,7 +4309,7 @@
     "title": "The Knightling",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:the-pedestrian",
@@ -4309,7 +4317,7 @@
     "title": "The Pedestrian",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:the-rogue-prince-of-persia",
@@ -4317,7 +4325,7 @@
     "title": "The Rogue Prince of Persia",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:the-room",
@@ -4349,7 +4357,7 @@
     "title": "The Upturned",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Compatibility Scaling offset +1"
+    "note": "Upgrade `R11G11B10_FLOAT`. Compatibility Scaling Offset +1."
   },
   {
     "source_key": "unity:the-wandering-village",
@@ -4357,7 +4365,7 @@
     "title": "The Wandering Village",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Not very bright."
+    "note": "Enable Swapchain Proxy. Image is quite dim."
   },
   {
     "source_key": "unity:tin-can",
@@ -4365,7 +4373,7 @@
     "title": "Tin Can",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:tinykin",
@@ -4373,7 +4381,7 @@
     "title": "Tinykin",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:ultimate-chicken-horse",
@@ -4381,7 +4389,7 @@
     "title": "Ultimate Chicken Horse",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma. Not very impactful HDR."
+    "note": "Swapchain Encoding: Gamma. Minimal HDR impact."
   },
   {
     "source_key": "unity:untitled-goose-game",
@@ -4389,7 +4397,7 @@
     "title": "Untitled Goose Game",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Not very impactful HDR."
+    "note": "Enable Swapchain Proxy. Minimal HDR impact."
   },
   {
     "source_key": "unity:vampire-survivors",
@@ -4405,7 +4413,7 @@
     "title": "东方异域见闻 ~ Touhou Dystopian",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:towa-and-the-guardians-of-the-sacred-tree",
@@ -4413,7 +4421,7 @@
     "title": "Towa and the Guardians of the Sacred Tree",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT"
+    "note": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:towaga-among-shadows",
@@ -4421,7 +4429,7 @@
     "title": "Towaga: Among Shadows",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "32-bit. Enable Swapchain Proxy. Enable Post-processing in game settings."
+    "note": "32-bit. Enable Swapchain Proxy. Enable Post-Processing in-game."
   },
   {
     "source_key": "unity:trailmakers",
@@ -4429,7 +4437,7 @@
     "title": "Trailmakers",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Post Processing (any quality) and Internal HDR in game settings"
+    "note": "Enable Post-Processing (any quality) and Internal HDR in-game."
   },
   {
     "source_key": "unity:turbo-golf-racing",
@@ -4437,7 +4445,7 @@
     "title": "Turbo Golf Racing",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Post-Processing in game's graphics settings."
+    "note": "Enable Post-Processing in-game."
   },
   {
     "source_key": "unity:two-point-hospital",
@@ -4445,7 +4453,7 @@
     "title": "Two Point Hospital",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:ultrakill",
@@ -4453,7 +4461,7 @@
     "title": "ULTRAKILL",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Swapchain Encoding: Gamma"
+    "note": "Swapchain Encoding: Gamma."
   },
   {
     "source_key": "unity:ultros",
@@ -4461,7 +4469,7 @@
     "title": "Ultros",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Color Grading in game settings."
+    "note": "Enable Color Grading in-game."
   },
   {
     "source_key": "unity:undying",
@@ -4469,7 +4477,7 @@
     "title": "UNDYING",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT (>= Output_Ratio) if using FSR1"
+    "note": "Upgrade `R11G11B10_FLOAT` to `Output Ratio` or `Any Size` if using FSR1."
   },
   {
     "source_key": "unity:unruly-heroes",
@@ -4477,7 +4485,7 @@
     "title": "Unruly Heroes",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:v-rising",
@@ -4485,7 +4493,7 @@
     "title": "V Rising",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Toggle Pause or Options menu in solo to refresh LUT. In multi stay under the sun or in Graphic settings Calibrate Brightness > Confirm (leave 50 default value)"
+    "note": "To refresh the LUT in solo, toggle the Pause or Options menu. In multiplayer, stand in sunlight, or open Graphics settings > Calibrate Brightness > Confirm (leave at default 50)."
   },
   {
     "source_key": "unity:valley",
@@ -4493,7 +4501,7 @@
     "title": "Valley",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy"
+    "note": "Enable Swapchain Proxy."
   },
   {
     "source_key": "unity:viewfinder",
@@ -4501,7 +4509,7 @@
     "title": "Viewfinder",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Enable Post-processing in game settings."
+    "note": "Upgrade `R11G11B10_FLOAT`. Enable Post-Processing in-game."
   },
   {
     "source_key": "unity:vigil-the-longest-night",
@@ -4517,7 +4525,7 @@
     "title": "Void Crew",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. DLSS clamps colors to bt709"
+    "note": "Upgrade `R11G11B10_FLOAT`. DLSS clamps colors to BT.709."
   },
   {
     "source_key": "unity:warhammer-40-000-shootas-blood-teef",
@@ -4541,7 +4549,7 @@
     "title": "Wasteland 3",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy. Compatibility Scaling offset +1"
+    "note": "Upgrade `R11G11B10_FLOAT`. Enable Swapchain Proxy. Compatibility Scaling Offset +1."
   },
   {
     "source_key": "unity:wavetale",
@@ -4549,7 +4557,7 @@
     "title": "Wavetale",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:we-were-here-expeditions-the-friendship",
@@ -4557,7 +4565,7 @@
     "title": "We Were Here Expeditions: The FriendShip",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:wicked-seed",
@@ -4565,7 +4573,7 @@
     "title": "Wicked Seed",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R8G8B8A8_TYPELESS. Game settings: Scaling Resolution 100%, Borderless Windowed."
+    "note": "Upgrade `R8G8B8A8_TYPELESS`. Set Scaling Resolution to 100% and use Borderless Windowed mode in-game."
   },
   {
     "source_key": "unity:windblown",
@@ -4573,7 +4581,7 @@
     "title": "Windblown",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT if using FSR1"
+    "note": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT` if using FSR1."
   },
   {
     "source_key": "unity:witchspring-r-the-story-of-pieberry",
@@ -4581,7 +4589,7 @@
     "title": "WitchSpring R - The Story of Pieberry",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "unity:wizard-with-a-gun",
@@ -4589,7 +4597,7 @@
     "title": "Wizard with a Gun",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Enable Swapchain Proxy. Recommend raising highlights quite a bit as highlights are quite dim otherwise."
+    "note": "Enable Swapchain Proxy. Raise Highlights significantly, as they are quite dim otherwise."
   },
   {
     "source_key": "unity:worldbox-god-simulator",
@@ -4605,7 +4613,7 @@
     "title": "Yooka-Replaylee",
     "section": "unity",
     "profile_source": "unityengine",
-    "note": "Upgrade R11G11B10_FLOAT"
+    "note": "Upgrade `R11G11B10_FLOAT`."
   },
   {
     "source_key": "main:black-mesa",

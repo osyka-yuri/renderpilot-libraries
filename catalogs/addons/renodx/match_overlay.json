@@ -62,10 +62,6 @@
   "afterparty": {
     "game_target_ids": ["afterparty"]
   },
-  "against-the-storm": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64",
-    "game_target_ids": ["against-the-storm"]
-  },
   "agatha-christie-death-on-the-nile": {
     "game_target_ids": ["agatha-christie-death-on-the-nile"]
   },
@@ -173,6 +169,7 @@
     "game_target_ids": ["assassins-creed-ii"]
   },
   "assassin-s-creed-iii-original": {
+    "arch": "X86",
     "external": {
       "url": "https://www.nexusmods.com/assassinscreediii/mods/161",
       "label_key": "renodx.external.nexus"
@@ -343,6 +340,15 @@
   },
   "batman-arkham-asylum-goty-edition": {
     "game_target_ids": ["batman-arkham-asylum"]
+  },
+  "batman-arkham-city-goty": {
+    "arch": "X86",
+    "required_api": ["D3D11"],
+    "external": {
+      "url": "https://github.com/ldavid1994/renodx/releases/tag/batmanac-snapshot",
+      "label_key": "renodx.external.github"
+    },
+    "game_target_ids": ["batman-arkham-city-goty"]
   },
   "batman-arkham-knight": {
     "game_target_ids": ["batman-arkham-knight"]
@@ -713,10 +719,6 @@
   },
   "dark-souls-remastered": {
     "game_target_ids": ["dark-souls-remastered"]
-  },
-  "darkest-dungeon-ii": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64",
-    "game_target_ids": ["darkest-dungeon-2"]
   },
   "darksiders-3": {
     "game_target_ids": ["darksiders-iii"]
@@ -1348,7 +1350,6 @@
     "game_target_ids": ["hard-reset-redux"]
   },
   "hardspace-shipbreaker": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64",
     "game_target_ids": ["hardspace-shipbreaker"]
   },
   "haste": {
@@ -1359,10 +1360,6 @@
   },
   "heart-of-the-machine": {
     "game_target_ids": ["heart-of-the-machine"]
-  },
-  "heaven-burns-red": {
-    "download_url": "https://pmnoxx.github.io/renodx/renodx-_hbr.addon64",
-    "game_target_ids": ["heaven-burns-red"]
   },
   "heavenly-bodies": {
     "game_target_ids": ["heavenly-bodies"]
@@ -1517,10 +1514,6 @@
   "itorah": {
     "game_target_ids": ["itorah"]
   },
-  "ixion": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64",
-    "game_target_ids": ["ixion"]
-  },
   "jaded": {
     "game_target_ids": ["jaded"]
   },
@@ -1564,7 +1557,6 @@
     "game_target_ids": ["kena-bridge-of-spirits"]
   },
   "kerbal-space-program": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_ksp.addon64",
     "game_target_ids": ["kerbal-space-program"]
   },
   "keywe": {
@@ -1781,6 +1773,13 @@
   "marsupilami-2-salsa-palombia": {
     "game_target_ids": ["marsupilami-2-salsa-palombia"]
   },
+  "marvel-s-guardians-of-the-galaxy": {
+    "external": {
+      "url": "https://www.nexusmods.com/marvelsguardiansofthegalaxy/mods/15",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["guardians-of-the-galaxy"]
+  },
   "marvel-s-midnight-suns": {
     "game_target_ids": ["marvels-midnight-suns"]
   },
@@ -1853,6 +1852,7 @@
     "game_target_ids": ["minishoot-adventures"]
   },
   "mirror-s-edge": {
+    "arch": "X86",
     "external": {
       "url": "https://www.nexusmods.com/mirrorsedge/mods/24",
       "label_key": "renodx.external.nexus"
@@ -1933,6 +1933,7 @@
     "game_target_ids": ["need-for-speedtm-most-wanted-2005"]
   },
   "need-for-speedtm-most-wanted-2012": {
+    "arch": "X86",
     "external": {
       "url": "https://www.nexusmods.com/needforspeedmostwanted2012/mods/90",
       "label_key": "renodx.external.nexus"
@@ -1940,6 +1941,7 @@
     "game_target_ids": ["need-for-speedtm-most-wanted-2012"]
   },
   "need-for-speedtm-the-run": {
+    "arch": "X86",
     "external": {
       "url": "https://www.nexusmods.com/needforspeedtherun/mods/2",
       "label_key": "renodx.external.nexus"
@@ -2154,10 +2156,6 @@
   },
   "persona-5-royal": {
     "game_target_ids": ["persona-5-royal"]
-  },
-  "persona-5-strikers": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_p5s.addon64",
-    "game_target_ids": ["persona-5-strikers"]
   },
   "phasmophobia": {
     "game_target_ids": ["phasmophobia"]
@@ -2566,6 +2564,13 @@
   "sonic-unleashed-recompiled": {
     "download_url": "https://akuru-q.github.io/renodx/renodx-sonicunleashedrecomp.addon64",
     "game_target_ids": ["sonic-unleashed-recompiled"]
+  },
+  "sonic-x-shadow-generations": {
+    "external": {
+      "url": "https://www.nexusmods.com/sonicxshadowgenerations/mods/25",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["sonic-x-shadow-generations"]
   },
   "sons-of-the-forest": {
     "download_url": "https://akuru-q.github.io/renodx/renodx-sonsoftheforest.addon64",
@@ -3100,7 +3105,7 @@
     "game_target_ids": ["splinter-cell-blacklist"]
   },
   "tom-clancy-s-splinter-cell-chaos-theory": {
-    "download_url": "https://github.com/ldavid1994/renodx/releases/download/snapshot/renodx-scct.addon32",
+    "download_url": "https://github.com/ldavid1994/renodx/releases/download/scct-snapshot/renodx-scct.addon32",
     "game_target_ids": ["tom-clancy-s-splinter-cell-chaos-theory"]
   },
   "tomb-raider": {
@@ -3121,10 +3126,6 @@
   "total-war-three-kingdoms": {
     "download_url": "https://sgtforgery.github.io/renodx/renodx-tw-3kingdoms.addon64",
     "game_target_ids": ["total-war-three-kingdoms"]
-  },
-  "total-war-warhammer-iii": {
-    "download_url": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64",
-    "game_target_ids": ["total-war-warhammer-3"]
   },
   "totally-accurate-battle-simulator": {
     "game_target_ids": ["totally-accurate-battle-simulator"]

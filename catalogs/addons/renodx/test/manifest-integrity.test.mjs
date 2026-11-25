@@ -22,7 +22,12 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
     "Manifest should have at least one engine profile",
   );
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 1036);
+  assert.equal(manifest.games.length, 1033);
+
+  const pragmata = manifest.games.find((title) => title.id === "pragmata");
+  assert.ok(pragmata, "PRAGMATA must be present in RenoDX manifest");
+  assert.equal(pragmata.addon.slug, "pragmata");
+  assert.equal(pragmata.availability, undefined);
 
   const dragonQuestS = manifest.games.find((title) => title.id === "dragon-quest-11-s");
   assert.ok(dragonQuestS, "Dragon Quest XI S must be a distinct exact RenoDX target");
@@ -193,6 +198,31 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
       (rule) => rule.kind === "exe_name" && rule.value === "AC4BFSP.exe",
     ),
     "original Black Flag must keep AC4BFSP.exe, not the Resynced exe",
+  );
+
+  const arkhamCity = manifest.games.find((title) => title.id === "batman-arkham-city-goty");
+  assert.ok(arkhamCity, "Batman: Arkham City GOTY must be present");
+  assert.equal(arkhamCity.architecture, "X86");
+  assert.equal(arkhamCity.availability?.kind, "external");
+  assert.equal(arkhamCity.availability?.message?.id, "renodx.external.github");
+  assert.deepEqual(arkhamCity.constraints?.required_api, ["D3D11"]);
+
+  for (const id of [
+    "assassin-s-creed-iii-original",
+    "mirror-s-edge",
+    "need-for-speedtm-most-wanted-2012",
+    "need-for-speedtm-the-run",
+  ]) {
+    const ext = manifest.games.find((title) => title.id === id);
+    assert.ok(ext, `${id} must be present`);
+    assert.equal(ext.architecture, "X86", `${id} must be X86`);
+    assert.equal(ext.availability?.kind, "external", `${id} must be external`);
+  }
+  const mirrorsEdge = manifest.games.find((title) => title.id === "mirror-s-edge");
+  assert.equal(
+    mirrorsEdge?.constraints?.required_api,
+    undefined,
+    "Mirror's Edge PE imports d3d9.dll, so it must not require static D3D11 PE detection",
   );
 
   const seen = new Map();

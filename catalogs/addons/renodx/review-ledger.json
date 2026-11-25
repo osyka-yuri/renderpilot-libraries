@@ -2,9 +2,9 @@
   "policy_version": "renodx-guidance-v2-2026-09-14",
   "source": {
     "wiki": "https://raw.githubusercontent.com/wiki/clshortfuse/renodx/Mods.md",
-    "wiki_content_sha256": "3f919277545d1e9487bb2d2ce8860f1d2a5fa3741b57e09ea9f843993d811344",
+    "wiki_content_sha256": "0c3319d2baf39164a8d0ad855d1cadb3ae33e65ab7456b5552139ddd6b564fe0",
     "ignored_sections": ["Deprecated", "Related Mods"],
-    "active_message_fingerprint": "b0a849e0a77077ff570d4c243d00ae35bf900752fbd686400c8ab8c102cba0e1",
+    "active_message_fingerprint": "fc67c7947371e81886190b0eb2bfdd545d4443582df764c49e47a30c7bfb8e6b",
     "page_reviews": [
       {
         "id": "installation.reshade-addon",
@@ -145,8 +145,8 @@
       "section": "main",
       "profile_source": "CODBLOPS2",
       "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
-      "disposition": "pending",
-      "reason": "Upstream third-party instructions and multiplayer advisories pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "main:call-of-duty-ghosts",
@@ -155,8 +155,8 @@
       "section": "main",
       "profile_source": "CODGHOSTS",
       "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
-      "disposition": "pending",
-      "reason": "Upstream third-party instructions and multiplayer advisories pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "main:call-of-duty-black-ops-cold-war",
@@ -165,8 +165,8 @@
       "section": "main",
       "profile_source": "CODColdWar",
       "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
-      "disposition": "pending",
-      "reason": "Upstream third-party instructions and multiplayer advisories pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "main:child-of-light",
@@ -409,6 +409,16 @@
       "reason": null
     },
     {
+      "source_key": "main:warframe",
+      "game_id": "warframe",
+      "title": "Warframe",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7d5a85685a2ae70a086a6e2dbd4b03c73c9dea574006b99f3dc5e3b9bdee3d79",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "main:yakuza-kiwami-1",
       "game_id": "yakuza-kiwami-1",
       "title": "Yakuza Kiwami (1)",
@@ -455,8 +465,8 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "472ee8156e3946998a16bdd94358d641641be162dc9a61aeaa09f14fcc98275d",
-      "disposition": "pending",
-      "reason": "Upstream configuration instructions pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "ue-extended:assetto-corsa-rally",
@@ -655,8 +665,8 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "c1dbafe60a70c3b89da026d9b167eeeebca8931c4c8c0733c302cc5404f30eee",
-      "disposition": "pending",
-      "reason": "Upstream configuration instructions pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "ue-extended:destroy-all-humans",
@@ -855,8 +865,8 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "7818c8ca27d1eeb7b243664ea856ffa2dc06805a03177fa7c51e845424247f04",
-      "disposition": "pending",
-      "reason": "Upstream configuration instructions pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "ue-extended:halo-campaign-evolved",
@@ -1025,8 +1035,8 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "fc36e06b1b1b482e2d67a53308af44d801450f08df649b621ecf5a00c75c180e",
-      "disposition": "pending",
-      "reason": "Upstream configuration instructions pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "ue-extended:mafia-the-old-country",
@@ -1135,8 +1145,8 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "b985179d733255cfeada4c5b75acf15137065f7a7723ff0b28520edc2e467869",
-      "disposition": "pending",
-      "reason": "Upstream configuration instructions pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "ue-extended:quarantine-zone-the-last-check",
@@ -1305,8 +1315,8 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "7571319a5f9858ad0c1554cd1ef1ffa9b1c4a5c51da6f1edf488af24ab11f4d1",
-      "disposition": "pending",
-      "reason": "Upstream configuration instructions pending manual review."
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "ue-extended:stray",
@@ -3024,7 +3034,7 @@
       "title": "60 Parsecs!",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9e8551669086a68bbcf56fb2cd222fce7d8c707f580f4cb43604e95b6ea1b6c4",
+      "note_sha256": "b73fc2026d3ff430dc5d56236fcd07ce2ef6ebb0e1682cbec506a10d117040f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3034,7 +3044,7 @@
       "title": "7 Days to Die",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4f90e55e467ecc7e77dbad8024637c3a5789208190f7a428962035922395b972",
+      "note_sha256": "923978b4258a2a64787ad7e51ab1e0699672a7f8dfaae583a82d720b9fa6c8d4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3044,7 +3054,7 @@
       "title": "A Short Hike",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "09384a4dd0fca16c08e1d38b970dc26f5a26c0714d3a38d9f2c1f69df533a998",
+      "note_sha256": "75f0c5e4a4ef2fc60abe6c58de4b41dfbb0cd7424c146ab9e056194374472ef4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3054,7 +3064,7 @@
       "title": "Actraiser Renaissance",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fd566eda5776c1d39ebb82c84088b0573244f3efaadace86c8f56224a07d3062",
+      "note_sha256": "c59fd84d5fb614f3c916d7f9aeaa34b28775228669fa2192847d05ce9821b027",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3074,7 +3084,7 @@
       "title": "Aeterna Noctis",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "a7ad27a8c5f11f8f741d915cdc07354bc77d2a0b658adf6725e87ae8bc2e0c50",
+      "note_sha256": "d65521339a2fed18253678cee32581da888a1edd648961ca1316af9f89f1a6d5",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3084,7 +3094,7 @@
       "title": "Afterparty",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3094,7 +3104,7 @@
       "title": "Agatha Christie - Death on the Nile",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3104,7 +3114,7 @@
       "title": "Agent A: A puzzle in disguise",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3114,7 +3124,7 @@
       "title": "AKIBA'S TRIP: Hellbound & Debriefed",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3124,7 +3134,7 @@
       "title": "All We Need",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3134,7 +3144,7 @@
       "title": "Altheia: The Wrath of Aferi",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3144,7 +3154,7 @@
       "title": "American Fugitive",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fbea240d1595205ed9d02a62b89f25abac5afbcc986736b08aa13a072505623c",
+      "note_sha256": "4f46d5b00dd94b23baee105072369eb3f3d4b58ee40acf60411b8cc71bc862f3",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3154,7 +3164,7 @@
       "title": "Amerzone - The Explorer's Legacy (2025)",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3174,7 +3184,7 @@
       "title": "Anodyne 2: Return to Dust",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4dd31983ce3fb15417d4d7fca4aff7308f7db6e5ac3e01c8e2f90349eb8ea0a5",
+      "note_sha256": "baa02327319510236eff299e6c861677bc56e2bb1ef0390124451faf87810ddf",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3184,7 +3194,7 @@
       "title": "Aragami",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "45037669bda9dfc33efb43b70f8caf55e550ad580e0d1c9796bb9da374b102da",
+      "note_sha256": "374368a14c9e43cac7949b99c80a2e818118aae51a76a48cf3c96b1865c7c624",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3194,7 +3204,7 @@
       "title": "Aragami 2",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d974ae2da24e10c2959843d6fb99eda280af2120943f8f2e2cbe077952573eaf",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3204,7 +3214,7 @@
       "title": "Arkham Horror: Mother's Embrace",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "eabc2232192147ab79cd23e24c779d8f47920ba103fd28ff3d23439562b29677",
+      "note_sha256": "90f8c599abea0613947008ff1cbeffb7d8a701da731b08e76f71e4715838567f",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3214,7 +3224,7 @@
       "title": "Assault Android Cactus+",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "c0c2a94db1ae903ccc4348766dee48d62a15763bff8e62e29a7b741f2fc45b77",
+      "note_sha256": "48b3c1a3be193eb168e776161f0a7a2d5d675a58b1acfb9d39a3bb89d49b8817",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3224,7 +3234,7 @@
       "title": "ATLYSS",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3234,7 +3244,7 @@
       "title": "Atomic Owl",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d974ae2da24e10c2959843d6fb99eda280af2120943f8f2e2cbe077952573eaf",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3274,7 +3284,7 @@
       "title": "Ball x Pit",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3284,7 +3294,7 @@
       "title": "Batbarian: Testament of the Primordials",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "064d726af5eccc1b6fec626f45ae47e67620489861b2298dd999f23d1fc1c028",
+      "note_sha256": "ddb5e362083c37080995037dbd7423c51c3cc44322eb07982ba6eca52de63cac",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3294,7 +3304,7 @@
       "title": "Battlestar Galactica Deadlock",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3314,7 +3324,7 @@
       "title": "Beholder",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d98f95a348f944cbcb889301900bee6f9236e8beff1e36b9f34940fc67ff1504",
+      "note_sha256": "0700e4ea16d3be0a73d8af577d36ed47b4a87b526edbffb7c5c020fe1a434a5c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3344,7 +3354,7 @@
       "title": "Bendy and the Ink Machine",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f24dd569cb44a5a329950a816a95bfbffdbe110c07c747b4c9310b6feaa6f278",
+      "note_sha256": "28812d4f5a325d6c1418c7a88412aee7b3a05893acf04b9a20e69662ef92b65b",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3354,7 +3364,7 @@
       "title": "Bendy: Secrets of the Machine",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3364,7 +3374,7 @@
       "title": "Besiege",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1301a200cab26316e58370178c84bfcd77b19a8953af3dbf61902581e33f106c",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3374,7 +3384,7 @@
       "title": "Beyond Galaxyland",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3384,7 +3394,7 @@
       "title": "Bionic Bay",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "3f7f5df0d93d1ed078e2860c8fb9f2361407fd86194c2b909ed9d206a58c47e9",
+      "note_sha256": "b77ad2553bf9a36e9ab703887d706a5b30795a7ef9341dcdbaa77c646e70bcfb",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3394,7 +3404,7 @@
       "title": "Biped",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "b7a75bd49a23f7d41e6c47070d6f35973d1d80f3912959831dc3d2578971520b",
+      "note_sha256": "e087de7bcea2e10bb3143e4a169b407dcd6cb77e202948599bce378212ab4310",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3414,7 +3424,7 @@
       "title": "Blasphemous",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "900057179d8e36edce226005728b1c9bc8fc75145a727508779c13e75c60e54e",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3424,7 +3434,7 @@
       "title": "BlazBlue Entropy Effect",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3434,7 +3444,7 @@
       "title": "Bloody Hell",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f61c60bf03facacc0d1d838bdad68389a306da85ff9deef9a83e443275918adf",
+      "note_sha256": "1dca0e5ea8a98946d4b91860715e183f9f01fc875e938b2599ab142aaba553a4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3444,7 +3454,7 @@
       "title": "Bloons TD 6",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4ac595472399553a02fbcfe47ec8ead57b4739cc35cf711cff91f6f1dfce1d23",
+      "note_sha256": "c59fd84d5fb614f3c916d7f9aeaa34b28775228669fa2192847d05ce9821b027",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3454,7 +3464,7 @@
       "title": "Bō: Path of the Teal Lotus",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3464,7 +3474,7 @@
       "title": "Bounty Star",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3474,7 +3484,7 @@
       "title": "Breachway",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3484,7 +3494,7 @@
       "title": "Bubsy 4D",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3504,7 +3514,7 @@
       "title": "Bye Sweet Carole",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d974ae2da24e10c2959843d6fb99eda280af2120943f8f2e2cbe077952573eaf",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3514,7 +3524,7 @@
       "title": "Cakey's Twisted Bakery",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3524,7 +3534,7 @@
       "title": "Cat Quest III",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "5b32db8547e8d390402d945d16c64f818e4ea61f83a68ca0eea50ec523f24f80",
+      "note_sha256": "6a152609f7f21b02888db8dba6fdd38f796887aebfbcb7ef2d1939acd629c9b7",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3544,7 +3554,7 @@
       "title": "Children of Morta",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3554,7 +3564,7 @@
       "title": "Children of the Sun",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3564,7 +3574,7 @@
       "title": "Circuit Superstars",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3574,7 +3584,7 @@
       "title": "Cloudpunk",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3584,7 +3594,7 @@
       "title": "Cloverpit",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9751e6adb8fb80175ee27cc7de60c841b81eae8538440246696ff12f19f6144a",
+      "note_sha256": "e063a526658452a93d698f81414606dd8326838d28d31ceda5533e18c2d832cb",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3594,7 +3604,7 @@
       "title": "Copycat",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fa78be19dec9ee2c0f5e05e6a789c743288857e0e5f98e9f8a89e5be6ba5f983",
+      "note_sha256": "26e48fe7d745e49774fe68975c83a47c5268afb97c043cd41784176a6db5a59d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3604,7 +3614,7 @@
       "title": "Core Keeper",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "a1ce8c74018bc2c2493119687843e9326ee8e28431f797888e35df57bd45619e",
+      "note_sha256": "d65521339a2fed18253678cee32581da888a1edd648961ca1316af9f89f1a6d5",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3614,7 +3624,7 @@
       "title": "Coridden",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3624,7 +3634,7 @@
       "title": "Creature Kitchen",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d6a90cce522f0d40cb3ae0f37521410847bc03d6a87da45b0e5b48b4f9827180",
+      "note_sha256": "f2bfa4aedeb3206063bb4c7a3a5a6e11c3f94a13d99bde93ff3ca355b18a1ff8",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3634,7 +3644,7 @@
       "title": "Ctrl Alt Ego",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3644,7 +3654,7 @@
       "title": "Cuphead",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3654,7 +3664,7 @@
       "title": "Database Detective: Minor Crimes",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "ecccff4abd450f179ee716356960625046661dca6d04d8060f791691c23e45fb",
+      "note_sha256": "143e8040d8441783cb1ca61f52fb0251b4bb5b9d147dd5e59048b9f8652a9e7f",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3664,7 +3674,7 @@
       "title": "DAVE THE DIVER",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3674,7 +3684,7 @@
       "title": "DeadCore Redux Demo",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "7116f1f077c1ce0b961cd2251b0a7feea4de856211155bb268fb704c6cde5908",
+      "note_sha256": "e7d9118b67c39007261f9dd380df6a6e3d7b7ef0622e7c2b1d86eda05485273d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3684,7 +3694,7 @@
       "title": "Deep Rock Survivor",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3694,7 +3704,7 @@
       "title": "Demon Tides",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d974ae2da24e10c2959843d6fb99eda280af2120943f8f2e2cbe077952573eaf",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3714,7 +3724,7 @@
       "title": "Dino Topia",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3724,7 +3734,7 @@
       "title": "DRACOMATON",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3734,7 +3744,7 @@
       "title": "DRAGON QUEST BUILDERS",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "c27fdb8628ecb60e40d2f66c8a82a50da2f78bdb6238f29101eac971a049bcbc",
+      "note_sha256": "b7c9d9a8f80b440bad6f3e1a454b5f35697a2c4675bab2d2402755ea7cfaa29f",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3744,7 +3754,7 @@
       "title": "Dread Delusion",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "note_sha256": "a003d0b8afc7a286c18ce32e3ce0859c1a93a201b3a24a3644e42517a3a950aa",
       "disposition": "omitted",
       "reason": "The 32-bit requirement is represented by the manifest architecture."
     },
@@ -3754,7 +3764,7 @@
       "title": "Dread Templar",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f84ce1edcde3479f081cd9f251173899974fe1e9193bb84d164581288f575682",
+      "note_sha256": "4623eca264db38b16f979fde73013fc8e1e70310af6c647edd37deaad891f1a3",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3764,7 +3774,7 @@
       "title": "Dreamfall Chapters - The Final Cut",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "bb1f439a65fa95b9bcc0d9917933a1cacf89015767032477a5436361c16d83a4",
+      "note_sha256": "ebb41584aa1497c98c089ac5107360cf4e0755efed404becffb307b6111a57f3",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3774,7 +3784,7 @@
       "title": "DREDGE",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "note_sha256": "a003d0b8afc7a286c18ce32e3ce0859c1a93a201b3a24a3644e42517a3a950aa",
       "disposition": "omitted",
       "reason": "The 32-bit requirement is represented by the manifest architecture."
     },
@@ -3784,7 +3794,7 @@
       "title": "Drova Forsaken Kin",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "47b1d1c28297dc35bff7bd95af67e5dce7627f4e958ac870335aa62a452c9c1d",
+      "note_sha256": "efc1d2fc0d3aaf4c5e363272b855421a3317ca5712ceb48239fec03d818f4d02",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3794,7 +3804,7 @@
       "title": "Dungeons 2",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "80d6f2e27faf108cc73ece31f4a86a071a554ac5ab94f4252ec68afc715de322",
+      "note_sha256": "16953dd3bf4d52b157b9d40112daaef7c4c441d1a9789622113db8af3637e4cc",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3804,7 +3814,7 @@
       "title": "Dungeons 3",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e4c815de3794c9bf1e187e3d6d563e43ba1997d498a758fca44b3a9240de3feb",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3814,7 +3824,7 @@
       "title": "Dungeons 4",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d337433255b29df047d084876ed7c9e3de46e3b906d21372a37b5fa85eec46f9",
+      "note_sha256": "a519830fe311ea0b704c2317af902a4da3a495a5ededf126c369048666038c7a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3824,7 +3834,7 @@
       "title": "DUSK",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f119cce008f4e16e3db3b6569f0772295e8ce8279835416130ea41c008234084",
+      "note_sha256": "c59fd84d5fb614f3c916d7f9aeaa34b28775228669fa2192847d05ce9821b027",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3834,7 +3844,7 @@
       "title": "Dystopika",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "928efba327308f43d567ffc6e2b864c236501049677ba8fdaa85a11f4f802bbf",
+      "note_sha256": "7db1359b4a130616cc30fa76a4adcff546c9c69d794b9d3546c2147b34853d7c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3844,7 +3854,7 @@
       "title": "Eastern Exorcist",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d844cf5e36e1608980b4e6435abfc325e5d6ac11f0532de4d8abf764c666cd75",
+      "note_sha256": "c98072dcf329fb3a99054d8742890f67077d1d389ffcf1db81a24c1cb3e7a3e4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3854,7 +3864,7 @@
       "title": "Eastshade",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4108ef459935e4bd4f650fa3c06eadf6790eff4495ad6030beef670e86052222",
+      "note_sha256": "6e413cf78a3e7446b76035104760dcab8780418aee521bbd2d025e27a12112e1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3864,7 +3874,7 @@
       "title": "Egging On",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fa78be19dec9ee2c0f5e05e6a789c743288857e0e5f98e9f8a89e5be6ba5f983",
+      "note_sha256": "26e48fe7d745e49774fe68975c83a47c5268afb97c043cd41784176a6db5a59d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3874,7 +3884,7 @@
       "title": "Eiyuden Chronicle: Hundred Heroes",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3884,7 +3894,7 @@
       "title": "Eiyuden Chronicle: Rising",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3894,7 +3904,7 @@
       "title": "El Paso, Elsewhere",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3904,7 +3914,7 @@
       "title": "Encased",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3914,7 +3924,7 @@
       "title": "End Transmission?",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "928efba327308f43d567ffc6e2b864c236501049677ba8fdaa85a11f4f802bbf",
+      "note_sha256": "7db1359b4a130616cc30fa76a4adcff546c9c69d794b9d3546c2147b34853d7c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3924,7 +3934,7 @@
       "title": "Enigma of Fear",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3944,7 +3954,7 @@
       "title": "Epistory - Typing Chronicles",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e98d03a4af757fb20003edfb04e4bbe930ea83d507bfc467a424ce8d48a3f5dc",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3954,7 +3964,7 @@
       "title": "Ereban - Shadow Legacy",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3974,7 +3984,7 @@
       "title": "Fabledom",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "0e7e28ed17ec1c83a9f2fa1c73a95c4f69a889606d34812a2c3803f0ff3d0206",
+      "note_sha256": "c8e0b196a76e45aa18a5aeacd29ff8742af3a250ffce3114d54e4ceaa6ca0c95",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3984,7 +3994,7 @@
       "title": "Fallen Aces",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "025591e3210772aa5d13cfeab5004e095eda5672f80b74be7e3271327a2992f5",
+      "note_sha256": "c98072dcf329fb3a99054d8742890f67077d1d389ffcf1db81a24c1cb3e7a3e4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -3994,7 +4004,7 @@
       "title": "Fantasy General II",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4004,7 +4014,7 @@
       "title": "FAR: Lone Sails",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4024,7 +4034,7 @@
       "title": "Firewatch",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4034,7 +4044,7 @@
       "title": "Five Nights at Freddy's: Into the Pit",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4044,7 +4054,7 @@
       "title": "Flashback 2",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4054,7 +4064,7 @@
       "title": "For The King",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4064,7 +4074,7 @@
       "title": "For The King II",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9e8551669086a68bbcf56fb2cd222fce7d8c707f580f4cb43604e95b6ea1b6c4",
+      "note_sha256": "b73fc2026d3ff430dc5d56236fcd07ce2ef6ebb0e1682cbec506a10d117040f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4074,7 +4084,7 @@
       "title": "Forgotten 23",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4084,7 +4094,7 @@
       "title": "FRONT MISSION 2: Remake",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fa78be19dec9ee2c0f5e05e6a789c743288857e0e5f98e9f8a89e5be6ba5f983",
+      "note_sha256": "26e48fe7d745e49774fe68975c83a47c5268afb97c043cd41784176a6db5a59d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4094,7 +4104,7 @@
       "title": "Furi",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4114,7 +4124,7 @@
       "title": "Gatekeeper",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4124,7 +4134,7 @@
       "title": "Ghost of a Tale",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "2b79bc4113797b6c59202efa2fd829fe68d433fc35557616e8b220fc7ce5fd65",
+      "note_sha256": "f51e4d16f076ad4eb98d9f95e3a5016fbcd3fac74560fe7bae4a43b798c94885",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4134,7 +4144,7 @@
       "title": "Giggleland: Terry’s Vegetable Patch",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4144,7 +4154,7 @@
       "title": "Great God Grove",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "06c85c4405230d180d7d8a574b5105cd533c1fae9724d49b9edcee4f475195f0",
+      "note_sha256": "24c071b407316141c1a12f75978c2c0f96f3f2193e910b74f5f6f2746ec5d8c3",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4164,7 +4174,7 @@
       "title": "Gunfire Reborn",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "945d3f151596b69b84bcb0db631a2ef5b6f3709181c9f05321b733eba06bec5e",
+      "note_sha256": "a90fb44ea1462191a723d2674f7f39237100f2b4d64d596c71fc3367b64b415d",
       "disposition": "pending",
       "reason": "The upstream resource-upgrade instruction is incomplete and does not identify a format."
     },
@@ -4174,7 +4184,7 @@
       "title": "Halve Demo",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4184,7 +4194,7 @@
       "title": "Hardspace: Shipbreaker",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4194,7 +4204,7 @@
       "title": "Have a Nice Death",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "6e5bff946f91ae5b13c0f540fc538f5d6fda308dcbd6883ea601f9af2a7bd5f5",
+      "note_sha256": "96cc418af0f11eca3b721c0f29e896ea44bdbf08a3193472b058a737f8d834fe",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4204,7 +4214,7 @@
       "title": "Heart of the Machine",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "24a8e805e722820a691e9c66d76658c3040a5f47d99bef86625f3c1468202977",
+      "note_sha256": "c407ad4cee53702edeed718a1c683c51889657b19920b60ad91242f4b7eeb16c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4214,7 +4224,7 @@
       "title": "Herdling",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f11d21fee39e3673e8b49849a516360e197ed4a5b111662cdc65062f84ed143b",
+      "note_sha256": "0f145284bd9622c310681057e676355ddb1701713ed33510dfc6702bbf1952c9",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4224,7 +4234,7 @@
       "title": "Hollow Cocoon",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "36a9ca159655be0d0b352edf7ca7f6caae2a026fb8a712ac3760655a4d6bbcbd",
+      "note_sha256": "46f013d1dd4cedc3fa89ba0ddb70ded76ef9b790eba17bb4e4ff83febdff7ab9",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4234,7 +4244,7 @@
       "title": "Hordelord",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4244,7 +4254,7 @@
       "title": "House Flipper 2",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "72bcdf4ee59751502c8f954c842a20960930d4d9e6c36dcb1f1d8d0a0175ab9f",
+      "note_sha256": "0787d0034af07979a05263719209d13bafe7b9043800ec3d30aad7b56a70de59",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4254,7 +4264,7 @@
       "title": "Human Fall Flat",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "8ee96a2f7ea17828a7dbe38fe9ce6484bd1b35c69e6e7b017075bfde3942a037",
+      "note_sha256": "23532e30a7876084cf46135226e49fef1154389c7727fd6d031eb6cad87bde75",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4264,7 +4274,7 @@
       "title": "HUNTER×HUNTER NEN×IMPACT",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4284,7 +4294,7 @@
       "title": "I Know a Guy: Shady Life Simulator",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4294,7 +4304,7 @@
       "title": "ICEY",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e98d03a4af757fb20003edfb04e4bbe930ea83d507bfc467a424ce8d48a3f5dc",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4304,7 +4314,7 @@
       "title": "In Sound Mind",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4314,7 +4324,7 @@
       "title": "INCISION",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4324,7 +4334,7 @@
       "title": "Inscryption",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f119cce008f4e16e3db3b6569f0772295e8ce8279835416130ea41c008234084",
+      "note_sha256": "c59fd84d5fb614f3c916d7f9aeaa34b28775228669fa2192847d05ce9821b027",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4334,7 +4344,7 @@
       "title": "INSIDE",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "632fd16cfb858c979f0c21166dff957cffe4fbafaa52b7f8f829488cfcfa72a3",
+      "note_sha256": "4b0a16cb679b00f15e5a50467fa41140ab07176a553b071cfbaccc482a59d307",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4344,7 +4354,7 @@
       "title": "Jotunnslayer: Hordes of Hel",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "7116f1f077c1ce0b961cd2251b0a7feea4de856211155bb268fb704c6cde5908",
+      "note_sha256": "e7d9118b67c39007261f9dd380df6a6e3d7b7ef0622e7c2b1d86eda05485273d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4354,7 +4364,7 @@
       "title": "Katamari Damacy REROLL",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4364,7 +4374,7 @@
       "title": "Kaze and the Wild Masks",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "458db7393ae6fcdbb31d21b736f112e68374703b0bd18c6330bfc82a477c8389",
+      "note_sha256": "f2bfa4aedeb3206063bb4c7a3a5a6e11c3f94a13d99bde93ff3ca355b18a1ff8",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4374,7 +4384,7 @@
       "title": "Keep Talking and Nobody Explodes",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4384,7 +4394,7 @@
       "title": "Kerbal Space Program",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "6845543853ad24b21c03740caa081086d8eb5715ddcd8cd6ad2c3153072db662",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4394,7 +4404,7 @@
       "title": "KeyWe",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9e8551669086a68bbcf56fb2cd222fce7d8c707f580f4cb43604e95b6ea1b6c4",
+      "note_sha256": "b73fc2026d3ff430dc5d56236fcd07ce2ef6ebb0e1682cbec506a10d117040f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4404,7 +4414,7 @@
       "title": "KILL KNIGHT",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4414,7 +4424,7 @@
       "title": "Killer Frequency",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4424,7 +4434,7 @@
       "title": "Kona",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4434,7 +4444,7 @@
       "title": "LEGO® Bricktales",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "945d3f151596b69b84bcb0db631a2ef5b6f3709181c9f05321b733eba06bec5e",
+      "note_sha256": "a90fb44ea1462191a723d2674f7f39237100f2b4d64d596c71fc3367b64b415d",
       "disposition": "pending",
       "reason": "The upstream resource-upgrade instruction is incomplete and does not identify a format."
     },
@@ -4444,7 +4454,7 @@
       "title": "LEGO® Voyagers",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4454,7 +4464,7 @@
       "title": "Little Kitty, Big City",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4464,7 +4474,7 @@
       "title": "Little Noah: Scion of Paradise",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4474,7 +4484,7 @@
       "title": "Little Witch in the Woods",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4484,7 +4494,7 @@
       "title": "Lost In Random",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4494,7 +4504,7 @@
       "title": "Lost In Vivo",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4514,7 +4524,7 @@
       "title": "Lumines Arise",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "459e882071b1c3957345c7e1c397192a37e4222b8b7c8c8a70ffa96087685ed7",
+      "note_sha256": "24c071b407316141c1a12f75978c2c0f96f3f2193e910b74f5f6f2746ec5d8c3",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4524,7 +4534,7 @@
       "title": "Lysfanga: The Time Shift Warrior",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "99417f7f1c0b44cf1cde161e9623b1e460a54150a7ec487d9e1b8b5e43846d70",
+      "note_sha256": "a9d20474ae93e4b8a68310a1f793dc3058e462a8a41bd43ffc6c842d357bcc7d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4534,9 +4544,9 @@
       "title": "Mage Arena",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e59df1177fa860bc13fb50ed35cb1d4ea54a0afceaf2cc4fede3c53462a99ec2",
-      "disposition": "pending",
-      "reason": "Upstream format and encoding adjustments pending manual review."
+      "note_sha256": "f2bfa4aedeb3206063bb4c7a3a5a6e11c3f94a13d99bde93ff3ca355b18a1ff8",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "unity:mages-of-mystralia",
@@ -4544,7 +4554,7 @@
       "title": "Mages of Mystralia",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4554,7 +4564,7 @@
       "title": "Mai: Child of Ages",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4564,7 +4574,7 @@
       "title": "Maid of Sker",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4574,7 +4584,7 @@
       "title": "Metal: Hellsinger",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4584,7 +4594,7 @@
       "title": "Minishoot Adventures",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "078a4f1fe44aac7d30b7f7717d1e9d6c73a5bbc38c90c7a4bba0ef5ca879a48d",
+      "note_sha256": "c407ad4cee53702edeed718a1c683c51889657b19920b60ad91242f4b7eeb16c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4594,7 +4604,7 @@
       "title": "Monster Train",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "945d3f151596b69b84bcb0db631a2ef5b6f3709181c9f05321b733eba06bec5e",
+      "note_sha256": "a90fb44ea1462191a723d2674f7f39237100f2b4d64d596c71fc3367b64b415d",
       "disposition": "pending",
       "reason": "The upstream resource-upgrade instruction is incomplete and does not identify a format."
     },
@@ -4604,7 +4614,7 @@
       "title": "Monument Valley",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "6845543853ad24b21c03740caa081086d8eb5715ddcd8cd6ad2c3153072db662",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4614,7 +4624,7 @@
       "title": "Monument Valley 2",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "6845543853ad24b21c03740caa081086d8eb5715ddcd8cd6ad2c3153072db662",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4624,7 +4634,7 @@
       "title": "Moonlighter",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "517e3ef5563e9765c6b977bb7f7ca9b7f22ec9c72f464ec70bcd3a9996a1162e",
+      "note_sha256": "0e4ee8f155c7397938f60b1395087cf1689d708f11e07a16aefc4e80ddcfb98f",
       "disposition": "pending",
       "reason": "The upstream Swapchain Proxy instruction is explicitly uncertain."
     },
@@ -4634,7 +4644,7 @@
       "title": "Morbid Metal (demo)",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "945d3f151596b69b84bcb0db631a2ef5b6f3709181c9f05321b733eba06bec5e",
+      "note_sha256": "a90fb44ea1462191a723d2674f7f39237100f2b4d64d596c71fc3367b64b415d",
       "disposition": "pending",
       "reason": "The upstream resource-upgrade instruction is incomplete and does not identify a format."
     },
@@ -4644,7 +4654,7 @@
       "title": "Mouthwashing",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "c84354426db1349e1ee0edd602a575853e5ddabc48ad743986c52c9082549bda",
+      "note_sha256": "a08e04b4d3b268b73377d51cb40ddf55dcb0d67ba67c2c1b8f6330eddd50c9ac",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4654,7 +4664,7 @@
       "title": "My Friend Pedro",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "882fa8ad67c38c9b223593f504a0b570dbce02cfafed43855d9f2e3ecbaaaea7",
+      "note_sha256": "f1f6d200fc0a067cfb7c62f3ce302c39de599264987ac1661a0495ac57c92e0c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4664,7 +4674,7 @@
       "title": "My Friendly Neighborhood",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4674,7 +4684,7 @@
       "title": "My Summer Car",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "3328b6f844fd52f8e1a54e4716a345fd7567df228740ef250e397835d7b71d5d",
+      "note_sha256": "b43ac07399ec41ab79e822d6879b377d6260216a7ba0b229783b9006d918d1dd",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4684,7 +4694,7 @@
       "title": "NECROPOLIS: BRUTAL EDITION",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4a9a5864dbd3b25c389715e02750816cbb2254aed278bf0489c5c7d00e1e3535",
+      "note_sha256": "e834b91e3394634fa356d06e3e0fbae2aa6543853accfe7ce64612ea16bfeb97",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4694,7 +4704,7 @@
       "title": "Neon Abyss",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "2743f82d80dae0f1064580a1d7ae7594e2cc5cf016e7d7b5b7219381eee15317",
+      "note_sha256": "5f8c510b0329ad4a47837edcf2e9f7b0783aed68d0b2de7c67aa3d5997ecd4d8",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4704,7 +4714,7 @@
       "title": "NEOVERSE",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4714,7 +4724,7 @@
       "title": "New Super Lucky's Tale",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e98d03a4af757fb20003edfb04e4bbe930ea83d507bfc467a424ce8d48a3f5dc",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4724,7 +4734,7 @@
       "title": "No Rest For The Wicked",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "93ffbe91944b90dd9028910905352bbcd13602fdbacad5c5a000cccc4c318161",
+      "note_sha256": "e37c4b72c6964475a3e98384c65aa3e358a75ffcbdf6f8e73e2061c816bb21f4",
       "disposition": "pending",
       "reason": "Upstream format and encoding adjustments pending manual review."
     },
@@ -4734,7 +4744,7 @@
       "title": "Nocturnal",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fa78be19dec9ee2c0f5e05e6a789c743288857e0e5f98e9f8a89e5be6ba5f983",
+      "note_sha256": "26e48fe7d745e49774fe68975c83a47c5268afb97c043cd41784176a6db5a59d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4744,7 +4754,7 @@
       "title": "NODE: The Last Favor of the Antarii",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4754,7 +4764,7 @@
       "title": "NOTTOLOT",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "02b58ebf573e50376f3157480602ef4c145bf5c3f2e53c3063b2543bc23e7641",
+      "note_sha256": "1dca0e5ea8a98946d4b91860715e183f9f01fc875e938b2599ab142aaba553a4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4764,7 +4774,7 @@
       "title": "Nova Lands",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "517e3ef5563e9765c6b977bb7f7ca9b7f22ec9c72f464ec70bcd3a9996a1162e",
+      "note_sha256": "0e4ee8f155c7397938f60b1395087cf1689d708f11e07a16aefc4e80ddcfb98f",
       "disposition": "pending",
       "reason": "The upstream Swapchain Proxy instruction is explicitly uncertain."
     },
@@ -4784,7 +4794,7 @@
       "title": "Oddworld: Soulstorm Enhanced Edition",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "054cf3ccc3dde05d3f62c5b059f6f1525a6ad9080b4a456687cecc954b09789c",
+      "note_sha256": "ff3db5f1739c8c5f716a56981f6ae09a920c8b21e5a6102c36cb2fff8319c926",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4794,7 +4804,7 @@
       "title": "Operation Wolf Returns: First Mission",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4804,7 +4814,7 @@
       "title": "ORDER 13",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "c180fc06d4bdc5b15d373112716bdf910fc9f1b8c9eaa6b56415e97823fd0c6b",
+      "note_sha256": "561afc5c033abd6789459ac8ee7c47310fe7e5aa4dbdb59500d04f3629e23d90",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4814,7 +4824,7 @@
       "title": "Outer Wilds",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9e8551669086a68bbcf56fb2cd222fce7d8c707f580f4cb43604e95b6ea1b6c4",
+      "note_sha256": "b73fc2026d3ff430dc5d56236fcd07ce2ef6ebb0e1682cbec506a10d117040f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4824,7 +4834,7 @@
       "title": "Overcooked",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "0d4847e6bc07e45146aee98f3b2aa4330cd9ea695d539e6664d8abd25b4dd05e",
+      "note_sha256": "6750f51159acdc0c8dcae70f913cef0769457b863a7ef766c18633a8b45528ea",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4834,7 +4844,7 @@
       "title": "Overcooked! 2",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4844,7 +4854,7 @@
       "title": "Overcooked! All You Can Eat",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e446447eb6f891f60cac24183c38c247dc370dd1a3ccdf378921132372dd52ad",
+      "note_sha256": "df39b433c221e8b352e30ddffb71b52fd3b2867f4ef879d1d27426177520e412",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4854,7 +4864,7 @@
       "title": "Oxenfree",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4864,7 +4874,7 @@
       "title": "OXENFREE II: Lost Signals",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4874,9 +4884,9 @@
       "title": "Papers, Please",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "418230be956346a5ba0b0a2261dde0296399cc9004d1ec586877b7c2dbc0f218",
-      "disposition": "curated_manual",
-      "reason": null
+      "note_sha256": "41fdc3236b579587da44257cb661a906726f2a4c1278847ab1008513e8057931",
+      "disposition": "omitted",
+      "reason": "Blocked titles report non-functional HDR or incompatible rendering directly through availability status; playable setup guidance would be misleading."
     },
     {
       "source_key": "unity:party-club",
@@ -4884,7 +4894,7 @@
       "title": "Party Club",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "928efba327308f43d567ffc6e2b864c236501049677ba8fdaa85a11f4f802bbf",
+      "note_sha256": "7db1359b4a130616cc30fa76a4adcff546c9c69d794b9d3546c2147b34853d7c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4894,7 +4904,7 @@
       "title": "PEAK",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "0d18fcd9b345e36509134a91e0f7deef2cc05c49d5596981fdd11fb8e9e66d75",
+      "note_sha256": "a87a4a2a6ff05031cc497a3a1d0838e416777ed5d6de961f0caf7c3dcbe18201",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4904,7 +4914,7 @@
       "title": "Phasmophobia",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d3bd8ef8ef81a5ce49c6119f95eb378e47a58423132a27d7af1d7414b5845f5b",
+      "note_sha256": "06e0d404c4edcb82db2fc46e5b64b21d900c9732e278ce81be1e9c1a0264e110",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4914,7 +4924,7 @@
       "title": "Phoenix Wright: Ace Attorney Trilogy",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1963abe1fe6799d08da2136db67295037921572beae1f14bf2f5cd7d3a33f471",
+      "note_sha256": "4eb9956040f67f2a5f6a57b76f3de360f2529b8a335dbb57999def76c36d301d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4924,7 +4934,7 @@
       "title": "Pillars of Eternity",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "97cddcedafed4227739246af386b39671717288f3c9238e95b78fea263cabecb",
+      "note_sha256": "795bcc9326ec62494957c4f7ce1a48033f528035e1a26684ceb272a197bcaad7",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4944,7 +4954,7 @@
       "title": "Playing Kafka",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4954,7 +4964,7 @@
       "title": "Pony Island",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fc60ead9fb042a4a913486fc97add734bd7a800ccaff54a5232193c64b6aa70f",
+      "note_sha256": "0377d82b536ef815ea8c8a4dde29404354eec98311328c8b7d5d8ce4fb9c0a39",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4964,9 +4974,9 @@
       "title": "Potion Craft: Alchemist Simulator",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f0d5a67cfb2a167f40d27640e9ef4d83ca83fcdf7ac0b91911a79039e46b133f",
-      "disposition": "curated_manual",
-      "reason": null
+      "note_sha256": "0fb37e3b63278a0dad2171265b9e47acaad160c89f098060f5c483b25af965d7",
+      "disposition": "omitted",
+      "reason": "Blocked titles report non-functional HDR or incompatible rendering directly through availability status; playable setup guidance would be misleading."
     },
     {
       "source_key": "unity:praey-for-the-gods",
@@ -4984,7 +4994,7 @@
       "title": "Prince of Persia: The Lost Crown",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fe144ef6df3a85bb44503f7802ac57af0fcad92b1bda2c3800a39b476cb80a47",
+      "note_sha256": "40e4bf9bd10bb8faee51d2c3549963ff2e57515126459d337bde2b84ab281a67",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -4994,7 +5004,7 @@
       "title": "Quern - Undying Thoughts",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e98d03a4af757fb20003edfb04e4bbe930ea83d507bfc467a424ce8d48a3f5dc",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5005,8 +5015,8 @@
       "section": "unity",
       "profile_source": "unityengine",
       "note_sha256": "f0d5a67cfb2a167f40d27640e9ef4d83ca83fcdf7ac0b91911a79039e46b133f",
-      "disposition": "curated_manual",
-      "reason": null
+      "disposition": "omitted",
+      "reason": "Blocked titles report non-functional HDR or incompatible rendering directly through availability status; playable setup guidance would be misleading."
     },
     {
       "source_key": "unity:reka",
@@ -5014,7 +5024,7 @@
       "title": "REKA",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5024,7 +5034,7 @@
       "title": "R.E.P.O.",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "d6a90cce522f0d40cb3ae0f37521410847bc03d6a87da45b0e5b48b4f9827180",
+      "note_sha256": "f2bfa4aedeb3206063bb4c7a3a5a6e11c3f94a13d99bde93ff3ca355b18a1ff8",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5034,9 +5044,9 @@
       "title": "Return of the Obra Dinn",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e88cb495bd030ff981141555896994293a7c4d4bee9b3ee0191dd51240ff2a5e",
-      "disposition": "curated_manual",
-      "reason": null
+      "note_sha256": "e7d4c1e06b7684033789e85728b032e2d0bb47c9428ba05255b0c85d1bf45a71",
+      "disposition": "omitted",
+      "reason": "Blocked titles report non-functional HDR or incompatible rendering directly through availability status; playable setup guidance would be misleading."
     },
     {
       "source_key": "unity:reveil",
@@ -5044,7 +5054,7 @@
       "title": "REVEIL",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5054,7 +5064,7 @@
       "title": "Road 96: Mile 0",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5064,7 +5074,7 @@
       "title": "Road Redemption",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9e8551669086a68bbcf56fb2cd222fce7d8c707f580f4cb43604e95b6ea1b6c4",
+      "note_sha256": "b73fc2026d3ff430dc5d56236fcd07ce2ef6ebb0e1682cbec506a10d117040f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5074,7 +5084,7 @@
       "title": "Ruined King: A League of Legends Story™",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "83a7d75758cdbc8a58ce27f27a9fb1917bd4a1dffb56580ba15faff149968137",
+      "note_sha256": "0191f88e67209f215b89d413edd362a725b1f5b0fc88354b8a76756858b9841e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5094,7 +5104,7 @@
       "title": "Sektori",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "6e5bff946f91ae5b13c0f540fc538f5d6fda308dcbd6883ea601f9af2a7bd5f5",
+      "note_sha256": "96cc418af0f11eca3b721c0f29e896ea44bdbf08a3193472b058a737f8d834fe",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5104,7 +5114,7 @@
       "title": "Shadow Labyrinth",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5114,7 +5124,7 @@
       "title": "Shadow of the Road (demo)",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5124,7 +5134,7 @@
       "title": "Shadows: Awakening",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "9e8551669086a68bbcf56fb2cd222fce7d8c707f580f4cb43604e95b6ea1b6c4",
+      "note_sha256": "b73fc2026d3ff430dc5d56236fcd07ce2ef6ebb0e1682cbec506a10d117040f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5134,7 +5144,7 @@
       "title": "Shadows of Doubt",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5144,7 +5154,7 @@
       "title": "Shift 87",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5154,7 +5164,7 @@
       "title": "Silver Pines",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "6db7b18369eadeaf84066329f5ccbe7df0b7677698539079554927d70b896ac4",
+      "note_sha256": "1bbfa8b220878634e531d9d7a8322de535bc9440312d7bf494eff9c1998fc1ea",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5164,7 +5174,7 @@
       "title": "Skate Story",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f0b481ca57a547dba758dde9c149f0c219fe7d129b8baa1362b8cbf4c44cd99c",
+      "note_sha256": "c66aa9a0d85591a0ab3636c78b16713e034001df88620cc414b0fc01eb7b50d0",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5174,7 +5184,7 @@
       "title": "Sker Ritual",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "64e4ba2feac8534e3f779abc4eb4806ca22b1e864f7ccd9a35bbbee9ea70ee48",
+      "note_sha256": "5c885cf51d8f8558255c776876e60e43217542865b0f0aa0d37d3b9a5db27e50",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5184,7 +5194,7 @@
       "title": "Songs Of Silence",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "5eb3c5444045e382001e483935294c1c9447a5d6de5c1cbc5e85c9cbd5eae75e",
+      "note_sha256": "0296b9fd14ef879f18c948e2150bcac6a7d444d11586f57886b79c7ddfd9504c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5194,7 +5204,7 @@
       "title": "Soulstone Survivors",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5204,7 +5214,7 @@
       "title": "Space Crew",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5214,7 +5224,7 @@
       "title": "Spacebase Startopia",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5224,7 +5234,7 @@
       "title": "Spellforce Conquest of Eo",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "517e3ef5563e9765c6b977bb7f7ca9b7f22ec9c72f464ec70bcd3a9996a1162e",
+      "note_sha256": "0e4ee8f155c7397938f60b1395087cf1689d708f11e07a16aefc4e80ddcfb98f",
       "disposition": "pending",
       "reason": "The upstream Swapchain Proxy instruction is explicitly uncertain."
     },
@@ -5234,7 +5244,7 @@
       "title": "Spiritfall",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "18f705d9e3a5c6feb85a244ed62aacc57430f96d5d3303468b989e4fbb78b627",
+      "note_sha256": "90f8c599abea0613947008ff1cbeffb7d8a701da731b08e76f71e4715838567f",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5264,7 +5274,7 @@
       "title": "Streets of Rogue",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5274,7 +5284,7 @@
       "title": "Summoner's War: Chronicles",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "f0067852ff9dbced2212f45c6fd35043b46cb9e7701d897878d4d26e081b23bc",
+      "note_sha256": "176f64f88533d922b733daff774102e29d52c8fb9b41691c441a88abb54361ef",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5284,7 +5294,7 @@
       "title": "Sunless Skies: Sovereign Edition",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "note_sha256": "a003d0b8afc7a286c18ce32e3ce0859c1a93a201b3a24a3644e42517a3a950aa",
       "disposition": "omitted",
       "reason": "The 32-bit requirement is represented by the manifest architecture."
     },
@@ -5294,7 +5304,7 @@
       "title": "SUPER CRAZY RHYTHM CASTLE",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5304,7 +5314,7 @@
       "title": "SUPERHOT",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "3ebb8c86de4541750023a080ee2897c7d8004852eb496763deaa0878cc765fde",
+      "note_sha256": "50366df5e8f2055b5aaff06ed6fe7de6b5884920c564b23ad6ff323d7ad91be3",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5314,7 +5324,7 @@
       "title": "SUPERHOT: MIND CONTROL DELETE",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "b2e006451f6db63dd0fd79377cf50414adb773b4a12c61d18901482b43f9b15c",
+      "note_sha256": "6750f51159acdc0c8dcae70f913cef0769457b863a7ef766c18633a8b45528ea",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5324,7 +5334,7 @@
       "title": "SWORN",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5334,7 +5344,7 @@
       "title": "Syberia - Remastered",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5344,7 +5354,7 @@
       "title": "Syberia - The World Before",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5354,7 +5364,7 @@
       "title": "Tainted Grail: Conquest",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5364,7 +5374,7 @@
       "title": "Tales of Berseria Remastered",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "2477cd4b97964b18deb66b631e7fc1fa958b81fb90414e0ce5da831379243823",
+      "note_sha256": "38ed7820a391751fbf147a28e325c6e51197f24a48554951c8d4cc7d3bca4f5c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5374,7 +5384,7 @@
       "title": "Tales of the Shire: A The Lord of The Rings™ Game",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "5b068f5bfef5d5dc5694d49601f5172ceb76f4a874e15b53d0f56677e4197a99",
+      "note_sha256": "02388066689a1b1ccf731d381c587ea266166f9d603b2f429ed526b88840dad0",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5384,7 +5394,7 @@
       "title": "Tales of Xillia Remastered",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "5b068f5bfef5d5dc5694d49601f5172ceb76f4a874e15b53d0f56677e4197a99",
+      "note_sha256": "02388066689a1b1ccf731d381c587ea266166f9d603b2f429ed526b88840dad0",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5394,7 +5404,7 @@
       "title": "Teenage Mutant Ninja Turtles: Mutants Unleashed",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5404,7 +5414,7 @@
       "title": "TerraTech",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e98d03a4af757fb20003edfb04e4bbe930ea83d507bfc467a424ce8d48a3f5dc",
+      "note_sha256": "7c84a850875550534ffd88426996e6fcdc0069782bc01b4c28a90cc94b77481d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5414,7 +5424,7 @@
       "title": "Thalassomania",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4ac595472399553a02fbcfe47ec8ead57b4739cc35cf711cff91f6f1dfce1d23",
+      "note_sha256": "c59fd84d5fb614f3c916d7f9aeaa34b28775228669fa2192847d05ce9821b027",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5434,7 +5444,7 @@
       "title": "The Karters 2: Turbo Charged",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5444,7 +5454,7 @@
       "title": "The Knightling",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5454,7 +5464,7 @@
       "title": "The Pedestrian",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5464,7 +5474,7 @@
       "title": "The Rogue Prince of Persia",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5504,7 +5514,7 @@
       "title": "The Upturned",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "cff7dcace3760f8eb7c3834bfcb57874e3dc6f49c05bf8ad568892cbdbd76058",
+      "note_sha256": "a9d20474ae93e4b8a68310a1f793dc3058e462a8a41bd43ffc6c842d357bcc7d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5514,7 +5524,7 @@
       "title": "The Wandering Village",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "0df8f93da94ececdf9d34bddc80d5573b4da52eacfa8fa3522eee6a4278b77a9",
+      "note_sha256": "2dbc18da3fe2f9df2e142ca199f4d284e1c47f34fc04da76a9b13551120a9ddd",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5524,7 +5534,7 @@
       "title": "Tin Can",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5534,7 +5544,7 @@
       "title": "Tinykin",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5544,7 +5554,7 @@
       "title": "Ultimate Chicken Horse",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "30edcab3f19d792c8891d30e51fb5e0de6884e670a848f05a4464537c2bad5ae",
+      "note_sha256": "4dc5aa1811aa84e90b6edbfe87c03c270b5d0bccaed3767942d8e8696151714a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5554,7 +5564,7 @@
       "title": "Untitled Goose Game",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "4efcacbedd4d61252e776259c5304559e31fd0b3da12e774888c6fd87181639d",
+      "note_sha256": "45ca282d6b7f84ec329f6cd11977ccfbe6c773b2f026e815e993aae6dc0a6b0e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5574,7 +5584,7 @@
       "title": "东方异域见闻 ~ Touhou Dystopian",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5584,7 +5594,7 @@
       "title": "Towa and the Guardians of the Sacred Tree",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "928efba327308f43d567ffc6e2b864c236501049677ba8fdaa85a11f4f802bbf",
+      "note_sha256": "7db1359b4a130616cc30fa76a4adcff546c9c69d794b9d3546c2147b34853d7c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5594,7 +5604,7 @@
       "title": "Towaga: Among Shadows",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "e97c74c291146a721d0b02f18920149504f6562a018cb3cb6fdbf7974011079b",
+      "note_sha256": "d1b9cfe60864c92e218b66d1e2eb0dbe4de7cb5ce641481848cccd96d57fc311",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5604,7 +5614,7 @@
       "title": "Trailmakers",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "429952657e350808236af005a871ea1f5a2aac7545e27d9f545902e245645340",
+      "note_sha256": "6b5f63fd12f6282c9d5e34f96af8edd801b98b797fc980a471236d4bff2397ae",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5614,7 +5624,7 @@
       "title": "Turbo Golf Racing",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "fa7b12a37f93683e0176657726f9d2aa672ed610bb587ae222976795b239f863",
+      "note_sha256": "762a479dfcd5c539a1cd42684ee96f5c6d8b3a93562e7c9426a37bff2597c31e",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5624,7 +5634,7 @@
       "title": "Two Point Hospital",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5634,9 +5644,9 @@
       "title": "ULTRAKILL",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ebd906a9ee32330c7697e27b0d3751746775cc16ec1edac728ca65dbb936808",
-      "disposition": "pending",
-      "reason": "Upstream format and encoding adjustments pending manual review."
+      "note_sha256": "6d2bf235abf4fd8d1de00de36cebd0100a0471a417970a498856c9b89c98b93e",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "unity:ultros",
@@ -5644,7 +5654,7 @@
       "title": "Ultros",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "37662de93f83c9da715341d71bd6248e2466049cb424f87fdc53b886f9d878f4",
+      "note_sha256": "9e1d3303a89591a9c71404c4e00dc3389899c4903adba6fcae575a96469c7f80",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5654,7 +5664,7 @@
       "title": "UNDYING",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1661b5dd8dd5ebfa583b9eb9d4855dfa6c222b5e2d6b0fed54a857447d9bb39a",
+      "note_sha256": "5d1ff2b1c8537b278ee40d87fccfe37295f2028cb7777411b993e4a2ce25711c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5664,7 +5674,7 @@
       "title": "Unruly Heroes",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5674,7 +5684,7 @@
       "title": "V Rising",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "51c55413a5eb1070f2b88023e1311e0b5efde53c1e43c6807a926fccfd9e1b09",
+      "note_sha256": "1a589290725b567a8d387f03dcc6612287a94c960035acc0ee7666fe12dde448",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5684,7 +5694,7 @@
       "title": "Valley",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "137a8a53d0d03c35aee3ad04f73bc70c22a68142c0dc63df1eb737b69f0ec393",
+      "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5694,7 +5704,7 @@
       "title": "Viewfinder",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "1ffde3c4e620ace85a1b00c60ef8601da3502f4a1626afb1ca6a1a3aaf656e06",
+      "note_sha256": "b515f5b585f6bff60b679e23dad3c46d73cae48cf3d4c81646a70a9a9f4049c8",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5714,7 +5724,7 @@
       "title": "Void Crew",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "19411c42f9c12f8c15d4ae9ac28d3d0df76819231012c591614f58cdb3decc31",
+      "note_sha256": "5078ce77cb6eb5c7e22c052994309653a6bd24e428794117c671b16c631a5bb4",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5744,7 +5754,7 @@
       "title": "Wasteland 3",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "773983de17f2055623648d4eceda6c561ff5d2b7dc63b0d5379a3c0cb859804b",
+      "note_sha256": "75364b4323f6b61562cd2a193a9865034bde3642404a3330134121fa904344ea",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5754,7 +5764,7 @@
       "title": "Wavetale",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5764,7 +5774,7 @@
       "title": "We Were Here Expeditions: The FriendShip",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5774,7 +5784,7 @@
       "title": "Wicked Seed",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "2639203cb7c66f3a175877d5c165c4fab72dbaef277ab89ac0ec4c678a691d91",
+      "note_sha256": "af77f347484e49a6d296b76f44c015c2022ac6e9d8c71f8ed2bfda0d67ed25f1",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5784,7 +5794,7 @@
       "title": "Windblown",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "cde28942b1fa9038bd1c9522d2e88542d67ba3a942e711fb0354ad16da089536",
+      "note_sha256": "80562caa0207500be775727be02e945e89f569757f85513f27e6dd598a6d542d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5794,7 +5804,7 @@
       "title": "WitchSpring R - The Story of Pieberry",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5804,7 +5814,7 @@
       "title": "Wizard with a Gun",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "924b099e38fe18684197bb005a844ef5ce0d7060dc57dbb7b6d86cc5d1c90911",
+      "note_sha256": "5fd2b6ea16f9f86f1398e97c1ce6ec2bac88097866525ed47fe8b90a880c814d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5824,7 +5834,7 @@
       "title": "Yooka-Replaylee",
       "section": "unity",
       "profile_source": "unityengine",
-      "note_sha256": "16a87ef34e48c992830ca0aa84fa32f382a271e622e69ecb47b829e346836c62",
+      "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
       "disposition": "curated_manual",
       "reason": null
     },

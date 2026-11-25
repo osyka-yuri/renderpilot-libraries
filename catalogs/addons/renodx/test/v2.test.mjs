@@ -293,11 +293,11 @@ test("structured guidance rejects presentation-code drift", () => {
 test("the checked-in ledger covers every active note and excludes unrelated sections", () => {
   const result = verifyCurationLedger(messages, wikiSource);
   assert.equal(result.entries.length, messages.length);
-  assert.equal(messages.length, 589);
+  assert.equal(messages.length, 590);
   assert.deepEqual(result.source.ignored_sections, ["Deprecated", "Related Mods"]);
   assert.equal(
     result.entries.filter((entry) => entry.disposition === "pending").length,
-    23,
+    12,
   );
   assert.equal(result.source.page_reviews.length, 10);
   assert.equal(ledger.entries.length, messages.length);
@@ -380,8 +380,8 @@ test("generated Engine.ini guidance has exactly one manual exception", () => {
   const engineIni = allGuidance.filter((item) => item.kind === "engine_ini");
   const structured = engineIni.filter((item) => item.engine_ini);
   const manual = engineIni.filter((item) => !item.engine_ini);
-  assert.equal(engineIni.length, 63);
-  assert.equal(structured.length, 62);
+  assert.equal(engineIni.length, 67);
+  assert.equal(structured.length, 66);
   assert.deepEqual(
     manual.map((item) => item.id),
     ["renodx.black_myth_wukong.hdr"],
@@ -410,6 +410,7 @@ test("UE Extended typed Engine.ini recipes cover the reviewed fallback titles", 
     "little-nightmares",
     "little-nightmares-enhanced-edition",
     "persona-3-reload",
+    "pih",
     "scorn",
     "stellar-blade",
     "stray",
@@ -444,6 +445,7 @@ test("processing policy is the reviewed UE Extended matrix", () => {
     "astroneer",
     "blacktail",
     "deep-rock-galactic-rogue-core",
+    "deliver-us-the-moon",
     "destroy-all-humans",
     "end-of-abyss",
     "escape-the-backrooms",
@@ -461,6 +463,7 @@ test("processing policy is the reviewed UE Extended matrix", () => {
     "motor-town-behind-the-wheel",
     "pacific-drive",
     "persona-3-reload",
+    "pih",
     "scorn",
     "sifu",
     "sprawl",
@@ -488,6 +491,7 @@ test("processing policy is the reviewed UE Extended matrix", () => {
       .map((game) => game.id)
       .sort(),
     [
+      "assetto-corsa-competizione",
       "assetto-corsa-rally",
       "borderlands-4",
       "dead-as-disco",
@@ -505,6 +509,7 @@ test("processing policy is the reviewed UE Extended matrix", () => {
       "silent-hill-townfall",
       "star-wars-galactic-racertm",
       "star-wars-zero-companytm",
+      "still-wakes-the-deep",
       "tokyo-xtreme-racer",
       "until-dawn",
     ].sort(),
@@ -836,4 +841,54 @@ test("normalizeGuidance rejects conflicting text and fallback_text", () => {
 test("committed RenoDX v2 manifest complies with manifest-v2.schema.json", () => {
   const validate = compileV2Schema();
   assert.equal(validate(manifest), true, JSON.stringify(validate.errors, null, 2));
+});
+
+test("Batman: Arkham City GOTY exposes DX11 and manual DLAA/FSR helper guidance", () => {
+  const game = manifest.games.find(({ id }) => id === "batman-arkham-city-goty");
+  assert.ok(game);
+  assert.equal(game.architecture, "X86");
+  assert.deepEqual(game.constraints?.required_api, ["D3D11"]);
+  assert.ok(
+    game.guidance?.some(
+      (g) => g.kind === "game_setting" && g.settings?.some((s) => s.name === "DirectX 11"),
+    ),
+  );
+  assert.ok(
+    game.guidance?.some(
+      (g) =>
+        g.kind === "compatibility" &&
+        /renodx-batmanac-dlaa-host64\.exe/.test(g.fallback_text),
+    ),
+  );
+});
+
+test("review ledger leaves only genuinely incomplete or unverified notes pending", () => {
+  const pendingEntries = ledger.entries.filter((e) => e.disposition === "pending");
+  assert.deepEqual(pendingEntries.map((e) => e.source_key).sort(), [
+    "main:call-of-duty-black-ops",
+    "main:call-of-duty-modern-warfare-3-2011",
+    "main:need-for-speedtm-most-wanted-2005",
+    "main:the-saboteur",
+    "unity:gunfire-reborn",
+    "unity:lego-bricktales",
+    "unity:monster-train",
+    "unity:moonlighter",
+    "unity:morbid-metal-demo",
+    "unity:no-rest-for-the-wicked",
+    "unity:nova-lands",
+    "unity:spellforce-conquest-of-eo",
+  ]);
+  const ultrakill = manifest.games.find(({ id }) => id === "ultrakill");
+  assert.ok(
+    ultrakill?.renodx_config?.settings?.some(
+      (s) => s.key === "Swapchain_Encoding" && s.value === 1,
+    ),
+  );
+  const deliverUsTheMoon = manifest.games.find(({ id }) => id === "deliver-us-the-moon");
+  assert.equal(deliverUsTheMoon?.processing_path, "upgrade");
+  assert.ok(
+    deliverUsTheMoon?.renodx_config?.settings?.some(
+      (s) => s.key === "Upgrade_B8G8R8A8_TYPELESS" && s.value === 1,
+    ),
+  );
 });

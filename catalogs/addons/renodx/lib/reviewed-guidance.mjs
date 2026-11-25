@@ -36,6 +36,22 @@ const launch = (arguments_, requirement = "required") => ({
 // source section suggests. Keep their useful caveats on the final title entry
 // instead of leaking an obsolete UE Extended processing decision.
 export const RESOLVED_TITLE_GUIDANCE = Object.freeze({
+  "batman-arkham-city-goty": [
+    {
+      id: "renodx.batman-arkham-city-goty.directx11",
+      kind: "game_setting",
+      message_id: "renodx.batman-arkham-city-goty.directx11",
+      fallback_text: "Enable DirectX 11 in the game's launcher settings.",
+      settings: [{ name: "DirectX 11", value: "On" }],
+    },
+    {
+      id: "renodx.batman-arkham-city-goty.dlaa_helper",
+      kind: "compatibility",
+      message_id: "renodx.batman-arkham-city-goty.dlaa_helper",
+      fallback_text:
+        "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release.",
+    },
+  ],
   flyknight: [
     {
       id: "renodx.unreal.flyknight.filter_warning",
@@ -203,6 +219,11 @@ assign(keyList("main", "tomb-raider-2013-definitive-edition"), [
 assign(keyList("main", "trackmania"), [
   info("HDR works well, but some customization menus are broken."),
 ]);
+assign(keyList("main", "warframe"), [
+  warn(
+    "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed.",
+  ),
+]);
 assign(keyList("main", "yakuza-kiwami-1"), [
   info(
     "This build was primarily designed for Yakuza 0; Yakuza Kiwami support is secondary.",
@@ -274,7 +295,7 @@ assign(
 assign(
   keyList(
     "ue-extended",
-    "blacktail goat-simulator-3 ghostrunner hydroneer little-nightmares little-nightmares-enhanced scorn stray the-alters vholume",
+    "blacktail goat-simulator-3 ghostrunner hydroneer little-nightmares little-nightmares-enhanced pih scorn stray the-alters vholume",
   ),
   [],
   { inheritCommon: true, processingPath: "upgrade" },
@@ -297,7 +318,7 @@ omit(
 assign(
   keyList(
     "ue-extended",
-    "bodycam broken-pieces choo-choo-charles chromatic-conundrum code-vein-ii conan-exiles-enhanced crab-champions cthulu-the-cosmin-abyss destroy-all-humans-2-reprobed directive-8020 everwind garfield-escape-from-monday grounded-2 inzoi marsupilami-2-salsa-palombia meccha-chameleon mortal-shell-ii nikoderiko-the-magical-world nobody-wants-to-die quarantine-zone-the-last-check rv-there-yet satisfactory solarpunk song-of-nunu-a-league-of-legends-story subnautica-2 system-shock-remake the-blood-of-dawnwalker the-enjenir-the-engineering-physics-building-simulator the-midnight-walk",
+    "bodycam broken-pieces choo-choo-charles chromatic-conundrum code-vein-ii conan-exiles-enhanced crab-champions cthulu-the-cosmin-abyss destroy-all-humans-2-reprobed directive-8020 everwind garfield-escape-from-monday grounded-2 half-sword inzoi marsupilami-2-salsa-palombia meccha-chameleon mortal-shell-ii nikoderiko-the-magical-world nobody-wants-to-die quarantine-zone-the-last-check rv-there-yet satisfactory solarpunk song-of-nunu-a-league-of-legends-story subnautica-2 system-shock-remake the-blood-of-dawnwalker the-enjenir-the-engineering-physics-building-simulator the-midnight-walk",
   ),
   [
     ini(
@@ -380,7 +401,7 @@ assign(
 assign(
   keyList(
     "ue-extended",
-    "destroy-all-humans pacific-drive sprawl the-forgotten-city threshold",
+    "deliver-us-the-moon destroy-all-humans pacific-drive sprawl the-forgotten-city threshold",
   ),
   [
     addonSetting(
@@ -452,6 +473,23 @@ assign(
     info("This configuration has limited playtesting."),
   ],
 );
+assign(keyList("ue-extended", "still-wakes-the-deep"), [
+  gameSetting("Native HDR", "On", "Enable the game's native HDR."),
+  info("RenoDX slider changes do not apply in real time in this game."),
+]);
+assign(keyList("ue-extended", "assetto-corsa-competizione"), [
+  gameSetting("Native HDR", "On", "Enable the game's native HDR."),
+  info("Load into gameplay for the native HDR toggle to take effect."),
+]);
+assign(keyList("ue-extended", "luto"), [
+  ini(
+    "Add these settings to Engine.ini for the UE Extended HDR path.",
+    UE_HDR_ENGINE_INI_RECIPE,
+  ),
+  info(
+    "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting.",
+  ),
+]);
 assign(
   keyList("ue-extended", "hi-fi-rush"),
   [
@@ -2482,24 +2520,29 @@ assign(
 );
 assign(
   keyList("unity", "database-detective-minor-crimes"),
-  [info("Peak brightness remains limited in some content.")],
+  [info("This game does not make use of HDR.")],
   { inheritCommon: true },
 );
+omit(
+  keyList(
+    "unity",
+    "papers-please potion-craft-alchemist-simulator rain-world return-of-the-obra-dinn",
+  ),
+  "Blocked titles report non-functional HDR or incompatible rendering directly through availability status; playable setup guidance would be misleading.",
+);
 assign(
-  keyList("unity", "papers-please"),
+  keyList("unity", "phoenix-wright-ace-attorney-trilogy"),
   [
-    addonSetting("Swapchain Encoding", "Gamma", "Set Swapchain Encoding to Gamma."),
-    warn("The game is not yet fully playable with this profile."),
+    addonSettings([
+      { name: "Swapchain Proxy", value: "On" },
+      { name: "Swapchain Encoding", value: "Gamma" },
+    ]),
+    info("This game does not make use of HDR."),
   ],
   { inheritCommon: true },
 );
 assign(
-  keyList("unity", "potion-craft-alchemist-simulator rain-world return-of-the-obra-dinn"),
-  [warn("The game is not yet fully playable with this profile.")],
-  { inheritCommon: true },
-);
-assign(
-  keyList("unity", "phoenix-wright-ace-attorney-trilogy pony-island"),
+  keyList("unity", "pony-island"),
   [
     addonSettings([
       { name: "Swapchain Proxy", value: "On" },
@@ -2534,22 +2577,30 @@ omit(
   "Generic installation instructions refer to manual host placement; RenderPilot manages add-on installation directly.",
 );
 pending(
-  keyList(
-    "main",
-    "call-of-duty-black-ops call-of-duty-modern-warfare-3-2011 call-of-duty-black-ops-ii call-of-duty-ghosts call-of-duty-black-ops-cold-war",
-  ),
+  keyList("main", "call-of-duty-black-ops call-of-duty-modern-warfare-3-2011"),
   "Upstream third-party instructions and multiplayer advisories pending manual review.",
 );
-pending(
+assign(
   keyList(
-    "ue-extended",
-    "assetto-corsa-competizione deliver-us-the-moon half-sword luto pih still-wakes-the-deep",
+    "main",
+    "call-of-duty-black-ops-ii call-of-duty-ghosts call-of-duty-black-ops-cold-war",
   ),
-  "Upstream configuration instructions pending manual review.",
+  [warn("Avoid multiplayer while using this mod due to a potential account ban.")],
 );
 pending(
-  keyList("unity", "mage-arena no-rest-for-the-wicked ultrakill"),
+  keyList("unity", "no-rest-for-the-wicked"),
   "Upstream format and encoding adjustments pending manual review.",
+);
+assign(
+  keyList("unity", "mage-arena"),
+  [
+    addonSetting(
+      "R8G8B8A8_TYPELESS",
+      "Any Size",
+      "Set the R8G8B8A8_TYPELESS resource upgrade to Any Size.",
+    ),
+  ],
+  { inheritCommon: true },
 );
 assign(
   keyList("unity", "a-short-hike actraiser-renaissance dusk inscryption"),
@@ -2562,13 +2613,21 @@ assign(
   { inheritCommon: true },
 );
 assign(
-  keyList("unity", "chainstaff the-room-two the-room-three"),
+  keyList("unity", "chainstaff the-room-two the-room-three ultrakill"),
   [addonSetting("Swapchain Encoding", "Gamma", "Set Swapchain Encoding to Gamma.")],
   { inheritCommon: true },
 );
 assign(
-  keyList("unity", "butcher-s-creek lucius-iii the-wandering-village"),
+  keyList("unity", "butcher-s-creek lucius-iii"),
   [addonSetting("Swapchain Proxy", "On", "Enable Swapchain Proxy.")],
+  { inheritCommon: true },
+);
+assign(
+  keyList("unity", "the-wandering-village"),
+  [
+    addonSetting("Swapchain Proxy", "On", "Enable Swapchain Proxy."),
+    info("The image may appear relatively dim."),
+  ],
   { inheritCommon: true },
 );
 assign(

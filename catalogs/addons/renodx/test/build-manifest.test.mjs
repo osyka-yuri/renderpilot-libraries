@@ -116,6 +116,33 @@ test("buildManifest promotes matched split entries into v1 games", () => {
   assert.ok(result.manifest.engine_profiles.length >= 1);
 });
 
+test("buildManifest allows split entries to inherit and override parent architecture", () => {
+  const result = buildManifest({
+    generatedAt: "2026-06-27T00:00:00Z",
+    wiki: [game("collection", "Collection")],
+    overlay: {
+      collection: {
+        slug: "shared",
+        arch: "X86",
+        split: [
+          { suffix: "one", name: "One", game_target_ids: ["collection-one"] },
+          { suffix: "two", name: "Two", arch: "X64", game_target_ids: ["collection-two"] },
+        ],
+      },
+    },
+    testTargets: [
+      target("collection-one", [{ kind: "steam_appid", value: "100" }]),
+      target("collection-two", [{ kind: "steam_appid", value: "200" }]),
+    ],
+    warn: () => {},
+  });
+
+  assert.equal(result.manifest.games[0].id, "collection-one");
+  assert.equal(result.manifest.games[0].architecture, "X86");
+  assert.equal(result.manifest.games[1].id, "collection-two");
+  assert.equal(result.manifest.games[1].architecture, "X64");
+});
+
 test("buildManifest keeps unmatched categorized rows pending", () => {
   const result = buildManifest({
     generatedAt: "2026-06-27T00:00:00Z",
@@ -208,6 +235,7 @@ test("buildManifest projects overlay constraints and proxy_dll onto v1", () => {
         conflicts: ["hdr"],
         compatibility_source: "https://example.com/notes",
         proxy_dll_override: "dxgi.dll",
+        arch: "X86",
       },
     },
     testTargets: [target("constrained-game", [{ kind: "steam_appid", value: "9001" }])],
@@ -215,6 +243,7 @@ test("buildManifest projects overlay constraints and proxy_dll onto v1", () => {
   });
 
   const [title] = result.manifest.games;
+  assert.equal(title.architecture, "X86");
   assert.deepEqual(title.constraints, {
     required_api: ["D3D11"],
     conflicts: ["hdr"],

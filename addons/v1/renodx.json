@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-16T00:00:00Z",
+  "generated_at": "2026-11-25T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -122,28 +122,6 @@
       ],
       "addon": {
         "slug": "alienisolation"
-      }
-    },
-    {
-      "id": "against-the-storm",
-      "name": "Against the Storm",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1336490",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Against the Storm.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
       }
     },
     {
@@ -334,7 +312,7 @@
     {
       "id": "assassin-s-creed-iii-original",
       "name": "Assassin’s Creed® III Original",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -912,6 +890,33 @@
       }
     },
     {
+      "id": "batman-arkham-city-goty",
+      "name": "Batman: Arkham City GOTY",
+      "architecture": "X86",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "200260",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "batman-arkham-city-goty"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://github.com/ldavid1994/renodx/releases/tag/batmanac-snapshot",
+        "message": {
+          "id": "renodx.external.github",
+          "fallback_text": "Get the add-on from GitHub, then install the downloaded file."
+        }
+      },
+      "constraints": {
+        "required_api": ["D3D11"]
+      }
+    },
+    {
       "id": "berserk-and-the-band-of-the-hawk",
       "name": "BERSERK and the Band of the Hawk",
       "architecture": "X64",
@@ -1416,28 +1421,6 @@
       ],
       "addon": {
         "slug": "darksouls"
-      }
-    },
-    {
-      "id": "darkest-dungeon-ii",
-      "name": "Darkest Dungeon® II",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1940340",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Darkest Dungeon II.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
       }
     },
     {
@@ -2619,50 +2602,6 @@
       }
     },
     {
-      "id": "hardspace-shipbreaker",
-      "name": "Hardspace: Shipbreaker",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1161580",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Shipbreaker.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
-      }
-    },
-    {
-      "id": "heaven-burns-red",
-      "name": "Heaven Burns Red",
-      "architecture": "X64",
-      "status": "working",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1973710",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "HeavenBurnsRed.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_hbr",
-        "source": "https://pmnoxx.github.io/renodx/renodx-_hbr.addon64"
-      }
-    },
-    {
       "id": "helldivers-2",
       "name": "HELLDIVERS™ 2",
       "architecture": "X64",
@@ -2835,28 +2774,6 @@
       }
     },
     {
-      "id": "ixion",
-      "name": "IXION",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1113120",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Ixion.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
-      }
-    },
-    {
       "id": "james-cameron-s-avatar-the-game",
       "name": "James Cameron’s Avatar™: The Game",
       "architecture": "X86",
@@ -2938,28 +2855,6 @@
       ],
       "addon": {
         "slug": "karmathedarkworld"
-      }
-    },
-    {
-      "id": "kerbal-space-program",
-      "name": "Kerbal Space Program",
-      "architecture": "X64",
-      "status": "working",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "220200",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "KSP_x64.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_ksp",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_ksp.addon64"
       }
     },
     {
@@ -3192,6 +3087,30 @@
       }
     },
     {
+      "id": "marvel-s-guardians-of-the-galaxy",
+      "name": "Marvel's Guardians Of The Galaxy",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1088850",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "marvel-s-guardians-of-the-galaxy"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/marvelsguardiansofthegalaxy/mods/15",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
+      }
+    },
+    {
       "id": "marvel-s-spider-man-2",
       "name": "Marvel's Spider-Man 2",
       "architecture": "X64",
@@ -3397,7 +3316,7 @@
     {
       "id": "mirror-s-edge",
       "name": "Mirror's Edge",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -3506,7 +3425,7 @@
     {
       "id": "need-for-speedtm-the-run",
       "name": "Need for Speed™ The Run",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -3530,7 +3449,7 @@
     {
       "id": "need-for-speedtm-most-wanted-2012",
       "name": "Need for Speed™ Most Wanted (2012)",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -3963,23 +3882,6 @@
       ],
       "addon": {
         "slug": "p5r"
-      }
-    },
-    {
-      "id": "persona-5-strikers",
-      "name": "Persona 5 Strikers",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1382330",
-          "tier": 100
-        }
-      ],
-      "addon": {
-        "slug": "_p5s",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_p5s.addon64"
       }
     },
     {
@@ -4648,6 +4550,30 @@
       "addon": {
         "slug": "sonicunleashedrecomp",
         "source": "https://akuru-q.github.io/renodx/renodx-sonicunleashedrecomp.addon64"
+      }
+    },
+    {
+      "id": "sonic-x-shadow-generations",
+      "name": "SONIC X SHADOW GENERATIONS",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2513280",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "sonic-x-shadow-generations"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/sonicxshadowgenerations/mods/25",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
       }
     },
     {
@@ -5599,7 +5525,7 @@
       ],
       "addon": {
         "slug": "scct",
-        "source": "https://github.com/ldavid1994/renodx/releases/download/snapshot/renodx-scct.addon32"
+        "source": "https://github.com/ldavid1994/renodx/releases/download/scct-snapshot/renodx-scct.addon32"
       }
     },
     {
@@ -5638,33 +5564,6 @@
       "addon": {
         "slug": "tw-3kingdoms",
         "source": "https://sgtforgery.github.io/renodx/renodx-tw-3kingdoms.addon64"
-      }
-    },
-    {
-      "id": "total-war-warhammer-iii",
-      "name": "Total War: WARHAMMER III",
-      "architecture": "X64",
-      "status": "working",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1142710",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "twmm.exe",
-          "tier": 70
-        },
-        {
-          "kind": "exe_name",
-          "value": "Warhammer3.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
       }
     },
     {
@@ -5772,7 +5671,7 @@
       "id": "warframe",
       "name": "Warframe",
       "architecture": "X64",
-      "status": "working",
+      "status": "construction",
       "match": [
         {
           "kind": "steam_appid",
@@ -13360,6 +13259,27 @@
       }
     },
     {
+      "id": "hardspace-shipbreaker",
+      "name": "Hardspace: Shipbreaker",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1161580",
+          "tier": 100
+        },
+        {
+          "kind": "exe_name",
+          "value": "Shipbreaker.exe",
+          "tier": 70
+        }
+      ],
+      "addon": {
+        "slug": "unityengine"
+      }
+    },
+    {
       "id": "haste",
       "name": "Haste",
       "architecture": "X64",
@@ -13955,6 +13875,27 @@
           "kind": "steam_appid",
           "value": "341800",
           "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "unityengine"
+      }
+    },
+    {
+      "id": "kerbal-space-program",
+      "name": "Kerbal Space Program",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "220200",
+          "tier": 100
+        },
+        {
+          "kind": "exe_name",
+          "value": "KSP_x64.exe",
+          "tier": 70
         }
       ],
       "addon": {
@@ -15733,7 +15674,7 @@
       "id": "raft",
       "name": "Raft",
       "architecture": "X64",
-      "status": "construction",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -15899,7 +15840,7 @@
     {
       "id": "return-of-the-obra-dinn",
       "name": "Return of the Obra Dinn",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "unknown",
       "match": [
         {

@@ -44,13 +44,6 @@
     "id": "alien-isolation"
   },
   {
-    "name": "Against the Storm",
-    "slug": "_univ",
-    "arch": "X64",
-    "status": "construction",
-    "id": "against-the-storm"
-  },
-  {
     "name": "ANIMAL WELL",
     "slug": "animalwell",
     "arch": "X64",
@@ -309,6 +302,13 @@
     "id": "batman-arkham-asylum-goty-edition"
   },
   {
+    "name": "Batman: Arkham City GOTY",
+    "slug": "batman-arkham-city-goty",
+    "arch": "X64",
+    "status": "working",
+    "id": "batman-arkham-city-goty"
+  },
+  {
     "name": "BERSERK and the Band of the Hawk",
     "slug": "BerserkBotH",
     "arch": "X64",
@@ -500,13 +500,6 @@
     "arch": "X64",
     "status": "working",
     "id": "dark-souls-remastered"
-  },
-  {
-    "name": "Darkest Dungeon® II",
-    "slug": "_univ",
-    "arch": "X64",
-    "status": "construction",
-    "id": "darkest-dungeon-ii"
   },
   {
     "name": "Darksiders Warmastered Edition",
@@ -909,20 +902,6 @@
     "id": "hard-reset-redux"
   },
   {
-    "name": "Hardspace: Shipbreaker",
-    "slug": "_univ",
-    "arch": "X64",
-    "status": "construction",
-    "id": "hardspace-shipbreaker"
-  },
-  {
-    "name": "Heaven Burns Red",
-    "slug": "_hbr",
-    "arch": "X64",
-    "status": "working",
-    "id": "heaven-burns-red"
-  },
-  {
     "name": "HELLDIVERS™ 2",
     "slug": "helldivers2",
     "arch": "X64",
@@ -986,13 +965,6 @@
     "id": "indiana-jones-and-the-great-circle"
   },
   {
-    "name": "IXION",
-    "slug": "_univ",
-    "arch": "X64",
-    "status": "construction",
-    "id": "ixion"
-  },
-  {
     "name": "James Cameron’s Avatar™: The Game",
     "slug": "duniaengine",
     "arch": "X86",
@@ -1021,13 +993,6 @@
     "arch": "X64",
     "status": "working",
     "id": "karma-the-dark-world"
-  },
-  {
-    "name": "Kerbal Space Program",
-    "slug": "_ksp",
-    "arch": "X64",
-    "status": "working",
-    "id": "kerbal-space-program"
   },
   {
     "name": "Kingdom Come: Deliverance II",
@@ -1119,6 +1084,13 @@
     "arch": "X64",
     "status": "working",
     "id": "mario-kart-8-deluxe"
+  },
+  {
+    "name": "Marvel's Guardians Of The Galaxy",
+    "slug": "marvel-s-guardians-of-the-galaxy",
+    "arch": "X64",
+    "status": "working",
+    "id": "marvel-s-guardians-of-the-galaxy"
   },
   {
     "name": "Marvel's Spider-Man 2",
@@ -1411,13 +1383,6 @@
     "id": "persona-5-royal"
   },
   {
-    "name": "Persona 5 Strikers",
-    "slug": "_p5s",
-    "arch": "X64",
-    "status": "construction",
-    "id": "persona-5-strikers"
-  },
-  {
     "name": "PRAGMATA",
     "slug": "pragmata",
     "arch": "X64",
@@ -1639,6 +1604,13 @@
     "id": "sonic-unleashed-recompiled",
     "notes": "Motion blur needs to be disabled. Currently doesn't work with RTX 50 GPUs.",
     "source_key": "main:sonic-unleashed-recompiled"
+  },
+  {
+    "name": "SONIC X SHADOW GENERATIONS",
+    "slug": "sonic-x-shadow-generations",
+    "arch": "X64",
+    "status": "working",
+    "id": "sonic-x-shadow-generations"
   },
   {
     "name": "Sons of The Forest",
@@ -2013,13 +1985,6 @@
     "id": "total-war-three-kingdoms"
   },
   {
-    "name": "Total War: WARHAMMER III",
-    "slug": "_univ",
-    "arch": "X64",
-    "status": "working",
-    "id": "total-war-warhammer-iii"
-  },
-  {
     "name": "Trackmania",
     "slug": "trackmania",
     "arch": "X64",
@@ -2060,8 +2025,10 @@
     "name": "Warframe",
     "slug": "warframe",
     "arch": "X64",
-    "status": "working",
-    "id": "warframe"
+    "status": "construction",
+    "id": "warframe",
+    "notes": "Mod works perfectly, but 2 users out of over 100 have been banned from the game. (we don't know if it's because of RenoDX or not.)",
+    "source_key": "main:warframe"
   },
   {
     "name": "Warhammer 40,000: Darktide",
@@ -4595,7 +4562,7 @@
     "arch": "X64",
     "status": "working",
     "id": "60-parsecs",
-    "notes": "Tonemap/color grading not in real time",
+    "notes": "Tonemap/color grading not in real time.",
     "source_key": "unity:60-parsecs",
     "section": "unity"
   },
@@ -4605,7 +4572,7 @@
     "arch": "X64",
     "status": "working",
     "id": "7-days-to-die",
-    "notes": "If using basic upscaler (Dynamic Resolution or Scale), Enable Swapchain Proxy.",
+    "notes": "Enable Swapchain Proxy if using a basic upscaler (Dynamic Resolution or Scale).",
     "source_key": "unity:7-days-to-die",
     "section": "unity"
   },
@@ -4631,7 +4598,7 @@
     "arch": "X86",
     "status": "working",
     "id": "a-short-hike",
-    "notes": "32-bit. Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
+    "notes": "32-bit. Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma.",
     "source_key": "unity:a-short-hike",
     "section": "unity"
   },
@@ -4641,7 +4608,7 @@
     "arch": "X64",
     "status": "working",
     "id": "actraiser-renaissance",
-    "notes": "Upgrade R8G8B8A8_TYPELESS to Any Size. Swapchain Encoding: Gamma.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma.",
     "source_key": "unity:actraiser-renaissance",
     "section": "unity"
   },
@@ -4661,7 +4628,7 @@
     "arch": "X64",
     "status": "working",
     "id": "aeterna-noctis",
-    "notes": "Upgrade R8G8B8A8_TYPELESS to Output ratio or Any size",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`.",
     "source_key": "unity:aeterna-noctis",
     "section": "unity"
   },
@@ -4671,7 +4638,7 @@
     "arch": "X64",
     "status": "working",
     "id": "afterparty",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:afterparty",
     "section": "unity"
   },
@@ -4681,7 +4648,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "agatha-christie-death-on-the-nile",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:agatha-christie-death-on-the-nile",
     "section": "unity"
   },
@@ -4691,7 +4658,7 @@
     "arch": "X64",
     "status": "working",
     "id": "agent-a-a-puzzle-in-disguise",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:agent-a-a-puzzle-in-disguise",
     "section": "unity"
   },
@@ -4709,7 +4676,7 @@
     "arch": "X64",
     "status": "working",
     "id": "akiba-s-trip-hellbound-debriefed",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:akiba-s-trip-hellbound-debriefed",
     "section": "unity"
   },
@@ -4727,7 +4694,7 @@
     "arch": "X64",
     "status": "working",
     "id": "all-we-need",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:all-we-need",
     "section": "unity"
   },
@@ -4737,7 +4704,7 @@
     "arch": "X64",
     "status": "working",
     "id": "altheia-the-wrath-of-aferi",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:altheia-the-wrath-of-aferi",
     "section": "unity"
   },
@@ -4747,7 +4714,7 @@
     "arch": "X64",
     "status": "working",
     "id": "american-fugitive",
-    "notes": "Enable Swapchain Proxy. Game's Graphics Quality setting to Medium or above.",
+    "notes": "Enable Swapchain Proxy. Set Graphics Quality to Medium or above in-game.",
     "source_key": "unity:american-fugitive",
     "section": "unity"
   },
@@ -4757,7 +4724,7 @@
     "arch": "X64",
     "status": "working",
     "id": "amerzone-the-explorer-s-legacy-2025",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:amerzone-the-explorer-s-legacy-2025",
     "section": "unity"
   },
@@ -4801,7 +4768,7 @@
     "arch": "X86",
     "status": "working",
     "id": "anodyne-2-return-to-dust",
-    "notes": "32-bit. Enable Swapchain Proxy, Encoding: Gamma. Both compatibility offsets +1",
+    "notes": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma. Both Compatibility Offsets +1.",
     "source_key": "unity:anodyne-2-return-to-dust",
     "section": "unity"
   },
@@ -4819,7 +4786,7 @@
     "arch": "X64",
     "status": "working",
     "id": "aragami",
-    "notes": "Tonemap/CG not in real time (restart level to reload)",
+    "notes": "Tonemap/color grading not in real time. Restart the level to refresh.",
     "source_key": "unity:aragami",
     "section": "unity"
   },
@@ -4829,7 +4796,7 @@
     "arch": "X64",
     "status": "working",
     "id": "aragami-2",
-    "notes": "Upgrade R11G11B10_FLOAT.",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:aragami-2",
     "section": "unity"
   },
@@ -4839,7 +4806,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "arkham-horror-mother-s-embrace",
-    "notes": "Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy.",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Enable Swapchain Proxy.",
     "source_key": "unity:arkham-horror-mother-s-embrace",
     "section": "unity"
   },
@@ -4857,7 +4824,7 @@
     "arch": "X86",
     "status": "working",
     "id": "assault-android-cactus",
-    "notes": "32-bit. Enable Swapchain Proxy",
+    "notes": "32-bit. Enable Swapchain Proxy.",
     "source_key": "unity:assault-android-cactus",
     "section": "unity"
   },
@@ -4883,7 +4850,7 @@
     "arch": "X64",
     "status": "working",
     "id": "atlyss",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:atlyss",
     "section": "unity"
   },
@@ -4893,7 +4860,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "atomic-owl",
-    "notes": "Upgrade R11G11B10_FLOAT.",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:atomic-owl",
     "section": "unity"
   },
@@ -4957,7 +4924,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "ball-x-pit",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:ball-x-pit",
     "section": "unity"
   },
@@ -4975,7 +4942,7 @@
     "arch": "X64",
     "status": "working",
     "id": "batbarian-testament-of-the-primordials",
-    "notes": "Increase R8G8B8A8_TYPELESS Upgrade to Any Size. Enable Swapchain Proxy.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Enable Swapchain Proxy.",
     "source_key": "unity:batbarian-testament-of-the-primordials",
     "section": "unity"
   },
@@ -4985,7 +4952,7 @@
     "arch": "X64",
     "status": "working",
     "id": "battlestar-galactica-deadlock",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:battlestar-galactica-deadlock",
     "section": "unity"
   },
@@ -5045,7 +5012,7 @@
     "arch": "X86",
     "status": "working",
     "id": "beholder",
-    "notes": "32-bit. Increase R8G8B8A8_TYPELESS Upgrade to Any Size. Enable Swapchain Proxy, Swapchain Encoding: Gamma",
+    "notes": "32-bit. Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:beholder",
     "section": "unity"
   },
@@ -5091,7 +5058,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "bendy-and-the-ink-machine",
-    "notes": "Enable Swapchain Proxy. Tonemap/color grading not in real time",
+    "notes": "Enable Swapchain Proxy. Tonemap/color grading not in real time.",
     "source_key": "unity:bendy-and-the-ink-machine",
     "section": "unity"
   },
@@ -5109,7 +5076,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "bendy-secrets-of-the-machine",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:bendy-secrets-of-the-machine",
     "section": "unity"
   },
@@ -5119,7 +5086,7 @@
     "arch": "X64",
     "status": "working",
     "id": "besiege",
-    "notes": "Enable Swapchain Proxy, Swapchain Encoding: Gamma.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:besiege",
     "section": "unity"
   },
@@ -5137,7 +5104,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "beyond-galaxyland",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:beyond-galaxyland",
     "section": "unity"
   },
@@ -5155,7 +5122,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "bionic-bay",
-    "notes": "Not entirely playable yet",
+    "notes": "Not entirely playable yet.",
     "source_key": "unity:bionic-bay",
     "section": "unity"
   },
@@ -5165,7 +5132,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "biped",
-    "notes": "Tonemap/color grading not in real time (Load Save Point to refresh)",
+    "notes": "Tonemap/color grading not in real time. Load a save point to refresh.",
     "source_key": "unity:biped",
     "section": "unity"
   },
@@ -5185,7 +5152,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "blasphemous",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:blasphemous",
     "section": "unity"
   },
@@ -5195,7 +5162,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "blazblue-entropy-effect",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:blazblue-entropy-effect",
     "section": "unity"
   },
@@ -5205,7 +5172,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "bloody-hell",
-    "notes": "Upgrade R11G11B10_FLOAT. Both compatibility offsets +1",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Both Compatibility Offsets +1.",
     "source_key": "unity:bloody-hell",
     "section": "unity"
   },
@@ -5215,7 +5182,7 @@
     "arch": "X64",
     "status": "working",
     "id": "bloons-td-6",
-    "notes": "Swapchain Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS to Any Size.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma.",
     "source_key": "unity:bloons-td-6",
     "section": "unity"
   },
@@ -5233,7 +5200,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "b-path-of-the-teal-lotus",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:bo-path-of-the-teal-lotus",
     "section": "unity"
   },
@@ -5251,7 +5218,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "bounty-star",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:bounty-star",
     "section": "unity"
   },
@@ -5269,7 +5236,7 @@
     "arch": "X64",
     "status": "working",
     "id": "breachway",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:breachway",
     "section": "unity"
   },
@@ -5287,7 +5254,7 @@
     "arch": "X64",
     "status": "working",
     "id": "bubsy-4d",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:bubsy-4d",
     "section": "unity"
   },
@@ -5315,7 +5282,7 @@
     "arch": "X64",
     "status": "working",
     "id": "bye-sweet-carole",
-    "notes": "Upgrade R11G11B10_FLOAT.",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:bye-sweet-carole",
     "section": "unity"
   },
@@ -5333,7 +5300,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "cakey-s-twisted-bakery",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:cakey-s-twisted-bakery",
     "section": "unity"
   },
@@ -5343,7 +5310,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "cat-quest-iii",
-    "notes": "32-bit. Swapchain encoding: gamma",
+    "notes": "32-bit. Swapchain Encoding: Gamma.",
     "source_key": "unity:cat-quest-iii",
     "section": "unity"
   },
@@ -5363,7 +5330,7 @@
     "arch": "X64",
     "status": "working",
     "id": "children-of-morta",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:children-of-morta",
     "section": "unity"
   },
@@ -5373,7 +5340,7 @@
     "arch": "X64",
     "status": "working",
     "id": "children-of-the-sun",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:children-of-the-sun",
     "section": "unity"
   },
@@ -5383,7 +5350,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "circuit-superstars",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:circuit-superstars",
     "section": "unity"
   },
@@ -5401,7 +5368,7 @@
     "arch": "X64",
     "status": "working",
     "id": "cloudpunk",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:cloudpunk",
     "section": "unity"
   },
@@ -5411,7 +5378,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "cloverpit",
-    "notes": "Use DX11 (Second launch option)",
+    "notes": "Use DX11 (second launch option).",
     "source_key": "unity:cloverpit",
     "section": "unity"
   },
@@ -5453,7 +5420,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "copycat",
-    "notes": "Upgrade R10G10B10A2_TYPELESS",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS`.",
     "source_key": "unity:copycat",
     "section": "unity"
   },
@@ -5463,7 +5430,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "core-keeper",
-    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`.",
     "source_key": "unity:core-keeper",
     "section": "unity"
   },
@@ -5473,7 +5440,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "coridden",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:coridden",
     "section": "unity"
   },
@@ -5491,7 +5458,7 @@
     "arch": "X64",
     "status": "working",
     "id": "creature-kitchen",
-    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
     "source_key": "unity:creature-kitchen",
     "section": "unity"
   },
@@ -5501,7 +5468,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "ctrl-alt-ego",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:ctrl-alt-ego",
     "section": "unity"
   },
@@ -5519,7 +5486,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "cuphead",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:cuphead",
     "section": "unity"
   },
@@ -5537,7 +5504,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "database-detective-minor-crimes",
-    "notes": "Works out of the box, but very brightness limited (peaks around 220 nits).",
+    "notes": "Works out of the box, but does not make use of HDR.",
     "source_key": "unity:database-detective-minor-crimes",
     "section": "unity"
   },
@@ -5547,7 +5514,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dave-the-diver",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:dave-the-diver",
     "section": "unity"
   },
@@ -5565,7 +5532,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "deadcore-redux-demo",
-    "notes": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time.",
     "source_key": "unity:deadcore-redux-demo",
     "section": "unity"
   },
@@ -5583,7 +5550,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "deep-rock-survivor",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:deep-rock-survivor",
     "section": "unity"
   },
@@ -5601,7 +5568,7 @@
     "arch": "X64",
     "status": "working",
     "id": "demon-tides",
-    "notes": "Upgrade R11G11B10_FLOAT.",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:demon-tides",
     "section": "unity"
   },
@@ -5637,7 +5604,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dino-topia",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:dino-topia",
     "section": "unity"
   },
@@ -5671,7 +5638,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dracomaton",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:dracomaton",
     "section": "unity"
   },
@@ -5681,7 +5648,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dragon-quest-builders",
-    "notes": "Enable Bloom in-game (can be disabled in addon)",
+    "notes": "Enable Bloom in-game (can be disabled in addon).",
     "source_key": "unity:dragon-quest-builders",
     "section": "unity"
   },
@@ -5691,7 +5658,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "dread-delusion",
-    "notes": "32-bit",
+    "notes": "32-bit.",
     "source_key": "unity:dread-delusion",
     "section": "unity"
   },
@@ -5701,7 +5668,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dread-templar",
-    "notes": "Works out of the box. Crashes when any settings are applied/saved but settings are saved anyways.",
+    "notes": "Works out of the box. Game crashes when settings are applied, but they still save.",
     "source_key": "unity:dread-templar",
     "section": "unity"
   },
@@ -5711,7 +5678,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dreamfall-chapters-the-final-cut",
-    "notes": "Enable Swapchain Proxy. Game save preview pictures are broken.",
+    "notes": "Enable Swapchain Proxy. Save preview images are broken.",
     "source_key": "unity:dreamfall-chapters-the-final-cut",
     "section": "unity"
   },
@@ -5721,7 +5688,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "dredge",
-    "notes": "32-bit",
+    "notes": "32-bit.",
     "source_key": "unity:dredge",
     "section": "unity"
   },
@@ -5739,7 +5706,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "drova-forsaken-kin",
-    "notes": "Use fullscreen windowed borderless. Swapchain encoding set to gamma.",
+    "notes": "Swapchain Encoding: Gamma. Use Borderless Windowed mode.",
     "source_key": "unity:drova-forsaken-kin",
     "section": "unity"
   },
@@ -5749,7 +5716,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dungeons-2",
-    "notes": "Scaling AND Tonemap offset = 1. Main Menu will be black, but everything is fine once loaded in game.",
+    "notes": "Both Compatibility Offsets +1. Main menu is black, but in-game is fine.",
     "source_key": "unity:dungeons-2",
     "section": "unity"
   },
@@ -5759,7 +5726,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dungeons-3",
-    "notes": "Swampchain proxy on.",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:dungeons-3",
     "section": "unity"
   },
@@ -5769,7 +5736,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dungeons-4",
-    "notes": "Change game's Brightness (Gamma) setting to refresh LUT",
+    "notes": "Tonemap/color grading not in real time. Change Brightness (Gamma) in-game to refresh.",
     "source_key": "unity:dungeons-4",
     "section": "unity"
   },
@@ -5779,7 +5746,7 @@
     "arch": "X64",
     "status": "working",
     "id": "dusk",
-    "notes": "Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma.",
     "source_key": "unity:dusk",
     "section": "unity"
   },
@@ -5805,7 +5772,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "dystopika",
-    "notes": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`.",
     "source_key": "unity:dystopika",
     "section": "unity"
   },
@@ -5815,7 +5782,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "eastern-exorcist",
-    "notes": "Both compatibility offsets +1",
+    "notes": "Both Compatibility Offsets +1.",
     "source_key": "unity:eastern-exorcist",
     "section": "unity"
   },
@@ -5825,7 +5792,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "eastshade",
-    "notes": "Click Game Brightness setting and save to refresh LUT",
+    "notes": "Tonemap/color grading not in real time. Change and save Brightness in-game to refresh.",
     "source_key": "unity:eastshade",
     "section": "unity"
   },
@@ -5843,7 +5810,7 @@
     "arch": "X64",
     "status": "working",
     "id": "egging-on",
-    "notes": "Upgrade R10G10B10A2_TYPELESS",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS`.",
     "source_key": "unity:egging-on",
     "section": "unity"
   },
@@ -5853,7 +5820,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "eiyuden-chronicle-hundred-heroes",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:eiyuden-chronicle-hundred-heroes",
     "section": "unity"
   },
@@ -5863,7 +5830,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "eiyuden-chronicle-rising",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:eiyuden-chronicle-rising",
     "section": "unity"
   },
@@ -5873,7 +5840,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "el-paso-elsewhere",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:el-paso-elsewhere",
     "section": "unity"
   },
@@ -5891,7 +5858,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "encased",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:encased",
     "section": "unity"
   },
@@ -5901,7 +5868,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "end-transmission",
-    "notes": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`.",
     "source_key": "unity:end-transmission",
     "section": "unity"
   },
@@ -5911,7 +5878,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "enigma-of-fear",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:enigma-of-fear",
     "section": "unity"
   },
@@ -5931,7 +5898,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "epistory-typing-chronicles",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:epistory-typing-chronicles",
     "section": "unity"
   },
@@ -5941,7 +5908,7 @@
     "arch": "X64",
     "status": "working",
     "id": "ereban-shadow-legacy",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:ereban-shadow-legacy",
     "section": "unity"
   },
@@ -5993,7 +5960,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "fabledom",
-    "notes": "Upgrade R11G11B10_FLOAT. (If game's Anti-aliasing is enabled, Compatibility Blit Copy: Scaling only)",
+    "notes": "Upgrade `R11G11B10_FLOAT`. If in-game Anti-aliasing is enabled, Compatibility Blit Copy: Scaling Only.",
     "source_key": "unity:fabledom",
     "section": "unity"
   },
@@ -6003,7 +5970,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "fallen-aces",
-    "notes": "Both compatibilty offsets +1",
+    "notes": "Both Compatibility Offsets +1.",
     "source_key": "unity:fallen-aces",
     "section": "unity"
   },
@@ -6013,7 +5980,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "fantasy-general-ii",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:fantasy-general-ii",
     "section": "unity"
   },
@@ -6023,7 +5990,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "far-lone-sails",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:far-lone-sails",
     "section": "unity"
   },
@@ -6075,7 +6042,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "firewatch",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:firewatch",
     "section": "unity"
   },
@@ -6085,7 +6052,7 @@
     "arch": "X64",
     "status": "working",
     "id": "five-nights-at-freddy-s-into-the-pit",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:five-nights-at-freddy-s-into-the-pit",
     "section": "unity"
   },
@@ -6095,7 +6062,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "flashback-2",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:flashback-2",
     "section": "unity"
   },
@@ -6105,7 +6072,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "for-the-king",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:for-the-king",
     "section": "unity"
   },
@@ -6115,7 +6082,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "for-the-king-ii",
-    "notes": "Tonemap/color grading not in real time",
+    "notes": "Tonemap/color grading not in real time.",
     "source_key": "unity:for-the-king-ii",
     "section": "unity"
   },
@@ -6125,7 +6092,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "forgotten-23",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:forgotten-23",
     "section": "unity"
   },
@@ -6135,7 +6102,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "front-mission-2-remake",
-    "notes": "Upgrade R10G10B10A2_TYPELESS",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS`.",
     "source_key": "unity:front-mission-2-remake",
     "section": "unity"
   },
@@ -6153,7 +6120,7 @@
     "arch": "X64",
     "status": "working",
     "id": "furi",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:furi",
     "section": "unity"
   },
@@ -6181,7 +6148,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "gatekeeper",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:gatekeeper",
     "section": "unity"
   },
@@ -6199,7 +6166,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "ghost-of-a-tale",
-    "notes": "Enable Swapchain Proxy. Enable Bloom in-game (can be disabled in addon)",
+    "notes": "Enable Swapchain Proxy. Enable Bloom in-game (can be disabled in addon).",
     "source_key": "unity:ghost-of-a-tale",
     "section": "unity"
   },
@@ -6209,7 +6176,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "giggleland-terry-s-vegetable-patch",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:giggleland-terry-s-vegetable-patch",
     "section": "unity"
   },
@@ -6251,7 +6218,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "great-god-grove",
-    "notes": "Upgrade R11G11B10_FLOAT to Output Ratio",
+    "notes": "Upgrade `R11G11B10_FLOAT` to `Output Ratio`.",
     "source_key": "unity:great-god-grove",
     "section": "unity"
   },
@@ -6279,7 +6246,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "gunfire-reborn",
-    "notes": "Upgrade ??????????????",
+    "notes": "Needs unknown resource upgrade.",
     "source_key": "unity:gunfire-reborn",
     "section": "unity"
   },
@@ -6297,8 +6264,18 @@
     "arch": "X64",
     "status": "construction",
     "id": "halve-demo",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:halve-demo",
+    "section": "unity"
+  },
+  {
+    "name": "Hardspace: Shipbreaker",
+    "slug": "unityengine",
+    "arch": "X64",
+    "status": "construction",
+    "id": "hardspace-shipbreaker",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
+    "source_key": "unity:hardspace-shipbreaker",
     "section": "unity"
   },
   {
@@ -6315,7 +6292,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "have-a-nice-death",
-    "notes": "32-bit. Upgrade R11G11B10_FLOAT",
+    "notes": "32-bit. Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:have-a-nice-death",
     "section": "unity"
   },
@@ -6325,7 +6302,7 @@
     "arch": "X64",
     "status": "working",
     "id": "heart-of-the-machine",
-    "notes": "Compatibility Scaling Offset +1",
+    "notes": "Compatibility Scaling Offset +1.",
     "source_key": "unity:heart-of-the-machine",
     "section": "unity"
   },
@@ -6351,7 +6328,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "herdling",
-    "notes": "Disable games's native HDR from game's config file.",
+    "notes": "Disable native HDR in the game's config file.",
     "source_key": "unity:herdling",
     "section": "unity"
   },
@@ -6377,7 +6354,7 @@
     "arch": "X64",
     "status": "working",
     "id": "hollow-cocoon",
-    "notes": "Upgrade R11G11B10_FLOAT. Game's Rendering Quality setting should be 100%",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Set Rendering Quality to 100% in-game.",
     "source_key": "unity:hollow-cocoon",
     "section": "unity"
   },
@@ -6395,7 +6372,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "hordelord",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:hordelord",
     "section": "unity"
   },
@@ -6413,7 +6390,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "house-flipper-2",
-    "notes": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time (change game Saturation setting to refresh)",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time. Change Saturation in-game to refresh.",
     "source_key": "unity:house-flipper-2",
     "section": "unity"
   },
@@ -6439,7 +6416,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "human-fall-flat",
-    "notes": "32-bit. Enable Swapchain Proxy. Both compatibilty offsets +1",
+    "notes": "32-bit. Enable Swapchain Proxy. Both Compatibility Offsets +1.",
     "source_key": "unity:human-fall-flat",
     "section": "unity"
   },
@@ -6457,7 +6434,7 @@
     "arch": "X64",
     "status": "working",
     "id": "hunter-hunter-nen-impact",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:hunter-hunter-nen-impact",
     "section": "unity"
   },
@@ -6485,7 +6462,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "i-know-a-guy-shady-life-simulator",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:i-know-a-guy-shady-life-simulator",
     "section": "unity"
   },
@@ -6495,7 +6472,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "icey",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:icey",
     "section": "unity"
   },
@@ -6505,7 +6482,7 @@
     "arch": "X64",
     "status": "working",
     "id": "in-sound-mind",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:in-sound-mind",
     "section": "unity"
   },
@@ -6515,7 +6492,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "incision",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:incision",
     "section": "unity"
   },
@@ -6533,7 +6510,7 @@
     "arch": "X64",
     "status": "working",
     "id": "inscryption",
-    "notes": "Swapchain Encoding: Gamma, Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma.",
     "source_key": "unity:inscryption",
     "section": "unity"
   },
@@ -6543,7 +6520,7 @@
     "arch": "X64",
     "status": "unknown",
     "id": "inside",
-    "notes": "Use the Luma Framework mod below",
+    "notes": "Use the Luma Framework mod below.",
     "source_key": "unity:inside",
     "section": "unity"
   },
@@ -6601,7 +6578,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "jotunnslayer-hordes-of-hel",
-    "notes": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time.",
     "source_key": "unity:jotunnslayer-hordes-of-hel",
     "section": "unity"
   },
@@ -6611,7 +6588,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "katamari-damacy-reroll",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:katamari-damacy-reroll",
     "section": "unity"
   },
@@ -6621,7 +6598,7 @@
     "arch": "X64",
     "status": "working",
     "id": "kaze-and-the-wild-masks",
-    "notes": "Upgrade R8G8B8A8_TYPELESS to Any size",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
     "source_key": "unity:kaze-and-the-wild-masks",
     "section": "unity"
   },
@@ -6631,8 +6608,18 @@
     "arch": "X64",
     "status": "construction",
     "id": "keep-talking-and-nobody-explodes",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:keep-talking-and-nobody-explodes",
+    "section": "unity"
+  },
+  {
+    "name": "Kerbal Space Program",
+    "slug": "unityengine",
+    "arch": "X64",
+    "status": "construction",
+    "id": "kerbal-space-program",
+    "notes": "Swapchain Encoding: Gamma.",
+    "source_key": "unity:kerbal-space-program",
     "section": "unity"
   },
   {
@@ -6641,7 +6628,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "keywe",
-    "notes": "Tonemap/color grading not in real time",
+    "notes": "Tonemap/color grading not in real time.",
     "source_key": "unity:keywe",
     "section": "unity"
   },
@@ -6651,7 +6638,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "kill-knight",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:kill-knight",
     "section": "unity"
   },
@@ -6661,7 +6648,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "killer-frequency",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:killer-frequency",
     "section": "unity"
   },
@@ -6687,7 +6674,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "kona",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:kona",
     "section": "unity"
   },
@@ -6721,7 +6708,7 @@
     "arch": "X64",
     "status": "working",
     "id": "lego-bricktales",
-    "notes": "Upgrade ??????????????",
+    "notes": "Needs unknown resource upgrade.",
     "source_key": "unity:lego-bricktales",
     "section": "unity"
   },
@@ -6739,7 +6726,7 @@
     "arch": "X64",
     "status": "working",
     "id": "lego-voyagers",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:lego-voyagers",
     "section": "unity"
   },
@@ -6773,7 +6760,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "little-kitty-big-city",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:little-kitty-big-city",
     "section": "unity"
   },
@@ -6783,7 +6770,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "little-noah-scion-of-paradise",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:little-noah-scion-of-paradise",
     "section": "unity"
   },
@@ -6793,7 +6780,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "little-witch-in-the-woods",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:little-witch-in-the-woods",
     "section": "unity"
   },
@@ -6827,7 +6814,7 @@
     "arch": "X64",
     "status": "working",
     "id": "lost-in-random",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:lost-in-random",
     "section": "unity"
   },
@@ -6845,7 +6832,7 @@
     "arch": "X64",
     "status": "working",
     "id": "lost-in-vivo",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:lost-in-vivo",
     "section": "unity"
   },
@@ -6881,7 +6868,7 @@
     "arch": "X64",
     "status": "working",
     "id": "lumines-arise",
-    "notes": "Upgrade R11G11B10_FLOAT by Output Ratio",
+    "notes": "Upgrade `R11G11B10_FLOAT` to `Output Ratio`.",
     "source_key": "unity:lumines-arise",
     "section": "unity"
   },
@@ -6891,7 +6878,7 @@
     "arch": "X64",
     "status": "working",
     "id": "lysfanga-the-time-shift-warrior",
-    "notes": "Upgrade R11G11B10_FLOAT. Compatibilty Scaling offset +1.",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Compatibility Scaling Offset +1.",
     "source_key": "unity:lysfanga-the-time-shift-warrior",
     "section": "unity"
   },
@@ -6901,7 +6888,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "mage-arena",
-    "notes": "Upgrade `R8G8R8A8_TYPELESS` `Any Size`",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
     "source_key": "unity:mage-arena",
     "section": "unity"
   },
@@ -6911,7 +6898,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "mages-of-mystralia",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:mages-of-mystralia",
     "section": "unity"
   },
@@ -6921,7 +6908,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "mai-child-of-ages",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:mai-child-of-ages",
     "section": "unity"
   },
@@ -6931,7 +6918,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "maid-of-sker",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:maid-of-sker",
     "section": "unity"
   },
@@ -6965,7 +6952,7 @@
     "arch": "X64",
     "status": "working",
     "id": "metal-hellsinger",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:metal-hellsinger",
     "section": "unity"
   },
@@ -6991,7 +6978,7 @@
     "arch": "X64",
     "status": "working",
     "id": "minishoot-adventures",
-    "notes": "Compatibility Scaling offset +1.",
+    "notes": "Compatibility Scaling Offset +1.",
     "source_key": "unity:minishoot-adventures",
     "section": "unity"
   },
@@ -7017,7 +7004,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "monster-train",
-    "notes": "Upgrade ??????????????",
+    "notes": "Needs unknown resource upgrade.",
     "source_key": "unity:monster-train",
     "section": "unity"
   },
@@ -7035,7 +7022,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "monument-valley",
-    "notes": "Swapchain encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:monument-valley",
     "section": "unity"
   },
@@ -7045,7 +7032,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "monument-valley-2",
-    "notes": "Swapchain encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:monument-valley-2",
     "section": "unity"
   },
@@ -7055,7 +7042,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "moonlighter",
-    "notes": "swapchain (enable proxy ?)",
+    "notes": "Unknown if Swapchain Proxy is needed.",
     "source_key": "unity:moonlighter",
     "section": "unity"
   },
@@ -7065,7 +7052,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "morbid-metal-demo",
-    "notes": "Upgrade ??????????????",
+    "notes": "Needs unknown resource upgrade.",
     "source_key": "unity:morbid-metal-demo",
     "section": "unity"
   },
@@ -7075,7 +7062,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "mouthwashing",
-    "notes": "Use borderless. Both compatibilty offsets +1. Upgrade R8G8B8A8_TYPELESS to Output Ratio.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio`. Both Compatibility Offsets +1. Use Borderless Windowed mode.",
     "source_key": "unity:mouthwashing",
     "section": "unity"
   },
@@ -7085,7 +7072,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "my-friend-pedro",
-    "notes": "Enable Swapchain Proxy. Tonemap/CG not in real time (restart level to reload)",
+    "notes": "Enable Swapchain Proxy. Tonemap/color grading not in real time. Restart the level to refresh.",
     "source_key": "unity:my-friend-pedro",
     "section": "unity"
   },
@@ -7095,7 +7082,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "my-friendly-neighborhood",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:my-friendly-neighborhood",
     "section": "unity"
   },
@@ -7105,7 +7092,7 @@
     "arch": "X64",
     "status": "working",
     "id": "my-summer-car",
-    "notes": "Disable in-game HDR. Enable Swapchain Proxy, Encoding: Gamma.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Disable in-game HDR.",
     "source_key": "unity:my-summer-car",
     "section": "unity"
   },
@@ -7123,7 +7110,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "necropolis-brutal-edition",
-    "notes": "32-bit. ReShade can be [asi-loaded](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases)",
+    "notes": "32-bit. ReShade can be loaded with [ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader/releases).",
     "source_key": "unity:necropolis-brutal-edition",
     "section": "unity"
   },
@@ -7133,7 +7120,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "neon-abyss",
-    "notes": "Upgrade Upgrade_R16G16B16A16_TYPELESS. Enable Swapchain Proxy",
+    "notes": "Upgrade `R16G16B16A16_TYPELESS`. Enable Swapchain Proxy.",
     "source_key": "unity:neon-abyss",
     "section": "unity"
   },
@@ -7143,7 +7130,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "neoverse",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:neoverse",
     "section": "unity"
   },
@@ -7153,7 +7140,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "new-super-lucky-s-tale",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:new-super-lucky-s-tale",
     "section": "unity"
   },
@@ -7179,7 +7166,7 @@
     "arch": "X64",
     "status": "working",
     "id": "no-rest-for-the-wicked",
-    "notes": "Upgrade R11G11B10_FLOAT (Output Ratio if using upscaling)",
+    "notes": "Upgrade `R11G11B10_FLOAT` (to `Output Ratio` if using upscaling).",
     "source_key": "unity:no-rest-for-the-wicked",
     "section": "unity"
   },
@@ -7189,7 +7176,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "nocturnal",
-    "notes": "Upgrade R10G10B10A2_TYPELESS",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS`.",
     "source_key": "unity:nocturnal",
     "section": "unity"
   },
@@ -7199,7 +7186,7 @@
     "arch": "X64",
     "status": "working",
     "id": "node-the-last-favor-of-the-antarii",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:node-the-last-favor-of-the-antarii",
     "section": "unity"
   },
@@ -7225,7 +7212,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "nottolot",
-    "notes": "Upgrade R11G11B10_FLOAT. Both compatibilty offsets +1.",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Both Compatibility Offsets +1.",
     "source_key": "unity:nottolot",
     "section": "unity"
   },
@@ -7235,7 +7222,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "nova-lands",
-    "notes": "swapchain (enable proxy ?)",
+    "notes": "Unknown if Swapchain Proxy is needed.",
     "source_key": "unity:nova-lands",
     "section": "unity"
   },
@@ -7263,7 +7250,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "oddworld-soulstorm-enhanced-edition",
-    "notes": "Upgrade R10G10B10A2_TYPELESS. Tonemap/CG not in real time (restart checkpoint/level to reload)",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS`. Tonemap/color grading not in real time. Restart the checkpoint or level to refresh.",
     "source_key": "unity:oddworld-soulstorm-enhanced-edition",
     "section": "unity"
   },
@@ -7297,7 +7284,7 @@
     "arch": "X64",
     "status": "working",
     "id": "operation-wolf-returns-first-mission",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:operation-wolf-returns-first-mission",
     "section": "unity"
   },
@@ -7315,7 +7302,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "order-13",
-    "notes": "Upgrade R11G11B10_FLOAT. Tonemap/color grading not in real time (change Brightness in game settings to reload)",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time. Change Brightness in-game to refresh.",
     "source_key": "unity:order-13",
     "section": "unity"
   },
@@ -7333,7 +7320,7 @@
     "arch": "X64",
     "status": "working",
     "id": "outer-wilds",
-    "notes": "Tonemap/color grading not in real time",
+    "notes": "Tonemap/color grading not in real time.",
     "source_key": "unity:outer-wilds",
     "section": "unity"
   },
@@ -7351,7 +7338,7 @@
     "arch": "X86",
     "status": "working",
     "id": "overcooked",
-    "notes": "32-bit. Enable Swapchain Proxy, Encoding: Gamma",
+    "notes": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:overcooked",
     "section": "unity"
   },
@@ -7361,7 +7348,7 @@
     "arch": "X64",
     "status": "working",
     "id": "overcooked-2",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:overcooked-2",
     "section": "unity"
   },
@@ -7371,7 +7358,7 @@
     "arch": "X64",
     "status": "working",
     "id": "overcooked-all-you-can-eat",
-    "notes": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. R8G8B8A8_TYPELESS Upgrade to Output ratio or Any Size",
+    "notes": "64-bit. Upgrade `R8G8B8A8_TYPELESS` to `Output Ratio` or `Any Size`. Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:overcooked-all-you-can-eat",
     "section": "unity"
   },
@@ -7381,7 +7368,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "oxenfree",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:oxenfree",
     "section": "unity"
   },
@@ -7391,7 +7378,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "oxenfree-ii-lost-signals",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:oxenfree-ii-lost-signals",
     "section": "unity"
   },
@@ -7401,7 +7388,7 @@
     "arch": "X64",
     "status": "unknown",
     "id": "papers-please",
-    "notes": "Swapchain Encoding: Gamma. Does not really work, output is clamped.",
+    "notes": "Swapchain Encoding: Gamma. Does not make use of HDR and color grading does not work (UI-based game).",
     "source_key": "unity:papers-please",
     "section": "unity"
   },
@@ -7419,7 +7406,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "party-club",
-    "notes": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`.",
     "source_key": "unity:party-club",
     "section": "unity"
   },
@@ -7437,7 +7424,7 @@
     "arch": "X64",
     "status": "working",
     "id": "peak",
-    "notes": "Use DX11",
+    "notes": "Use DX11.",
     "source_key": "unity:peak",
     "section": "unity"
   },
@@ -7463,7 +7450,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "phasmophobia",
-    "notes": "Needs testing.",
+    "notes": "Lacks testing.",
     "source_key": "unity:phasmophobia",
     "section": "unity"
   },
@@ -7481,7 +7468,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "phoenix-wright-ace-attorney-trilogy",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma. Artwork is what it is.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Does not make use of HDR.",
     "source_key": "unity:phoenix-wright-ace-attorney-trilogy",
     "section": "unity"
   },
@@ -7491,7 +7478,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "pillars-of-eternity",
-    "notes": "Enable Swapchain Proxy. Set swapchain encoding to Gamma. Set scaling and tonemap offset to 1.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Both Compatibility Offsets +1.",
     "source_key": "unity:pillars-of-eternity",
     "section": "unity"
   },
@@ -7535,7 +7522,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "playing-kafka",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:playing-kafka",
     "section": "unity"
   },
@@ -7553,7 +7540,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "pony-island",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma. Not very impactful HDR.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Minimal HDR impact.",
     "source_key": "unity:pony-island",
     "section": "unity"
   },
@@ -7579,7 +7566,7 @@
     "arch": "X64",
     "status": "unknown",
     "id": "potion-craft-alchemist-simulator",
-    "notes": "Custom rendering, broken with the mod.",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma. Does not make use of HDR and color grading does not work (UI-based game). Some textures are broken.",
     "source_key": "unity:potion-craft-alchemist-simulator",
     "section": "unity"
   },
@@ -7607,7 +7594,7 @@
     "arch": "X64",
     "status": "unknown",
     "id": "prince-of-persia-the-lost-crown",
-    "notes": "Color grading unaffected (other than Peak and UI Brightness). Use the Luma Framework mod below",
+    "notes": "Color grading unaffected (except Peak and UI Brightness). Use the Luma Framework mod below.",
     "source_key": "unity:prince-of-persia-the-lost-crown",
     "section": "unity"
   },
@@ -7625,7 +7612,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "quern-undying-thoughts",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:quern-undying-thoughts",
     "section": "unity"
   },
@@ -7633,7 +7620,7 @@
     "name": "Raft",
     "slug": "unityengine",
     "arch": "X64",
-    "status": "construction",
+    "status": "working",
     "id": "raft",
     "section": "unity"
   },
@@ -7677,7 +7664,7 @@
     "arch": "X64",
     "status": "working",
     "id": "reka",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:reka",
     "section": "unity"
   },
@@ -7695,7 +7682,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "r-e-p-o",
-    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`.",
     "source_key": "unity:r-e-p-o",
     "section": "unity"
   },
@@ -7718,10 +7705,10 @@
   {
     "name": "Return of the Obra Dinn",
     "slug": "unityengine",
-    "arch": "X64",
+    "arch": "X86",
     "status": "unknown",
     "id": "return-of-the-obra-dinn",
-    "notes": "Does not work.",
+    "notes": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma. Does not make use of HDR and color grading does not work.",
     "source_key": "unity:return-of-the-obra-dinn",
     "section": "unity"
   },
@@ -7731,7 +7718,7 @@
     "arch": "X64",
     "status": "working",
     "id": "reveil",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:reveil",
     "section": "unity"
   },
@@ -7757,7 +7744,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "road-96-mile-0",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:road-96-mile-0",
     "section": "unity"
   },
@@ -7767,7 +7754,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "road-redemption",
-    "notes": "Tonemap/color grading not in real time",
+    "notes": "Tonemap/color grading not in real time.",
     "source_key": "unity:road-redemption",
     "section": "unity"
   },
@@ -7785,7 +7772,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "ruined-king-a-league-of-legends-story",
-    "notes": "Pause menu background is broken",
+    "notes": "Pause menu background is broken.",
     "source_key": "unity:ruined-king-a-league-of-legends-storytm",
     "section": "unity"
   },
@@ -7837,7 +7824,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "sektori",
-    "notes": "32-bit. Upgrade R11G11B10_FLOAT",
+    "notes": "32-bit. Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:sektori",
     "section": "unity"
   },
@@ -7847,7 +7834,7 @@
     "arch": "X64",
     "status": "working",
     "id": "shadow-labyrinth",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:shadow-labyrinth",
     "section": "unity"
   },
@@ -7857,7 +7844,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "shadow-of-the-road-demo",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:shadow-of-the-road-demo",
     "section": "unity"
   },
@@ -7867,7 +7854,7 @@
     "arch": "X64",
     "status": "working",
     "id": "shadows-awakening",
-    "notes": "Tonemap/color grading not in real time",
+    "notes": "Tonemap/color grading not in real time.",
     "source_key": "unity:shadows-awakening",
     "section": "unity"
   },
@@ -7877,7 +7864,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "shadows-of-doubt",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:shadows-of-doubt",
     "section": "unity"
   },
@@ -7911,7 +7898,7 @@
     "arch": "X64",
     "status": "working",
     "id": "shift-87",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:shift-87",
     "section": "unity"
   },
@@ -7921,7 +7908,7 @@
     "arch": "X64",
     "status": "working",
     "id": "silver-pines",
-    "notes": "Flickering warning in addon, only in title menu on very first launch when no save file is created yet",
+    "notes": "Addon shows a flickering warning in the title menu on first launch only (before a save file exists).",
     "source_key": "unity:silver-pines",
     "section": "unity"
   },
@@ -7931,7 +7918,7 @@
     "arch": "X64",
     "status": "working",
     "id": "skate-story",
-    "notes": "Upgrade R11G11B10_FLOAT. Disable in-game HDR",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Disable in-game HDR.",
     "source_key": "unity:skate-story",
     "section": "unity"
   },
@@ -7941,7 +7928,7 @@
     "arch": "X64",
     "status": "working",
     "id": "sker-ritual",
-    "notes": "Upgrade R11G11B10_FLOAT. Open game graphic settings and hit Apply to refresh Tonemap/Color grading.",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Tonemap/color grading not in real time. Click Apply in graphics settings to refresh.",
     "source_key": "unity:sker-ritual",
     "section": "unity"
   },
@@ -8015,7 +8002,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "songs-of-silence",
-    "notes": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT. Compatibility Scaling offset +2.",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`. Compatibility Scaling Offset +2.",
     "source_key": "unity:songs-of-silence",
     "section": "unity"
   },
@@ -8025,7 +8012,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "soulstone-survivors",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:soulstone-survivors",
     "section": "unity"
   },
@@ -8035,7 +8022,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "space-crew",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:space-crew",
     "section": "unity"
   },
@@ -8045,7 +8032,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "spacebase-startopia",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:spacebase-startopia",
     "section": "unity"
   },
@@ -8071,7 +8058,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "spellforce-conquest-of-eo",
-    "notes": "swapchain (enable proxy ?)",
+    "notes": "Unknown if Swapchain Proxy is needed.",
     "source_key": "unity:spellforce-conquest-of-eo",
     "section": "unity"
   },
@@ -8081,7 +8068,7 @@
     "arch": "X64",
     "status": "working",
     "id": "spiritfall",
-    "notes": "Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Enable Swapchain Proxy.",
     "source_key": "unity:spiritfall",
     "section": "unity"
   },
@@ -8135,7 +8122,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "streets-of-rogue",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:streets-of-rogue",
     "section": "unity"
   },
@@ -8169,7 +8156,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "summoner-s-war-chronicles",
-    "notes": "Enable Bloom in game settings.",
+    "notes": "Enable Bloom in-game.",
     "source_key": "unity:summoner-s-war-chronicles",
     "section": "unity"
   },
@@ -8179,7 +8166,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "sunless-skies-sovereign-edition",
-    "notes": "32-bit",
+    "notes": "32-bit.",
     "source_key": "unity:sunless-skies-sovereign-edition",
     "section": "unity"
   },
@@ -8197,7 +8184,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "super-crazy-rhythm-castle",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:super-crazy-rhythm-castle",
     "section": "unity"
   },
@@ -8207,7 +8194,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "superhot",
-    "notes": "64 bit, Swapchain Encoding: Gamma.",
+    "notes": "64-bit. Swapchain Encoding: Gamma.",
     "source_key": "unity:superhot",
     "section": "unity"
   },
@@ -8217,7 +8204,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "superhot-mind-control-delete",
-    "notes": "32 bit, Enable Swapchain Proxy, Swapchain Encoding: Gamma.",
+    "notes": "32-bit. Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:superhot-mind-control-delete",
     "section": "unity"
   },
@@ -8235,7 +8222,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "sworn",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:sworn",
     "section": "unity"
   },
@@ -8245,7 +8232,7 @@
     "arch": "X64",
     "status": "working",
     "id": "syberia-remastered",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:syberia-remastered",
     "section": "unity"
   },
@@ -8255,7 +8242,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "syberia-the-world-before",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:syberia-the-world-before",
     "section": "unity"
   },
@@ -8273,7 +8260,7 @@
     "arch": "X64",
     "status": "working",
     "id": "tainted-grail-conquest",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:tainted-grail-conquest",
     "section": "unity"
   },
@@ -8291,7 +8278,7 @@
     "arch": "X64",
     "status": "working",
     "id": "tales-of-berseria-remastered",
-    "notes": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS. FMV anime cutscenes also affected",
+    "notes": "64-bit. Upgrade `R8G8B8A8_TYPELESS`. Enable Swapchain Proxy. Swapchain Encoding: Gamma. FMV anime cutscenes are also affected.",
     "source_key": "unity:tales-of-berseria-remastered",
     "section": "unity"
   },
@@ -8301,7 +8288,7 @@
     "arch": "X64",
     "status": "working",
     "id": "tales-of-the-shire-a-the-lord-of-the-rings-game",
-    "notes": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS",
+    "notes": "64-bit. Upgrade `R8G8B8A8_TYPELESS`. Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:tales-of-the-shire-a-the-lord-of-the-ringstm-game",
     "section": "unity"
   },
@@ -8311,7 +8298,7 @@
     "arch": "X64",
     "status": "working",
     "id": "tales-of-xillia-remastered",
-    "notes": "64-bit. Enable Swapchain Proxy, Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS",
+    "notes": "64-bit. Upgrade `R8G8B8A8_TYPELESS`. Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:tales-of-xillia-remastered",
     "section": "unity"
   },
@@ -8321,7 +8308,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "teenage-mutant-ninja-turtles-mutants-unleashed",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:teenage-mutant-ninja-turtles-mutants-unleashed",
     "section": "unity"
   },
@@ -8331,7 +8318,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "terratech",
-    "notes": "Enable Swapchain Proxy, Encoding: Gamma",
+    "notes": "Enable Swapchain Proxy. Swapchain Encoding: Gamma.",
     "source_key": "unity:terratech",
     "section": "unity"
   },
@@ -8341,7 +8328,7 @@
     "arch": "X64",
     "status": "working",
     "id": "thalassomania",
-    "notes": "Swapchain Encoding: Gamma. Upgrade R8G8B8A8_TYPELESS to Any Size.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS` to `Any Size`. Swapchain Encoding: Gamma.",
     "source_key": "unity:thalassomania",
     "section": "unity"
   },
@@ -8385,7 +8372,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "the-karters-2-turbo-charged",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:the-karters-2-turbo-charged",
     "section": "unity"
   },
@@ -8395,7 +8382,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "the-knightling",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:the-knightling",
     "section": "unity"
   },
@@ -8445,7 +8432,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "the-pedestrian",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:the-pedestrian",
     "section": "unity"
   },
@@ -8463,7 +8450,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "the-rogue-prince-of-persia",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:the-rogue-prince-of-persia",
     "section": "unity"
   },
@@ -8527,7 +8514,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "the-upturned",
-    "notes": "Upgrade R11G11B10_FLOAT. Compatibility Scaling offset +1",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Compatibility Scaling Offset +1.",
     "source_key": "unity:the-upturned",
     "section": "unity"
   },
@@ -8545,7 +8532,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "the-wandering-village",
-    "notes": "Enable Swapchain Proxy. Not very bright.",
+    "notes": "Enable Swapchain Proxy. Image is quite dim.",
     "source_key": "unity:the-wandering-village",
     "section": "unity"
   },
@@ -8571,7 +8558,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "tin-can",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:tin-can",
     "section": "unity"
   },
@@ -8581,7 +8568,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "tinykin",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:tinykin",
     "section": "unity"
   },
@@ -8623,7 +8610,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "ultimate-chicken-horse",
-    "notes": "Swapchain Encoding: Gamma. Not very impactful HDR.",
+    "notes": "Swapchain Encoding: Gamma. Minimal HDR impact.",
     "source_key": "unity:ultimate-chicken-horse",
     "section": "unity"
   },
@@ -8633,7 +8620,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "untitled-goose-game",
-    "notes": "Enable Swapchain Proxy. Not very impactful HDR.",
+    "notes": "Enable Swapchain Proxy. Minimal HDR impact.",
     "source_key": "unity:untitled-goose-game",
     "section": "unity"
   },
@@ -8661,7 +8648,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "touhou-dystopian",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:touhou-dystopian",
     "section": "unity"
   },
@@ -8671,7 +8658,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "towa-and-the-guardians-of-the-sacred-tree",
-    "notes": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT`.",
     "source_key": "unity:towa-and-the-guardians-of-the-sacred-tree",
     "section": "unity"
   },
@@ -8681,7 +8668,7 @@
     "arch": "X86",
     "status": "construction",
     "id": "towaga-among-shadows",
-    "notes": "32-bit. Enable Swapchain Proxy. Enable Post-processing in game settings.",
+    "notes": "32-bit. Enable Swapchain Proxy. Enable Post-Processing in-game.",
     "source_key": "unity:towaga-among-shadows",
     "section": "unity"
   },
@@ -8691,7 +8678,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "trailmakers",
-    "notes": "Enable Post Processing (any quality) and Internal HDR in game settings",
+    "notes": "Enable Post-Processing (any quality) and Internal HDR in-game.",
     "source_key": "unity:trailmakers",
     "section": "unity"
   },
@@ -8725,7 +8712,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "turbo-golf-racing",
-    "notes": "Enable Post-Processing in game's graphics settings.",
+    "notes": "Enable Post-Processing in-game.",
     "source_key": "unity:turbo-golf-racing",
     "section": "unity"
   },
@@ -8743,7 +8730,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "two-point-hospital",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:two-point-hospital",
     "section": "unity"
   },
@@ -8753,7 +8740,7 @@
     "arch": "X64",
     "status": "working",
     "id": "ultrakill",
-    "notes": "Swapchain Encoding: Gamma",
+    "notes": "Swapchain Encoding: Gamma.",
     "source_key": "unity:ultrakill",
     "section": "unity"
   },
@@ -8763,7 +8750,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "ultros",
-    "notes": "Enable Color Grading in game settings.",
+    "notes": "Enable Color Grading in-game.",
     "source_key": "unity:ultros",
     "section": "unity"
   },
@@ -8773,7 +8760,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "undying",
-    "notes": "Upgrade R11G11B10_FLOAT (>= Output_Ratio) if using FSR1",
+    "notes": "Upgrade `R11G11B10_FLOAT` to `Output Ratio` or `Any Size` if using FSR1.",
     "source_key": "unity:undying",
     "section": "unity"
   },
@@ -8783,7 +8770,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "unruly-heroes",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:unruly-heroes",
     "section": "unity"
   },
@@ -8793,7 +8780,7 @@
     "arch": "X64",
     "status": "working",
     "id": "v-rising",
-    "notes": "Toggle Pause or Options menu in solo to refresh LUT. In multi stay under the sun or in Graphic settings Calibrate Brightness > Confirm (leave 50 default value)",
+    "notes": "To refresh the LUT in solo, toggle the Pause or Options menu. In multiplayer, stand in sunlight, or open Graphics settings > Calibrate Brightness > Confirm (leave at default 50).",
     "source_key": "unity:v-rising",
     "section": "unity"
   },
@@ -8803,7 +8790,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "valley",
-    "notes": "Enable Swapchain Proxy",
+    "notes": "Enable Swapchain Proxy.",
     "source_key": "unity:valley",
     "section": "unity"
   },
@@ -8813,7 +8800,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "viewfinder",
-    "notes": "Upgrade R11G11B10_FLOAT. Enable Post-processing in game settings.",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Enable Post-Processing in-game.",
     "source_key": "unity:viewfinder",
     "section": "unity"
   },
@@ -8833,7 +8820,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "void-crew",
-    "notes": "Upgrade R11G11B10_FLOAT. DLSS clamps colors to bt709",
+    "notes": "Upgrade `R11G11B10_FLOAT`. DLSS clamps colors to BT.709.",
     "source_key": "unity:void-crew",
     "section": "unity"
   },
@@ -8903,7 +8890,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "wasteland-3",
-    "notes": "Upgrade R11G11B10_FLOAT. Enable Swapchain Proxy. Compatibility Scaling offset +1",
+    "notes": "Upgrade `R11G11B10_FLOAT`. Enable Swapchain Proxy. Compatibility Scaling Offset +1.",
     "source_key": "unity:wasteland-3",
     "section": "unity"
   },
@@ -8913,7 +8900,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "wavetale",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:wavetale",
     "section": "unity"
   },
@@ -8923,7 +8910,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "we-were-here-expeditions-the-friendship",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:we-were-here-expeditions-the-friendship",
     "section": "unity"
   },
@@ -8949,7 +8936,7 @@
     "arch": "X64",
     "status": "working",
     "id": "wicked-seed",
-    "notes": "Upgrade R8G8B8A8_TYPELESS. Game settings: Scaling Resolution 100%, Borderless Windowed.",
+    "notes": "Upgrade `R8G8B8A8_TYPELESS`. Set Scaling Resolution to 100% and use Borderless Windowed mode in-game.",
     "source_key": "unity:wicked-seed",
     "section": "unity"
   },
@@ -8967,7 +8954,7 @@
     "arch": "X64",
     "status": "working",
     "id": "windblown",
-    "notes": "Upgrade R10G10B10A2_TYPELESS & R11G11B10_FLOAT if using FSR1",
+    "notes": "Upgrade `R10G10B10A2_TYPELESS` and `R11G11B10_FLOAT` if using FSR1.",
     "source_key": "unity:windblown",
     "section": "unity"
   },
@@ -8985,7 +8972,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "witchspring-r-the-story-of-pieberry",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:witchspring-r-the-story-of-pieberry",
     "section": "unity"
   },
@@ -8995,7 +8982,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "wizard-with-a-gun",
-    "notes": "Enable Swapchain Proxy. Recommend raising highlights quite a bit as highlights are quite dim otherwise.",
+    "notes": "Enable Swapchain Proxy. Raise Highlights significantly, as they are quite dim otherwise.",
     "source_key": "unity:wizard-with-a-gun",
     "section": "unity"
   },
@@ -9023,7 +9010,7 @@
     "arch": "X64",
     "status": "construction",
     "id": "yooka-replaylee",
-    "notes": "Upgrade R11G11B10_FLOAT",
+    "notes": "Upgrade `R11G11B10_FLOAT`.",
     "source_key": "unity:yooka-replaylee",
     "section": "unity"
   },

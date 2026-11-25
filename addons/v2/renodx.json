@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-16T00:00:00Z",
+  "generated_at": "2026-11-25T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -122,28 +122,6 @@
       ],
       "addon": {
         "slug": "alienisolation"
-      }
-    },
-    {
-      "id": "against-the-storm",
-      "name": "Against the Storm",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1336490",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Against the Storm.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
       }
     },
     {
@@ -334,7 +312,7 @@
     {
       "id": "assassin-s-creed-iii-original",
       "name": "Assassin’s Creed® III Original",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -942,6 +920,53 @@
       }
     },
     {
+      "id": "batman-arkham-city-goty",
+      "name": "Batman: Arkham City GOTY",
+      "architecture": "X86",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "200260",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "batman-arkham-city-goty"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://github.com/ldavid1994/renodx/releases/tag/batmanac-snapshot",
+        "message": {
+          "id": "renodx.external.github",
+          "fallback_text": "Get the add-on from GitHub, then install the downloaded file."
+        }
+      },
+      "constraints": {
+        "required_api": ["D3D11"]
+      },
+      "guidance": [
+        {
+          "id": "renodx.batman-arkham-city-goty.directx11",
+          "kind": "game_setting",
+          "message_id": "renodx.batman-arkham-city-goty.directx11",
+          "fallback_text": "Enable DirectX 11 in the game's launcher settings.",
+          "settings": [
+            {
+              "name": "DirectX 11",
+              "value": "On"
+            }
+          ]
+        },
+        {
+          "id": "renodx.batman-arkham-city-goty.dlaa_helper",
+          "kind": "compatibility",
+          "message_id": "renodx.batman-arkham-city-goty.dlaa_helper",
+          "fallback_text": "RenderPilot installs only the HDR add-on (renodx-batmanac.addon32). The optional DLAA/FSR helper executable (renodx-batmanac-dlaa-host64.exe) and external upscaler DLLs must be installed manually from the GitHub release."
+        }
+      ]
+    },
+    {
       "id": "berserk-and-the-band-of-the-hawk",
       "name": "BERSERK and the Band of the Hawk",
       "architecture": "X64",
@@ -1121,7 +1146,15 @@
       "addon": {
         "slug": "CODBLOPS2",
         "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODBLOPS2.addon32"
-      }
+      },
+      "guidance": [
+        {
+          "id": "renodx.main.call.of.duty.black.ops.ii.1",
+          "message_id": "renodx.main.call.of.duty.black.ops.ii.1",
+          "kind": "warning",
+          "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban."
+        }
+      ]
     },
     {
       "id": "call-of-duty-ghosts",
@@ -1138,7 +1171,15 @@
       "addon": {
         "slug": "CODGHOSTS",
         "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODGHOSTS.addon64"
-      }
+      },
+      "guidance": [
+        {
+          "id": "renodx.main.call.of.duty.ghosts.1",
+          "message_id": "renodx.main.call.of.duty.ghosts.1",
+          "kind": "warning",
+          "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban."
+        }
+      ]
     },
     {
       "id": "call-of-duty-black-ops-cold-war",
@@ -1155,7 +1196,15 @@
       "addon": {
         "slug": "CODColdWar",
         "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODColdWar.addon64"
-      }
+      },
+      "guidance": [
+        {
+          "id": "renodx.main.call.of.duty.black.ops.cold.war.1",
+          "message_id": "renodx.main.call.of.duty.black.ops.cold.war.1",
+          "kind": "warning",
+          "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban."
+        }
+      ]
     },
     {
       "id": "call-of-juarez",
@@ -1462,28 +1511,6 @@
       ],
       "addon": {
         "slug": "darksouls"
-      }
-    },
-    {
-      "id": "darkest-dungeon-ii",
-      "name": "Darkest Dungeon® II",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1940340",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Darkest Dungeon II.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
       }
     },
     {
@@ -2697,50 +2724,6 @@
       }
     },
     {
-      "id": "hardspace-shipbreaker",
-      "name": "Hardspace: Shipbreaker",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1161580",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Shipbreaker.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
-      }
-    },
-    {
-      "id": "heaven-burns-red",
-      "name": "Heaven Burns Red",
-      "architecture": "X64",
-      "status": "working",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1973710",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "HeavenBurnsRed.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_hbr",
-        "source": "https://pmnoxx.github.io/renodx/renodx-_hbr.addon64"
-      }
-    },
-    {
       "id": "helldivers-2",
       "name": "HELLDIVERS™ 2",
       "architecture": "X64",
@@ -2913,28 +2896,6 @@
       }
     },
     {
-      "id": "ixion",
-      "name": "IXION",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1113120",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "Ixion.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
-      }
-    },
-    {
       "id": "james-cameron-s-avatar-the-game",
       "name": "James Cameron’s Avatar™: The Game",
       "architecture": "X86",
@@ -3016,28 +2977,6 @@
       ],
       "addon": {
         "slug": "karmathedarkworld"
-      }
-    },
-    {
-      "id": "kerbal-space-program",
-      "name": "Kerbal Space Program",
-      "architecture": "X64",
-      "status": "working",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "220200",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "KSP_x64.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_ksp",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_ksp.addon64"
       }
     },
     {
@@ -3270,6 +3209,30 @@
       }
     },
     {
+      "id": "marvel-s-guardians-of-the-galaxy",
+      "name": "Marvel's Guardians Of The Galaxy",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1088850",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "marvel-s-guardians-of-the-galaxy"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/marvelsguardiansofthegalaxy/mods/15",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
+      }
+    },
+    {
       "id": "marvel-s-spider-man-2",
       "name": "Marvel's Spider-Man 2",
       "architecture": "X64",
@@ -3475,7 +3438,7 @@
     {
       "id": "mirror-s-edge",
       "name": "Mirror's Edge",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -3584,7 +3547,7 @@
     {
       "id": "need-for-speedtm-the-run",
       "name": "Need for Speed™ The Run",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -3608,7 +3571,7 @@
     {
       "id": "need-for-speedtm-most-wanted-2012",
       "name": "Need for Speed™ Most Wanted (2012)",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "working",
       "match": [
         {
@@ -4082,23 +4045,6 @@
       ],
       "addon": {
         "slug": "p5r"
-      }
-    },
-    {
-      "id": "persona-5-strikers",
-      "name": "Persona 5 Strikers",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1382330",
-          "tier": 100
-        }
-      ],
-      "addon": {
-        "slug": "_p5s",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_p5s.addon64"
       }
     },
     {
@@ -4796,6 +4742,30 @@
           "fallback_text": "The current mod build does not work on GeForce RTX 50-series GPUs."
         }
       ]
+    },
+    {
+      "id": "sonic-x-shadow-generations",
+      "name": "SONIC X SHADOW GENERATIONS",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2513280",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "sonic-x-shadow-generations"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/sonicxshadowgenerations/mods/25",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
+      }
     },
     {
       "id": "sons-of-the-forest",
@@ -5806,7 +5776,7 @@
       ],
       "addon": {
         "slug": "scct",
-        "source": "https://github.com/ldavid1994/renodx/releases/download/snapshot/renodx-scct.addon32"
+        "source": "https://github.com/ldavid1994/renodx/releases/download/scct-snapshot/renodx-scct.addon32"
       }
     },
     {
@@ -5845,33 +5815,6 @@
       "addon": {
         "slug": "tw-3kingdoms",
         "source": "https://sgtforgery.github.io/renodx/renodx-tw-3kingdoms.addon64"
-      }
-    },
-    {
-      "id": "total-war-warhammer-iii",
-      "name": "Total War: WARHAMMER III",
-      "architecture": "X64",
-      "status": "working",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "1142710",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "twmm.exe",
-          "tier": 70
-        },
-        {
-          "kind": "exe_name",
-          "value": "Warhammer3.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "_univ",
-        "source": "https://github.com/pmnoxx/renodx/releases/download/snapshot/renodx-_univ.addon64"
       }
     },
     {
@@ -5987,7 +5930,7 @@
       "id": "warframe",
       "name": "Warframe",
       "architecture": "X64",
-      "status": "working",
+      "status": "construction",
       "match": [
         {
           "kind": "steam_appid",
@@ -5998,7 +5941,15 @@
       "addon": {
         "slug": "warframe",
         "source": "https://hboyyt.github.io/renodx/renodx-warframe.addon64"
-      }
+      },
+      "guidance": [
+        {
+          "id": "renodx.main.warframe.1",
+          "message_id": "renodx.main.warframe.1",
+          "kind": "warning",
+          "fallback_text": "Some users have reported account bans while using this mod, though whether RenoDX caused them is unconfirmed."
+        }
+      ]
     },
     {
       "id": "warhammer-40-000-darktide",
@@ -6401,7 +6352,28 @@
         "slug": "ue-extended",
         "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
       },
-      "profile_id": "ue_extended"
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.assetto.corsa.competizione.1",
+          "message_id": "renodx.ue.extended.assetto.corsa.competizione.1",
+          "kind": "game_setting",
+          "fallback_text": "Enable the game's native HDR.",
+          "settings": [
+            {
+              "name": "Native HDR",
+              "value": "On"
+            }
+          ]
+        },
+        {
+          "id": "renodx.ue.extended.assetto.corsa.competizione.2",
+          "message_id": "renodx.ue.extended.assetto.corsa.competizione.2",
+          "kind": "compatibility",
+          "fallback_text": "Load into gameplay for the native HDR toggle to take effect."
+        }
+      ],
+      "profile_id": "ue_extended",
+      "processing_path": "native"
     },
     {
       "id": "assetto-corsa-rally",
@@ -7222,7 +7194,16 @@
         "slug": "ue-extended",
         "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
       },
-      "profile_id": "ue_extended"
+      "renodx_config": {
+        "settings": [
+          {
+            "key": "Upgrade_B8G8R8A8_TYPELESS",
+            "value": 1
+          }
+        ]
+      },
+      "profile_id": "ue_extended",
+      "processing_path": "upgrade"
     },
     {
       "id": "destroy-all-humans",
@@ -8066,6 +8047,46 @@
         "slug": "ue-extended",
         "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
       },
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.half.sword.1",
+          "message_id": "renodx.ue.extended.half.sword.1",
+          "kind": "engine_ini",
+          "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.AllowHDR",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.EnableHDROutput",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.Display.OutputDevice",
+                    "value": "3"
+                  },
+                  {
+                    "key": "r.HDR.Display.ColorGamut",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.HDR.UI.CompositeMode",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[SystemSettings]\nr.AllowHDR=1\nr.HDR.EnableHDROutput=1\nr.HDR.Display.OutputDevice=3\nr.HDR.Display.ColorGamut=2\nr.HDR.UI.CompositeMode=1"
+        }
+      ],
       "profile_id": "ue_extended"
     },
     {
@@ -8864,6 +8885,52 @@
         "slug": "ue-extended",
         "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
       },
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.luto.1",
+          "message_id": "renodx.ue.extended.luto.1",
+          "kind": "engine_ini",
+          "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.AllowHDR",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.EnableHDROutput",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.Display.OutputDevice",
+                    "value": "3"
+                  },
+                  {
+                    "key": "r.HDR.Display.ColorGamut",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.HDR.UI.CompositeMode",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[SystemSettings]\nr.AllowHDR=1\nr.HDR.EnableHDROutput=1\nr.HDR.Display.OutputDevice=3\nr.HDR.Display.ColorGamut=2\nr.HDR.UI.CompositeMode=1"
+        },
+        {
+          "id": "renodx.ue.extended.luto.2",
+          "message_id": "renodx.ue.extended.luto.2",
+          "kind": "compatibility",
+          "fallback_text": "UI and some graphical effects cause tonemapping issues; this configuration has limited playtesting."
+        }
+      ],
       "profile_id": "ue_extended"
     },
     {
@@ -9398,7 +9465,79 @@
         "slug": "ue-extended",
         "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
       },
-      "profile_id": "ue_extended"
+      "guidance": [
+        {
+          "id": "renodx.ue_extended.hdr_engine_ini",
+          "kind": "engine_ini",
+          "message_id": "renodx.ue_extended.hdr_engine_ini",
+          "fallback_text": "For the UE5 HDR path, add these settings to Engine.ini.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.AllowHDR",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.EnableHDROutput",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.Display.OutputDevice",
+                    "value": "3"
+                  },
+                  {
+                    "key": "r.HDR.Display.ColorGamut",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.HDR.UI.CompositeMode",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[SystemSettings]\nr.AllowHDR=1\nr.HDR.EnableHDROutput=1\nr.HDR.Display.OutputDevice=3\nr.HDR.Display.ColorGamut=2\nr.HDR.UI.CompositeMode=1",
+          "condition": {
+            "engine": "unreal",
+            "unreal_major": 5
+          }
+        },
+        {
+          "id": "renodx.ue_extended.lut_update",
+          "kind": "engine_ini",
+          "message_id": "renodx.ue_extended.lut_update",
+          "fallback_text": "For UE5.3 and newer, add this setting to enable real-time sliders.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "/Script/Engine.RendererSettings",
+                "entries": [
+                  {
+                    "key": "r.LUT.UpdateEveryFrame",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[/Script/Engine.RendererSettings]\nr.LUT.UpdateEveryFrame=1",
+          "condition": {
+            "engine": "unreal",
+            "unreal_major": 5,
+            "unreal_minor_min": 3
+          }
+        }
+      ],
+      "profile_id": "ue_extended",
+      "processing_path": "upgrade"
     },
     {
       "id": "quarantine-zone-the-last-check",
@@ -10194,7 +10333,28 @@
         "slug": "ue-extended",
         "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
       },
-      "profile_id": "ue_extended"
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.still.wakes.the.deep.1",
+          "message_id": "renodx.ue.extended.still.wakes.the.deep.1",
+          "kind": "game_setting",
+          "fallback_text": "Enable the game's native HDR.",
+          "settings": [
+            {
+              "name": "Native HDR",
+              "value": "On"
+            }
+          ]
+        },
+        {
+          "id": "renodx.ue.extended.still.wakes.the.deep.2",
+          "message_id": "renodx.ue.extended.still.wakes.the.deep.2",
+          "kind": "compatibility",
+          "fallback_text": "RenoDX slider changes do not apply in real time in this game."
+        }
+      ],
+      "profile_id": "ue_extended",
+      "processing_path": "native"
     },
     {
       "id": "stray",
@@ -19013,7 +19173,7 @@
           "id": "renodx.unity.database.detective.minor.crimes.1",
           "message_id": "renodx.unity.database.detective.minor.crimes.1",
           "kind": "compatibility",
-          "fallback_text": "Peak brightness remains limited in some content."
+          "fallback_text": "This game does not make use of HDR."
         }
       ],
       "profile_id": "unity"
@@ -21992,6 +22152,50 @@
       "profile_id": "unity"
     },
     {
+      "id": "hardspace-shipbreaker",
+      "name": "Hardspace: Shipbreaker",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1161580",
+          "tier": 100
+        },
+        {
+          "kind": "exe_name",
+          "value": "Shipbreaker.exe",
+          "tier": 70
+        }
+      ],
+      "addon": {
+        "slug": "unityengine"
+      },
+      "guidance": [
+        {
+          "id": "renodx.unity.reset_display_controls",
+          "kind": "game_setting",
+          "message_id": "renodx.unity.reset_display_controls",
+          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
+        },
+        {
+          "id": "renodx.unity.windowed",
+          "kind": "compatibility",
+          "message_id": "renodx.unity.windowed",
+          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
+        }
+      ],
+      "renodx_config": {
+        "settings": [
+          {
+            "key": "Upgrade_R11G11B10_FLOAT",
+            "value": 1
+          }
+        ]
+      },
+      "profile_id": "unity"
+    },
+    {
       "id": "haste",
       "name": "Haste",
       "architecture": "X64",
@@ -23350,6 +23554,50 @@
       "profile_id": "unity"
     },
     {
+      "id": "kerbal-space-program",
+      "name": "Kerbal Space Program",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "220200",
+          "tier": 100
+        },
+        {
+          "kind": "exe_name",
+          "value": "KSP_x64.exe",
+          "tier": 70
+        }
+      ],
+      "addon": {
+        "slug": "unityengine"
+      },
+      "guidance": [
+        {
+          "id": "renodx.unity.reset_display_controls",
+          "kind": "game_setting",
+          "message_id": "renodx.unity.reset_display_controls",
+          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
+        },
+        {
+          "id": "renodx.unity.windowed",
+          "kind": "compatibility",
+          "message_id": "renodx.unity.windowed",
+          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
+        }
+      ],
+      "renodx_config": {
+        "settings": [
+          {
+            "key": "Swapchain_Encoding",
+            "value": 1
+          }
+        ]
+      },
+      "profile_id": "unity"
+    },
+    {
       "id": "keywe",
       "name": "KeyWe",
       "architecture": "X64",
@@ -24354,6 +24602,28 @@
       ],
       "addon": {
         "slug": "unityengine"
+      },
+      "guidance": [
+        {
+          "id": "renodx.unity.reset_display_controls",
+          "kind": "game_setting",
+          "message_id": "renodx.unity.reset_display_controls",
+          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
+        },
+        {
+          "id": "renodx.unity.windowed",
+          "kind": "compatibility",
+          "message_id": "renodx.unity.windowed",
+          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
+        }
+      ],
+      "renodx_config": {
+        "settings": [
+          {
+            "key": "Upgrade_R8G8B8A8_TYPELESS",
+            "value": 3
+          }
+        ]
       },
       "profile_id": "unity"
     },
@@ -26248,34 +26518,6 @@
           "fallback_text": "HDR output is clamped, limiting the effectiveness of RenoDX."
         }
       },
-      "guidance": [
-        {
-          "id": "renodx.unity.reset_display_controls",
-          "kind": "game_setting",
-          "message_id": "renodx.unity.reset_display_controls",
-          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
-        },
-        {
-          "id": "renodx.unity.windowed",
-          "kind": "compatibility",
-          "message_id": "renodx.unity.windowed",
-          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
-        },
-        {
-          "id": "renodx.unity.papers.please.2",
-          "message_id": "renodx.unity.papers.please.2",
-          "kind": "warning",
-          "fallback_text": "The game is not yet fully playable with this profile."
-        }
-      ],
-      "renodx_config": {
-        "settings": [
-          {
-            "key": "Swapchain_Encoding",
-            "value": 1
-          }
-        ]
-      },
       "profile_id": "unity"
     },
     {
@@ -26588,7 +26830,7 @@
           "id": "renodx.unity.phoenix.wright.ace.attorney.trilogy.2",
           "message_id": "renodx.unity.phoenix.wright.ace.attorney.trilogy.2",
           "kind": "compatibility",
-          "fallback_text": "Peak brightness remains limited in some content."
+          "fallback_text": "This game does not make use of HDR."
         }
       ],
       "renodx_config": {
@@ -26991,26 +27233,6 @@
           "fallback_text": "Custom rendering prevents the RenoDX mod from working."
         }
       },
-      "guidance": [
-        {
-          "id": "renodx.unity.reset_display_controls",
-          "kind": "game_setting",
-          "message_id": "renodx.unity.reset_display_controls",
-          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
-        },
-        {
-          "id": "renodx.unity.windowed",
-          "kind": "compatibility",
-          "message_id": "renodx.unity.windowed",
-          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
-        },
-        {
-          "id": "renodx.unity.potion.craft.alchemist.simulator.1",
-          "message_id": "renodx.unity.potion.craft.alchemist.simulator.1",
-          "kind": "warning",
-          "fallback_text": "The game is not yet fully playable with this profile."
-        }
-      ],
       "profile_id": "unity"
     },
     {
@@ -27198,7 +27420,7 @@
       "id": "raft",
       "name": "Raft",
       "architecture": "X64",
-      "status": "construction",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -27247,26 +27469,6 @@
           "fallback_text": "Custom rendering prevents the RenoDX mod from working."
         }
       },
-      "guidance": [
-        {
-          "id": "renodx.unity.reset_display_controls",
-          "kind": "game_setting",
-          "message_id": "renodx.unity.reset_display_controls",
-          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
-        },
-        {
-          "id": "renodx.unity.windowed",
-          "kind": "compatibility",
-          "message_id": "renodx.unity.windowed",
-          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
-        },
-        {
-          "id": "renodx.unity.rain.world.1",
-          "message_id": "renodx.unity.rain.world.1",
-          "kind": "warning",
-          "fallback_text": "The game is not yet fully playable with this profile."
-        }
-      ],
       "profile_id": "unity"
     },
     {
@@ -27536,7 +27738,7 @@
     {
       "id": "return-of-the-obra-dinn",
       "name": "Return of the Obra Dinn",
-      "architecture": "X64",
+      "architecture": "X86",
       "status": "unknown",
       "match": [
         {
@@ -27555,26 +27757,6 @@
           "fallback_text": "The RenoDX mod does not work with this game."
         }
       },
-      "guidance": [
-        {
-          "id": "renodx.unity.reset_display_controls",
-          "kind": "game_setting",
-          "message_id": "renodx.unity.reset_display_controls",
-          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
-        },
-        {
-          "id": "renodx.unity.windowed",
-          "kind": "compatibility",
-          "message_id": "renodx.unity.windowed",
-          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
-        },
-        {
-          "id": "renodx.unity.return.of.the.obra.dinn.1",
-          "message_id": "renodx.unity.return.of.the.obra.dinn.1",
-          "kind": "warning",
-          "fallback_text": "The game is not yet fully playable with this profile."
-        }
-      ],
       "profile_id": "unity"
     },
     {
@@ -30800,6 +30982,12 @@
           "kind": "compatibility",
           "message_id": "renodx.unity.windowed",
           "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
+        },
+        {
+          "id": "renodx.unity.the.wandering.village.2",
+          "message_id": "renodx.unity.the.wandering.village.2",
+          "kind": "compatibility",
+          "fallback_text": "The image may appear relatively dim."
         }
       ],
       "renodx_config": {
@@ -31650,6 +31838,28 @@
       ],
       "addon": {
         "slug": "unityengine"
+      },
+      "guidance": [
+        {
+          "id": "renodx.unity.reset_display_controls",
+          "kind": "game_setting",
+          "message_id": "renodx.unity.reset_display_controls",
+          "fallback_text": "Keep the game's brightness, contrast, and gamma controls at their default values unless a title note says otherwise."
+        },
+        {
+          "id": "renodx.unity.windowed",
+          "kind": "compatibility",
+          "message_id": "renodx.unity.windowed",
+          "fallback_text": "Avoid Exclusive Fullscreen; use Borderless or Windowed mode."
+        }
+      ],
+      "renodx_config": {
+        "settings": [
+          {
+            "key": "Swapchain_Encoding",
+            "value": 1
+          }
+        ]
       },
       "profile_id": "unity"
     },

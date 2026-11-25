@@ -13,6 +13,7 @@ import {
 export const KNOWN_OVERLAY_FIELDS = new Set([
   "game_target_ids",
   "slug",
+  "arch",
   "conflicts",
   "required_api",
   "proxy_dll_override",
@@ -108,6 +109,10 @@ function validateOverlayShape(overlay, context, registry) {
 
   if (hasOwn(overlay, "slug")) {
     normalizeSlug(overlay.slug, `${context}.slug`);
+  }
+
+  if (hasOwn(overlay, "arch") && overlay.arch !== "X86" && overlay.arch !== "X64") {
+    throw new Error(`${context}.arch must be "X86" or "X64"`);
   }
 
   if (hasOwn(overlay, "download_url")) {
