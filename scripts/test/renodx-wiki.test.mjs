@@ -86,6 +86,50 @@ test("marks Deprecated and Related Mods tables as excluded", () => {
   );
 });
 
+test("extractMarkdownTables splits concatenated rows missing a newline without affecting normal or ambiguous rows", () => {
+  const markdown = `
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| Normal Empty Col | Maintainer A | | :white_check_mark: |
+| Persona 5 Royal | Maintainer A | [Snapshot](https://example.invalid/p5r) | :white_check_mark: | | PRAGMATA | Maintainer B | [Nexus Mods](https://example.invalid/pragmata) | :white_check_mark: |
+| Adjacent One | M1 | L1 | :white_check_mark: || Adjacent Two | M2 | L2 | :white_check_mark: | | Adjacent Three | M3 | L3 | :construction: |
+| Ambiguous Divider | M1 | L1 | :white_check_mark: | non-empty | Trailing | M2 | L2 | :white_check_mark: |
+| Ambiguous Blank Start | M1 | L1 | :white_check_mark: | | | M2 | L2 | :white_check_mark: |
+`;
+  const tables = extractMarkdownTables(markdown);
+  assert.equal(tables.length, 1);
+  assert.equal(tables[0].rows.length, 8);
+  assert.deepEqual(tables[0].rows[0], [
+    "Normal Empty Col",
+    "Maintainer A",
+    "",
+    ":white_check_mark:",
+  ]);
+  assert.equal(tables[0].rows[1][0], "Persona 5 Royal");
+  assert.equal(tables[0].rows[2][0], "PRAGMATA");
+  assert.equal(tables[0].rows[3][0], "Adjacent One");
+  assert.equal(tables[0].rows[4][0], "Adjacent Two");
+  assert.equal(tables[0].rows[5][0], "Adjacent Three");
+  assert.equal(tables[0].rows[6].length, 9);
+  assert.equal(tables[0].rows[7].length, 9);
+
+  const parsed = parseRenodxWikiRows(markdown);
+  assert.deepEqual(
+    parsed.map((row) => row.name),
+    [
+      "Normal Empty Col",
+      "Persona 5 Royal",
+      "PRAGMATA",
+      "Adjacent One",
+      "Adjacent Two",
+      "Adjacent Three",
+      "Ambiguous Divider",
+      "Ambiguous Blank Start",
+    ],
+  );
+});
+
 test("parseWikiRow parses Unity game without custom link", () => {
   const columnsMapping = { nameIndex: 0, statusIndex: 1, linksIndex: -1, notesIndex: 2 };
   const row = parseWikiRow(

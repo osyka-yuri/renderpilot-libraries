@@ -40,6 +40,28 @@ export function splitMarkdownTableRow(line) {
   return cells;
 }
 
+function expandConcatenatedTableRows(cells, columnCount) {
+  if (columnCount < 2 || cells.length < columnCount * 2 + 1) {
+    return [cells];
+  }
+  const stride = columnCount + 1;
+  if ((cells.length + 1) % stride !== 0) {
+    return [cells];
+  }
+  const splitRows = [];
+  for (let offset = 0; offset < cells.length; offset += stride) {
+    if (offset > 0 && cells[offset - 1] !== "") {
+      return [cells];
+    }
+    const row = cells.slice(offset, offset + columnCount);
+    if (row[0] === "") {
+      return [cells];
+    }
+    splitRows.push(row);
+  }
+  return splitRows;
+}
+
 export function extractMarkdownTables(markdown) {
   const tables = [];
   let currentTable = null;
@@ -94,7 +116,13 @@ export function extractMarkdownTables(markdown) {
       };
       tables.push(currentTable);
     } else {
-      currentTable.rows.push(cells.map((cell) => cell.trim()));
+      const normalizedCells = cells.map((cell) => cell.trim());
+      for (const row of expandConcatenatedTableRows(
+        normalizedCells,
+        currentTable.headers.length,
+      )) {
+        currentTable.rows.push(row);
+      }
     }
   }
 
