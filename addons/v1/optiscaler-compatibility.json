@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "revision": "2026-11-12.1",
+  "revision": "2026-11-23.1",
   "upstream": {
     "source": "optiscaler-wiki-compatibility-list",
-    "snapshot_revision": "2026-11-12",
-    "snapshot_sha256": "150af293671eeed8dc9f7a57ed3ee27769a8405b573f75f83877f4a830c7fd3b"
+    "snapshot_revision": "2026-11-23",
+    "snapshot_sha256": "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788"
   },
   "entries": [
     {
@@ -10335,6 +10335,41 @@
       ],
       "declared_inputs": ["dlss2_plus", "fsr2_plus"],
       "guidance": [],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ]
+    },
+    {
+      "id": "nier-automata",
+      "status": "working",
+      "identities": [
+        {
+          "kind": "steam_appid",
+          "value": "524220"
+        },
+        {
+          "kind": "exe_name",
+          "value": "NieRAutomata.exe"
+        }
+      ],
+      "declared_inputs": ["dlss2_plus"],
+      "guidance": [
+        {
+          "kind": "compatibility",
+          "message": {
+            "id": "optiscaler-nier-automata-dlss-mod",
+            "fallback_text": "A third-party DLSS mod is required for this game to work with OptiScaler."
+          }
+        }
+      ],
       "variants": [
         {
           "proxy": {

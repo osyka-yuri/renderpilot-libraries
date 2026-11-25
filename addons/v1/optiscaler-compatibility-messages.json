@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-11-12.1",
+  "revision": "2026-11-23.1",
   "messages": [
     {
       "id": "optiscaler-1666-amsterdam-fsr4-color-space",
@@ -539,6 +539,12 @@
     {
       "id": "optiscaler-mr-photographer-dx11",
       "fallback_text": "XeSS input is unavailable in DirectX 11 mode.",
+      "guidance_kind": "compatibility",
+      "context": "compatibility"
+    },
+    {
+      "id": "optiscaler-nier-automata-dlss-mod",
+      "fallback_text": "A third-party DLSS mod is required for this game to work with OptiScaler.",
       "guidance_kind": "compatibility",
       "context": "compatibility"
     },

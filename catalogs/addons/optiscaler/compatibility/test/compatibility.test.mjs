@@ -13,11 +13,11 @@ import {
 import { createMatchRegistry } from "../../../../../scripts/lib/match-registry.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "../../../../..");
-const EXPECTED_PUBLISHED_ENTRY_COUNT = 702;
+const EXPECTED_PUBLISHED_ENTRY_COUNT = 703;
 const CURRENT_WIKI_SNAPSHOT = {
-  revision: "2026-11-12",
-  sha256: "150af293671eeed8dc9f7a57ed3ee27769a8405b573f75f83877f4a830c7fd3b",
-  rows: 719,
+  revision: "2026-11-23",
+  sha256: "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788",
+  rows: 720,
 };
 const SHIFTED_MAIN_SOURCE_KEYS = [
   ...Array.from(
@@ -40,7 +40,7 @@ const EXPECTED_REFRAMEWORK_FAMILY = [
   },
   {
     id: "resident-evil-2-remake",
-    sourceKey: "upscaler_mods:0012",
+    sourceKey: "upscaler_mods:0013",
     inputs: ["dlss2_plus", "xess"],
     steamAppId: "883710",
     messageId: "optiscaler-resident-evil-2-remake-reframework-upscalerbase-plugin",
@@ -49,7 +49,7 @@ const EXPECTED_REFRAMEWORK_FAMILY = [
   },
   {
     id: "resident-evil-3-remake",
-    sourceKey: "upscaler_mods:0013",
+    sourceKey: "upscaler_mods:0014",
     inputs: ["dlss2_plus", "xess"],
     steamAppId: "952060",
     messageId: "optiscaler-resident-evil-3-remake-reframework-upscalerbase-plugin",
@@ -58,7 +58,7 @@ const EXPECTED_REFRAMEWORK_FAMILY = [
   },
   {
     id: "resident-evil-4-remake",
-    sourceKey: "upscaler_mods:0014",
+    sourceKey: "upscaler_mods:0015",
     inputs: ["dlss2_plus", "xess"],
     steamAppId: "2050650",
     messageId: "optiscaler-resident-evil-4-remake-reframework-upscalerbase-plugin",
@@ -67,7 +67,7 @@ const EXPECTED_REFRAMEWORK_FAMILY = [
   },
   {
     id: "resident-evil-7",
-    sourceKey: "upscaler_mods:0015",
+    sourceKey: "upscaler_mods:0016",
     inputs: ["dlss2_plus", "xess"],
     steamAppId: "418370",
     messageId: "optiscaler-resident-evil-7-reframework-upscalerbase-plugin",
@@ -106,21 +106,28 @@ const EXPECTED_EXTERNAL_MOD_GUIDANCE_FAMILY = [
       "The ERSS-FG mod is required as a basis for upscaling and Frame Generation.",
   },
   {
+    id: "nier-automata",
+    sourceKey: "upscaler_mods:0008",
+    messageId: "optiscaler-nier-automata-dlss-mod",
+    fallbackText:
+      "A third-party DLSS mod is required for this game to work with OptiScaler.",
+  },
+  {
     id: "sekiro-shadows-die-twice",
-    sourceKey: "upscaler_mods:0017",
+    sourceKey: "upscaler_mods:0018",
     messageId: "optiscaler-sekiro-shadows-die-twice-sekirotsr-mod",
     fallbackText: "The SekiroTSR mod is required as a basis for DLSS inputs.",
   },
   {
     id: "ghost-recon-wildlands",
-    sourceKey: "upscaler_mods:0018",
+    sourceKey: "upscaler_mods:0019",
     messageId: "optiscaler-ghost-recon-wildlands-dlss-mod",
     fallbackText:
       "A third-party DLSS mod is required for this game to work with OptiScaler.",
   },
   {
     id: "total-war-warhammer-3",
-    sourceKey: "upscaler_mods:0019",
+    sourceKey: "upscaler_mods:0020",
     messageId: "optiscaler-total-war-warhammer-3-warhammer3dlss-mod",
     fallbackText:
       "The Warhammer3DLSS mod is required for this game to work with OptiScaler.",
@@ -1125,7 +1132,7 @@ test("upscaler mods external requirements preserve exact user guidance messages"
     messageContract.messages.map((message) => [message.id, message]),
   );
 
-  assert.equal(EXPECTED_EXTERNAL_MOD_GUIDANCE_FAMILY.length, 6);
+  assert.equal(EXPECTED_EXTERNAL_MOD_GUIDANCE_FAMILY.length, 7);
   for (const expected of EXPECTED_EXTERNAL_MOD_GUIDANCE_FAMILY) {
     const entry = entriesById.get(expected.id);
     assert.deepEqual(entry?.source_ref, expected.sourceKey);

@@ -2450,6 +2450,22 @@
       }
     },
     {
+      "id": "optiscaler-nier-automata-dlss-mod",
+      "fallback_text": "A third-party DLSS mod is required for this game to work with OptiScaler.",
+      "guidance_kind": "compatibility",
+      "context": "compatibility",
+      "translations": {
+        "de": "Für dieses Spiel ist eine DLSS-Mod eines Drittanbieters erforderlich, damit OptiScaler funktioniert.",
+        "es": "Este juego requiere un mod de DLSS de terceros para funcionar con OptiScaler.",
+        "fr": "Un mod DLSS tiers est requis pour que ce jeu fonctionne avec OptiScaler.",
+        "ja": "このゲームで OptiScaler を動作させるには、サードパーティ製の DLSS MOD が必要です。",
+        "pt-BR": "Um mod de DLSS de terceiros é necessário para que este jogo funcione com o OptiScaler.",
+        "ru": "Для работы OptiScaler в этой игре требуется сторонний мод с поддержкой DLSS.",
+        "zh-Hans": "此游戏需要第三方 DLSS 模组才能与 OptiScaler 配合使用。",
+        "zh-Hant": "此遊戲需要第三方 DLSS 模組才能與 OptiScaler 配合使用。"
+      }
+    },
+    {
       "id": "optiscaler-elden-ring-erss-fg-mod",
       "fallback_text": "The ERSS-FG mod is required as a basis for upscaling and Frame Generation.",
       "guidance_kind": "compatibility",
@@ -2535,7 +2551,7 @@
       "guidance_kind": "compatibility",
       "context": "compatibility",
       "translations": {
-        "de": "Vermeiden Sie die Voreinstellung \"Ultra Quality\", da sie schwerwiegende Darstellungsfehler verursachen kann.",
+        "de": "Vermeiden Sie die Voreinstellung „Ultra Quality“, da sie schwerwiegende Darstellungsfehler verursachen kann.",
         "es": "Evite el ajuste preestablecido Ultra Quality, ya que puede provocar errores graves de renderizado.",
         "fr": "Évitez le préréglage Ultra Quality, qui peut provoquer d’importants problèmes de rendu.",
         "ja": "「Ultra Quality」プリセットは描画が正常に行われなくなる可能性があるため、使用を避けてください。",
@@ -2551,7 +2567,7 @@
       "guidance_kind": "compatibility",
       "context": "compatibility",
       "translations": {
-        "de": "Wählen Sie für FSR 4 den Eingabefarbraum \"Non-Linear sRGB\", wenn Sie XeSS als Eingabe oder DLSS mit einer anderen Qualitätsstufe als Balanced verwenden.",
+        "de": "Wählen Sie für FSR 4 den Eingabefarbraum „Non-Linear sRGB“, wenn Sie XeSS als Eingabe oder DLSS mit einer anderen Qualitätsstufe als Balanced verwenden.",
         "es": "Con FSR 4, seleccione Non-Linear sRGB como espacio de color de entrada si utiliza la entrada XeSS o la entrada DLSS con un ajuste distinto de Balanced.",
         "fr": "Avec FSR 4, sélectionnez « Non-Linear sRGB » comme espace colorimétrique d’entrée si vous utilisez l’entrée XeSS ou l’entrée DLSS avec un préréglage autre que Balanced.",
         "ja": "FSR 4 で XeSS 入力を使う場合、または DLSS 入力で「Balanced」以外のプリセットを使う場合は、入力色空間を「Non-Linear sRGB」に設定してください。",
@@ -2666,7 +2682,7 @@
         "de": "Für dieses Spiel ist die Mod P3R Enhanced von huutaiii erforderlich, damit OptiScaler funktioniert.",
         "es": "Este juego requiere el mod P3R Enhanced de huutaiii para funcionar con OptiScaler.",
         "fr": "Le mod P3R Enhanced de huutaiii est requis pour que ce jeu fonctionne avec OptiScaler.",
-        "ja": "このゲームで OptiScaler を動作させるには、huutaiii 氏の P3R Enhanced MOD が必要です。",
+        "ja": "このゲームで OptiScaler を動作させるには、huutaiii 氏製の MOD「P3R Enhanced」が必要です。",
         "pt-BR": "O mod P3R Enhanced de huutaiii é necessário para que este jogo funcione com o OptiScaler.",
         "ru": "Для работы OptiScaler в этой игре требуется мод P3R Enhanced от huutaiii.",
         "zh-Hans": "此游戏需要 huutaiii 的 P3R Enhanced 模组才能与 OptiScaler 配合使用。",

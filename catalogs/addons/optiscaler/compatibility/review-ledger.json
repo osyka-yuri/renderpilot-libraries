@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_sha256": "150af293671eeed8dc9f7a57ed3ee27769a8405b573f75f83877f4a830c7fd3b",
+  "snapshot_sha256": "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788",
   "rows": [
     {
       "source_key": "main:0001",
@@ -8912,7 +8912,24 @@
     },
     {
       "source_key": "upscaler_mods:0008",
-      "row_fingerprint": "a4e2e8880726d0f9868d2ea19925ea82c163030dc16d96c3ae92104fbd020ae5",
+      "row_fingerprint": "dcbfb31e88990a0c8517930b2dc4cacd71e97795313717e9a5d91fd47b0df379",
+      "disposition": {
+        "kind": "published",
+        "entry_id": "nier-automata"
+      },
+      "notes": [
+        {
+          "fingerprint": "5cdf823d97bccb4dae45176e74325db4c70374e8f6f72cb9e6cf4393c145becf",
+          "disposition": {
+            "kind": "guidance",
+            "message_ids": ["optiscaler-nier-automata-dlss-mod"]
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "upscaler_mods:0009",
+      "row_fingerprint": "beed1bee7f1e58939d707baf2b19817bfc252bd9f6bb3f30fa9d67987d3c08df",
       "disposition": {
         "kind": "published",
         "entry_id": "persona-3-reload"
@@ -8928,8 +8945,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0009",
-      "row_fingerprint": "c6cc9b8dd2c58efaf5219e9728c9b0df3fe79464bc489de98352720ec94f089e",
+      "source_key": "upscaler_mods:0010",
+      "row_fingerprint": "bdb486d1d0cbd7b28c2b7c284c0e37c48005171eb740bfe98d093de5c8d255b3",
       "disposition": {
         "kind": "published",
         "entry_id": "persona-5-royal"
@@ -8945,8 +8962,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0010",
-      "row_fingerprint": "8327931de205c80fbebffc54d13570b5c6bb6d11fa322946f365099d58086872",
+      "source_key": "upscaler_mods:0011",
+      "row_fingerprint": "0e24bfcff761a397f90dd564da7483414f24c192745a500e9298359b54efbfde",
       "disposition": {
         "kind": "published",
         "entry_id": "prey-2017"
@@ -8962,8 +8979,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0011",
-      "row_fingerprint": "53adef40137041f08dcbfa4c2ebdcb6140f246085e4b755a9665d337280401c8",
+      "source_key": "upscaler_mods:0012",
+      "row_fingerprint": "baea600b9a5e75c6eee82f1842fd155b9a7b1c80052a9ece87d119df02f61a09",
       "disposition": {
         "kind": "published",
         "entry_id": "quantum-break"
@@ -8979,8 +8996,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0012",
-      "row_fingerprint": "3dc4a5e065cd047e6ca4b3c9f5e823ae5f9969abe55a0d9f6b905a3ec0996fa6",
+      "source_key": "upscaler_mods:0013",
+      "row_fingerprint": "a38fe96340604877f8d53f3e2fb677a1559cb797b96aefd3741859fa33b93856",
       "disposition": {
         "kind": "published",
         "entry_id": "resident-evil-2-remake"
@@ -8998,8 +9015,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0013",
-      "row_fingerprint": "efeaaafbc31ac66def9216374fb22ad39d09a58aa178a168a3eac0fd0aa29ad6",
+      "source_key": "upscaler_mods:0014",
+      "row_fingerprint": "ef81f046f8accbebac28b3d00bc16cc0a01d0bf7a8659091495741d9a9565d1d",
       "disposition": {
         "kind": "published",
         "entry_id": "resident-evil-3-remake"
@@ -9017,8 +9034,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0014",
-      "row_fingerprint": "65c92a4a35bf684db84c4695aa16fc99c31b5e406d068757fb92ec3a8b6cc646",
+      "source_key": "upscaler_mods:0015",
+      "row_fingerprint": "09faaaac36d3bcabaa8a48fd22f13569de53e55f897c826e5b7e882788cd8e39",
       "disposition": {
         "kind": "published",
         "entry_id": "resident-evil-4-remake"
@@ -9036,8 +9053,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0015",
-      "row_fingerprint": "6cd2cbd3cb75f44be33db89dd864755b6f860249e47c7f3daea56afe4728d71d",
+      "source_key": "upscaler_mods:0016",
+      "row_fingerprint": "485c002e592caea952cc44755f665f982cc19ce8d4cfdf200127c765d25edddc",
       "disposition": {
         "kind": "published",
         "entry_id": "resident-evil-7"
@@ -9053,16 +9070,16 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0016",
-      "row_fingerprint": "7e01ced1f1f3a4fb4d4eab4f673274ee8741e9f0c95450289fb2d8b832150818",
+      "source_key": "upscaler_mods:0017",
+      "row_fingerprint": "cc90d298291caab51373972e20f6a477fda68b7199a1c23ab48ef1dcb476c52d",
       "disposition": {
         "kind": "published",
         "entry_id": "resident-evil-village"
       }
     },
     {
-      "source_key": "upscaler_mods:0017",
-      "row_fingerprint": "a0fbc397632f07a7230adc48c9c3d505896a4635d5b413cc451c6d9c3a80131a",
+      "source_key": "upscaler_mods:0018",
+      "row_fingerprint": "f568ca2b8fc5451050e3f6f3ac01d284c1d159f431c6473acba6aaf1b51c4799",
       "disposition": {
         "kind": "published",
         "entry_id": "sekiro-shadows-die-twice"
@@ -9078,8 +9095,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0018",
-      "row_fingerprint": "9124335bb0f99176a45d57a5443de588fc43157c5d525c0f4e593422773b51f7",
+      "source_key": "upscaler_mods:0019",
+      "row_fingerprint": "970bfd3afdcd5527b9091a98bb24e51cb4abf18ea4cc13dbc5c5cef5291d0822",
       "disposition": {
         "kind": "published",
         "entry_id": "ghost-recon-wildlands"
@@ -9095,8 +9112,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0019",
-      "row_fingerprint": "168af426384986413f93df390227141e5ef5aaa3f8e1aa8bd6b6dc01e452c4e7",
+      "source_key": "upscaler_mods:0020",
+      "row_fingerprint": "0477b4e50f6fc452fc923564526415bceb29faecf024f38f66913e4e4282be5e",
       "disposition": {
         "kind": "published",
         "entry_id": "total-war-warhammer-3"
@@ -9112,8 +9129,8 @@
       ]
     },
     {
-      "source_key": "upscaler_mods:0020",
-      "row_fingerprint": "b65d9532b46d8661beff9454e8430caf75a546d7e1ad5e94605388af09ee2e3a",
+      "source_key": "upscaler_mods:0021",
+      "row_fingerprint": "e9a4d469cb887f91784699a7143e0da2d37c4445755fe6bdfaec969fd89969d4",
       "disposition": {
         "kind": "published",
         "entry_id": "watch-dogs-2"

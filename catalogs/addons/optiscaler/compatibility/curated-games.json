@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "2026-11-12.1",
+  "revision": "2026-11-23.1",
   "source": "optiscaler-wiki-compatibility-list",
-  "snapshot_sha256": "150af293671eeed8dc9f7a57ed3ee27769a8405b573f75f83877f4a830c7fd3b",
+  "snapshot_sha256": "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788",
   "entries": [
     {
       "id": "007-first-light",
@@ -5140,7 +5140,7 @@
     },
     {
       "id": "ghost-recon-wildlands",
-      "source_ref": "upscaler_mods:0018",
+      "source_ref": "upscaler_mods:0019",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [
@@ -8223,6 +8223,30 @@
       "game_target_id": "neverness-to-everness"
     },
     {
+      "id": "nier-automata",
+      "source_ref": "upscaler_mods:0008",
+      "status": "working",
+      "declared_inputs": ["dlss2_plus"],
+      "guidance": [
+        {
+          "kind": "compatibility",
+          "message_id": "optiscaler-nier-automata-dlss-mod"
+        }
+      ],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ],
+      "game_target_id": "nier-automata"
+    },
+    {
       "id": "nightingale",
       "source_ref": "main:0387",
       "status": "working",
@@ -8967,7 +8991,7 @@
     },
     {
       "id": "persona-3-reload",
-      "source_ref": "upscaler_mods:0008",
+      "source_ref": "upscaler_mods:0009",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [
@@ -8991,7 +9015,7 @@
     },
     {
       "id": "persona-5-royal",
-      "source_ref": "upscaler_mods:0009",
+      "source_ref": "upscaler_mods:0010",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -9172,7 +9196,7 @@
     },
     {
       "id": "prey-2017",
-      "source_ref": "upscaler_mods:0010",
+      "source_ref": "upscaler_mods:0011",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -9390,7 +9414,7 @@
     },
     {
       "id": "quantum-break",
-      "source_ref": "upscaler_mods:0011",
+      "source_ref": "upscaler_mods:0012",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -9790,7 +9814,7 @@
     },
     {
       "id": "resident-evil-2-remake",
-      "source_ref": "upscaler_mods:0012",
+      "source_ref": "upscaler_mods:0013",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [
@@ -9814,7 +9838,7 @@
     },
     {
       "id": "resident-evil-3-remake",
-      "source_ref": "upscaler_mods:0013",
+      "source_ref": "upscaler_mods:0014",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [
@@ -9838,7 +9862,7 @@
     },
     {
       "id": "resident-evil-4-remake",
-      "source_ref": "upscaler_mods:0014",
+      "source_ref": "upscaler_mods:0015",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [
@@ -9862,7 +9886,7 @@
     },
     {
       "id": "resident-evil-7",
-      "source_ref": "upscaler_mods:0015",
+      "source_ref": "upscaler_mods:0016",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [
@@ -9910,7 +9934,7 @@
     },
     {
       "id": "resident-evil-village",
-      "source_ref": "upscaler_mods:0016",
+      "source_ref": "upscaler_mods:0017",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [],
@@ -10589,7 +10613,7 @@
     },
     {
       "id": "sekiro-shadows-die-twice",
-      "source_ref": "upscaler_mods:0017",
+      "source_ref": "upscaler_mods:0018",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [
@@ -13203,7 +13227,7 @@
     },
     {
       "id": "total-war-warhammer-3",
-      "source_ref": "upscaler_mods:0019",
+      "source_ref": "upscaler_mods:0020",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [
@@ -13914,7 +13938,7 @@
     },
     {
       "id": "watch-dogs-2",
-      "source_ref": "upscaler_mods:0020",
+      "source_ref": "upscaler_mods:0021",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
