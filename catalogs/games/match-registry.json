@@ -9256,6 +9256,20 @@
       ]
     },
     {
+      "id": "get-even",
+      "rules": [
+        {
+          "id": "steam-299950",
+          "kind": "steam_appid",
+          "value": "299950",
+          "provenance": {
+            "source": "steam-store-search",
+            "locator": "luma:curated_games.json#get-even"
+          }
+        }
+      ]
+    },
+    {
       "id": "ghost-of-a-tale",
       "rules": [
         {
@@ -18681,6 +18695,20 @@
           "provenance": {
             "source": "luma-curated-games",
             "locator": "catalogs/addons/luma/curated_games.json#shadows-of-doubt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "shadows-of-the-damned-hella-remastered",
+      "rules": [
+        {
+          "id": "steam-2535440",
+          "kind": "steam_appid",
+          "value": "2535440",
+          "provenance": {
+            "source": "steam-store-search",
+            "locator": "luma:curated_games.json#shadows-of-the-damned-hella-remastered"
           }
         }
       ]

@@ -1381,6 +1381,29 @@
     "game_target_ids": ["filament"]
   },
   {
+    "id": "get-even",
+    "name": "Get Even",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "unsupported",
+      "hdr": "supported"
+    },
+    "wiki_note_reviews": [
+      {
+        "section": "unreal",
+        "name": "Get Even",
+        "fingerprint": "a86e9a8ee4fd25059f245d4735f6cf70586bc8cda1e07f00af708f9f5b59a817",
+        "disposition": "omitted",
+        "reason": "Informative engine version label (UE3); HDR-only support is already captured by features."
+      }
+    ],
+    "game_target_ids": ["get-even"]
+  },
+  {
     "id": "ghostrunner",
     "name": "Ghostrunner",
     "asset": "Luma-Unreal_Engine.zip",
@@ -2296,6 +2319,29 @@
     "game_target_ids": ["selfloss"]
   },
   {
+    "id": "shadows-of-the-damned-hella-remastered",
+    "name": "Shadows of the Damned: Hella Remastered",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "unsupported",
+      "hdr": "supported"
+    },
+    "wiki_note_reviews": [
+      {
+        "section": "unreal",
+        "name": "Shadows of the Damned: Hella Remastered",
+        "fingerprint": "a86e9a8ee4fd25059f245d4735f6cf70586bc8cda1e07f00af708f9f5b59a817",
+        "disposition": "omitted",
+        "reason": "Informative engine version label (UE3); HDR-only support is already captured by features."
+      }
+    ],
+    "game_target_ids": ["shadows-of-the-damned-hella-remastered"]
+  },
+  {
     "id": "shin-megami-tensei-5-vengeance",
     "name": "Shin Megami Tensei V: Vengeance",
     "asset": "Luma-Unreal_Engine.zip",
@@ -2783,12 +2829,20 @@
       "dlss_fsr": "supported",
       "hdr": "supported"
     },
+    "guidance": [
+      {
+        "id": "luma.the-ascent.compatibility",
+        "kind": "compatibility",
+        "fallback_text": "This add-on is not necessary after the 2026 game patch."
+      }
+    ],
     "wiki_note_reviews": [
       {
         "section": "unreal",
         "name": "The Ascent",
-        "fingerprint": "adbb2c501da1a1619a4f3eb8a3ad358374847965feb920079a6ed83b2343a9e1",
+        "fingerprint": "3d7bc26190d030871599e0c81c6aa96b6a2b213e5d70600fa051876fb2e23cd4",
         "disposition": "published",
+        "guidance_ids": ["luma.the-ascent.compatibility"],
         "launch_arguments": true
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-08T00:00:00Z",
+  "generated_at": "2026-11-25T00:00:00Z",
   "minimum_reshade_version": "6.7.0",
   "games": [
     {
@@ -2018,6 +2018,28 @@
       ]
     },
     {
+      "id": "get-even",
+      "name": "Get Even",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "299950",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unsupported",
+        "hdr": "supported"
+      }
+    },
+    {
       "id": "ghostrunner",
       "name": "Ghostrunner",
       "architecture": "X64",
@@ -3156,6 +3178,28 @@
       }
     },
     {
+      "id": "shadows-of-the-damned-hella-remastered",
+      "name": "Shadows of the Damned: Hella Remastered",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2535440",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unsupported",
+        "hdr": "supported"
+      }
+    },
+    {
       "id": "shin-megami-tensei-5-vengeance",
       "name": "Shin Megami Tensei V: Vengeance",
       "architecture": "X64",
@@ -3802,7 +3846,14 @@
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
-      }
+      },
+      "guidance": [
+        {
+          "id": "luma.the-ascent.compatibility",
+          "kind": "compatibility",
+          "fallback_text": "This add-on is not necessary after the 2026 game patch."
+        }
+      ]
     },
     {
       "id": "the-awesome-adventures-of-captain-spirit",

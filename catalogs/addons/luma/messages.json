@@ -1568,6 +1568,22 @@
         "zh-Hans": "在游戏设置中，若使用 DLAA 或 FSR 3 请将抗锯齿设为 TAA，使用 SMAA 请设为 FXAA。开启环境光遮蔽以启用 XeGTAO。",
         "zh-Hant": "在遊戲設定中，若使用 DLAA 或 FSR 3 請將消除鋸齒設為 TAA，使用 SMAA 請設為 FXAA。開啟環境光遮蔽以啟用 XeGTAO。"
       }
+    },
+    {
+      "id": "luma.the-ascent.compatibility",
+      "fallback_text": "This add-on is not necessary after the 2026 game patch.",
+      "kind": "compatibility",
+      "context": "guidance.compatibility",
+      "translations": {
+        "de": "Dieses Add-on ist nach dem Spielpatch 2026 nicht mehr erforderlich.",
+        "es": "Este complemento no es necesario tras el parche del juego de 2026.",
+        "fr": "Cette extension n’est plus nécessaire après le patch du jeu de 2026.",
+        "ja": "2026 年のゲームパッチ適用後は、このアドオンは不要です。",
+        "pt-BR": "Este complemento não é necessário após o patch de 2026 do jogo.",
+        "ru": "После игрового патча 2026 года этот аддон больше не требуется.",
+        "zh-Hans": "安装 2026 年游戏补丁后不再需要此插件。",
+        "zh-Hant": "安裝 2026 年遊戲修補程式後即不再需要此附加元件。"
+      }
     }
   ]
 }
