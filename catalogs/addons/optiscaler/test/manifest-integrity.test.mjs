@@ -36,6 +36,12 @@ const IMMUTABLE_RELEASES = Object.freeze({
     proxyHash: "fbfb6676b829dad7e020fb830586a16aa0ec6add78016db48ef12e2ae1803231",
     recordHash: "c2b36142af2764d6472018b1e246c614a21b879aabf06a766724cde4301f3892",
   },
+  "v0.9.5": {
+    archiveSize: 70418897,
+    archiveHash: "77e3ed76bed04e1fb32bacb5a72799ff172f3da22ed5231c0cf3e84fe6761662",
+    proxyHash: "e2300905b2b7e6e14c8c4b02c0c555c4582fafc92a2e36e117ce027b7e259d59",
+    recordHash: "de5d096a5c30c2fb0fc3af49fa0f493d9064b81d927518813ce0159252f14506",
+  },
 });
 
 test("committed OptiScaler manifest is the deterministic source projection", async () => {
@@ -45,7 +51,7 @@ test("committed OptiScaler manifest is the deterministic source projection", asy
   ]);
 
   assert.deepEqual(manifest, buildManifest(source));
-  assert.equal(Object.keys(source.member_catalog).length, 27);
+  assert.equal(Object.keys(source.member_catalog).length, 36);
 
   const referencedMembers = new Set(source.releases.flatMap((release) => release.members));
   assert.deepEqual(

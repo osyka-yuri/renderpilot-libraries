@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": "2026-09-09.1",
-  "current_release": "v0.9.4",
+  "revision": "2026-11-26.1",
+  "current_release": "v0.9.5",
   "release_source": {
     "provider": "github_release",
     "repository": "optiscaler/OptiScaler"
@@ -189,6 +189,68 @@
       "size": 28761864,
       "module": "ffx_dx12",
       "pe_x64": true
+    },
+    "e2300905b2b7e6e14c8c4b02c0c555c4582fafc92a2e36e117ce027b7e259d59": {
+      "archive_path": "OptiScaler.dll",
+      "target": "$proxy",
+      "size": 26052912,
+      "module": "core",
+      "pe_x64": true
+    },
+    "4f3314dc1fc4ecad800b2ce99c2adf972eda3954504dc3a273487ddaab75924d": {
+      "archive_path": "OptiScaler.ini",
+      "target": "OptiScaler.ini",
+      "size": 47713,
+      "module": "core"
+    },
+    "e2191d3c0828be45eb8affd4e3ec0378f2293adc345b772a7170edcf3b021ecb": {
+      "archive_path": "amd_fidelityfx_dx12.dll",
+      "target": "amd_fidelityfx_dx12.dll",
+      "size": 39184,
+      "module": "ffx_dx12",
+      "pe_x64": true
+    },
+    "e6843252f58b0341a0d80f6a20bc0d840643ee95bc48c22cac08745344577bb6": {
+      "archive_path": "amd_fidelityfx_framegeneration_dx12.dll",
+      "target": "amd_fidelityfx_framegeneration_dx12.dll",
+      "size": 29679376,
+      "module": "ffx_dx12",
+      "pe_x64": true
+    },
+    "aad4fccccb29084a655f9a4f9f613bd22c8c03fb4a0f8840148cc6543b4ccace": {
+      "archive_path": "amd_fidelityfx_upscaler_dx12.dll",
+      "target": "amd_fidelityfx_upscaler_dx12.dll",
+      "size": 57664272,
+      "module": "ffx_dx12",
+      "pe_x64": true
+    },
+    "38a56a01fb3565c0757d9f5c1e4e69de4b65e5f2e5769b323b200dc1f142bab9": {
+      "archive_path": "amd_fidelityfx_vk.dll",
+      "target": "amd_fidelityfx_vk.dll",
+      "size": 39184,
+      "module": "ffx_vulkan",
+      "pe_x64": true
+    },
+    "d002dabff8c5e71eaa715fc99438cd4dc81230262a7897b16bc402efec3498b4": {
+      "archive_path": "amd_fidelityfx_framegeneration_vk.dll",
+      "target": "amd_fidelityfx_framegeneration_vk.dll",
+      "size": 36806928,
+      "module": "ffx_vulkan",
+      "pe_x64": true
+    },
+    "4a7e895af6e0b615d40a84d59eb8c2b1054ad91cdd0c739567940270d51bdab7": {
+      "archive_path": "amd_fidelityfx_upscaler_vk.dll",
+      "target": "amd_fidelityfx_upscaler_vk.dll",
+      "size": 36135696,
+      "module": "ffx_vulkan",
+      "pe_x64": true
+    },
+    "d2030dcd694fda8f2ec7e044b13e6db8f0b56d4ba9113a5efad334e3f3ded8c7": {
+      "archive_path": "libxell.dll",
+      "target": "libxell.dll",
+      "size": 415368,
+      "module": "xess",
+      "pe_x64": true
     }
   },
   "releases": [
@@ -302,6 +364,31 @@
         "a4bfa3ec7b4badd93ae5e1ad74a582238082d871f54f38f68e7d9fb6384ce772",
         "806020c0444f7841a3a9f661295c16fc482e981e0666d0b9624bf6ccd19c4b5e",
         "61aeeab7fdcfb6d1742f86c14c68c663d759607d01a6132645c857291eaebb86",
+        "251659dd84a3e84de67c886a4186e01f3eca49b00641906fe38bb6b807e5d5b7",
+        "c7cfe86f0c9d94e4fb3696d3cd5035e2bbb6a8b1b0572f8b7395a4cdfd0c625e",
+        "ec5e0c65e075570c6ede72618bb666d0be0c2e10b2ea9762c0fe8cb8e375ab27"
+      ]
+    },
+    {
+      "id": "v0.9.5",
+      "asset": "Optiscaler_0.9.5-final.20261116.7z",
+      "archive_sha256": "77e3ed76bed04e1fb32bacb5a72799ff172f3da22ed5231c0cf3e84fe6761662",
+      "archive_size": 70418897,
+      "config_schema": 3,
+      "members": [
+        "e2300905b2b7e6e14c8c4b02c0c555c4582fafc92a2e36e117ce027b7e259d59",
+        "4f3314dc1fc4ecad800b2ce99c2adf972eda3954504dc3a273487ddaab75924d",
+        "e2191d3c0828be45eb8affd4e3ec0378f2293adc345b772a7170edcf3b021ecb",
+        "e6843252f58b0341a0d80f6a20bc0d840643ee95bc48c22cac08745344577bb6",
+        "aad4fccccb29084a655f9a4f9f613bd22c8c03fb4a0f8840148cc6543b4ccace",
+        "38a56a01fb3565c0757d9f5c1e4e69de4b65e5f2e5769b323b200dc1f142bab9",
+        "d002dabff8c5e71eaa715fc99438cd4dc81230262a7897b16bc402efec3498b4",
+        "4a7e895af6e0b615d40a84d59eb8c2b1054ad91cdd0c739567940270d51bdab7",
+        "07d286c306f8117321422affd9e6388c12d0fb4be1c7fc689d9e899324feeb24",
+        "373e73dc06e2d66e90083fde3bc99ef5c1ed0bef98d1f7eda56c8b073269c3f1",
+        "a4bfa3ec7b4badd93ae5e1ad74a582238082d871f54f38f68e7d9fb6384ce772",
+        "806020c0444f7841a3a9f661295c16fc482e981e0666d0b9624bf6ccd19c4b5e",
+        "d2030dcd694fda8f2ec7e044b13e6db8f0b56d4ba9113a5efad334e3f3ded8c7",
         "251659dd84a3e84de67c886a4186e01f3eca49b00641906fe38bb6b807e5d5b7",
         "c7cfe86f0c9d94e4fb3696d3cd5035e2bbb6a8b1b0572f8b7395a4cdfd0c625e",
         "ec5e0c65e075570c6ede72618bb666d0be0c2e10b2ea9762c0fe8cb8e375ab27"

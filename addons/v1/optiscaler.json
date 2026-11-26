@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "revision": "2026-09-09.1",
-  "current_release": "v0.9.4",
+  "revision": "2026-11-26.1",
+  "current_release": "v0.9.5",
   "releases": [
     {
       "id": "v0.9.0",
@@ -594,6 +594,146 @@
           "target": "libxell.dll",
           "sha256": "61aeeab7fdcfb6d1742f86c14c68c663d759607d01a6132645c857291eaebb86",
           "size": 411504,
+          "module": "xess",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "libxess.dll",
+          "target": "libxess.dll",
+          "sha256": "251659dd84a3e84de67c886a4186e01f3eca49b00641906fe38bb6b807e5d5b7",
+          "size": 77795704,
+          "module": "xess",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "libxess_dx11.dll",
+          "target": "libxess_dx11.dll",
+          "sha256": "c7cfe86f0c9d94e4fb3696d3cd5035e2bbb6a8b1b0572f8b7395a4cdfd0c625e",
+          "size": 156016,
+          "module": "xess",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "libxess_fg.dll",
+          "target": "libxess_fg.dll",
+          "sha256": "ec5e0c65e075570c6ede72618bb666d0be0c2e10b2ea9762c0fe8cb8e375ab27",
+          "size": 22957432,
+          "module": "xess",
+          "pe_x64": true
+        }
+      ]
+    },
+    {
+      "id": "v0.9.5",
+      "source": {
+        "provider": "github_release",
+        "repository": "optiscaler/OptiScaler",
+        "tag": "v0.9.5",
+        "asset": "Optiscaler_0.9.5-final.20261116.7z"
+      },
+      "archive_sha256": "77e3ed76bed04e1fb32bacb5a72799ff172f3da22ed5231c0cf3e84fe6761662",
+      "archive_size": 70418897,
+      "config_schema": 3,
+      "members": [
+        {
+          "archive_path": "OptiScaler.dll",
+          "target": "$proxy",
+          "sha256": "e2300905b2b7e6e14c8c4b02c0c555c4582fafc92a2e36e117ce027b7e259d59",
+          "size": 26052912,
+          "module": "core",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "OptiScaler.ini",
+          "target": "OptiScaler.ini",
+          "sha256": "4f3314dc1fc4ecad800b2ce99c2adf972eda3954504dc3a273487ddaab75924d",
+          "size": 47713,
+          "module": "core"
+        },
+        {
+          "archive_path": "amd_fidelityfx_dx12.dll",
+          "target": "amd_fidelityfx_dx12.dll",
+          "sha256": "e2191d3c0828be45eb8affd4e3ec0378f2293adc345b772a7170edcf3b021ecb",
+          "size": 39184,
+          "module": "ffx_dx12",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "amd_fidelityfx_framegeneration_dx12.dll",
+          "target": "amd_fidelityfx_framegeneration_dx12.dll",
+          "sha256": "e6843252f58b0341a0d80f6a20bc0d840643ee95bc48c22cac08745344577bb6",
+          "size": 29679376,
+          "module": "ffx_dx12",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "amd_fidelityfx_upscaler_dx12.dll",
+          "target": "amd_fidelityfx_upscaler_dx12.dll",
+          "sha256": "aad4fccccb29084a655f9a4f9f613bd22c8c03fb4a0f8840148cc6543b4ccace",
+          "size": 57664272,
+          "module": "ffx_dx12",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "amd_fidelityfx_vk.dll",
+          "target": "amd_fidelityfx_vk.dll",
+          "sha256": "38a56a01fb3565c0757d9f5c1e4e69de4b65e5f2e5769b323b200dc1f142bab9",
+          "size": 39184,
+          "module": "ffx_vulkan",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "amd_fidelityfx_framegeneration_vk.dll",
+          "target": "amd_fidelityfx_framegeneration_vk.dll",
+          "sha256": "d002dabff8c5e71eaa715fc99438cd4dc81230262a7897b16bc402efec3498b4",
+          "size": 36806928,
+          "module": "ffx_vulkan",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "amd_fidelityfx_upscaler_vk.dll",
+          "target": "amd_fidelityfx_upscaler_vk.dll",
+          "sha256": "4a7e895af6e0b615d40a84d59eb8c2b1054ad91cdd0c739567940270d51bdab7",
+          "size": 36135696,
+          "module": "ffx_vulkan",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "D3D12_Optiscaler/D3D12Core.dll",
+          "target": "D3D12_Optiscaler/D3D12Core.dll",
+          "sha256": "07d286c306f8117321422affd9e6388c12d0fb4be1c7fc689d9e899324feeb24",
+          "size": 3351064,
+          "module": "agility",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "fakenvapi.dll",
+          "target": "fakenvapi.dll",
+          "sha256": "373e73dc06e2d66e90083fde3bc99ef5c1ed0bef98d1f7eda56c8b073269c3f1",
+          "size": 415232,
+          "module": "fakenvapi",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "fakenvapi.ini",
+          "target": "fakenvapi.ini",
+          "sha256": "a4bfa3ec7b4badd93ae5e1ad74a582238082d871f54f38f68e7d9fb6384ce772",
+          "size": 466,
+          "module": "fakenvapi"
+        },
+        {
+          "archive_path": "dlssg_to_fsr3_amd_is_better.dll",
+          "target": "dlssg_to_fsr3_amd_is_better.dll",
+          "sha256": "806020c0444f7841a3a9f661295c16fc482e981e0666d0b9624bf6ccd19c4b5e",
+          "size": 3038208,
+          "module": "nvngx_fsr3_bridge",
+          "pe_x64": true
+        },
+        {
+          "archive_path": "libxell.dll",
+          "target": "libxell.dll",
+          "sha256": "d2030dcd694fda8f2ec7e044b13e6db8f0b56d4ba9113a5efad334e3f3ded8c7",
+          "size": 415368,
           "module": "xess",
           "pe_x64": true
         },
