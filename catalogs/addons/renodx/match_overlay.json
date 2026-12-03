@@ -2531,6 +2531,13 @@
   "sniper-elite-4": {
     "game_target_ids": ["sniper-elite-4"]
   },
+  "sniper-elite-5": {
+    "external": {
+      "url": "https://www.nexusmods.com/sniperelite5/mods/22",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["sniper-elite-5"]
+  },
   "soda-crisis": {
     "game_target_ids": ["soda-crisis"]
   },

@@ -22,7 +22,7 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
     "Manifest should have at least one engine profile",
   );
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 1033);
+  assert.equal(manifest.games.length, 1034);
 
   const pragmata = manifest.games.find((title) => title.id === "pragmata");
   assert.ok(pragmata, "PRAGMATA must be present in RenoDX manifest");

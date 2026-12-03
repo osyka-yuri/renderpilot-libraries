@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "2026-11-23.1",
+  "revision": "2026-12-03.1",
   "source": "optiscaler-wiki-compatibility-list",
-  "snapshot_sha256": "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788",
+  "snapshot_sha256": "bcc3a76fe107bff79c5998fd164306f6ca6dee1db6c5ae718fee65b4d40dad2c",
   "entries": [
     {
       "id": "007-first-light",

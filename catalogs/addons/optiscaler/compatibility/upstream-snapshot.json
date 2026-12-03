@@ -2,7 +2,7 @@
   "schema_version": 1,
   "source": "optiscaler-wiki-compatibility-list",
   "snapshot_revision": "2026-11-23",
-  "snapshot_sha256": "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788",
+  "snapshot_sha256": "bcc3a76fe107bff79c5998fd164306f6ca6dee1db6c5ae718fee65b4d40dad2c",
   "rows": [
     {
       "source_key": "main:0001",
@@ -6357,12 +6357,12 @@
     {
       "source_key": "main:0602",
       "section": "main",
-      "title": "The Witcher 3: Wild Hunt",
+      "title": "The Witcher 3: Wild Hunt - Remastered",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "xess"],
       "optipatcher_supported": false,
       "note": null,
-      "row_fingerprint": "6115b24ec9f394285f2cebe8de0640a98603161a2fa6249177f2d5e2fdc09866"
+      "row_fingerprint": "e67c653148b3345c316b6645540ce7d31275cc24ea7e68670fc3c985b831ef9b"
     },
     {
       "source_key": "main:0603",

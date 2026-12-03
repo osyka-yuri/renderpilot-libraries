@@ -16,7 +16,7 @@ const ROOT = path.resolve(import.meta.dirname, "../../../../..");
 const EXPECTED_PUBLISHED_ENTRY_COUNT = 703;
 const CURRENT_WIKI_SNAPSHOT = {
   revision: "2026-11-23",
-  sha256: "ee8b13f3a6853656bd89aeed2b5151a54fad09e63a228405dff037b9a2be3788",
+  sha256: "bcc3a76fe107bff79c5998fd164306f6ca6dee1db6c5ae718fee65b4d40dad2c",
   rows: 720,
 };
 const SHIFTED_MAIN_SOURCE_KEYS = [

@@ -19234,6 +19234,20 @@
       ]
     },
     {
+      "id": "sniper-elite-5",
+      "rules": [
+        {
+          "id": "steam-1029690",
+          "kind": "steam_appid",
+          "value": "1029690",
+          "provenance": {
+            "source": "steam-store-search",
+            "locator": "pending:renodx:sniper-elite-5"
+          }
+        }
+      ]
+    },
+    {
       "id": "soda-crisis",
       "rules": [
         {

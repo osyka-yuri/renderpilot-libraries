@@ -2,7 +2,7 @@
   "policy_version": "renodx-guidance-v2-2026-09-14",
   "source": {
     "wiki": "https://raw.githubusercontent.com/wiki/clshortfuse/renodx/Mods.md",
-    "wiki_content_sha256": "0c3319d2baf39164a8d0ad855d1cadb3ae33e65ab7456b5552139ddd6b564fe0",
+    "wiki_content_sha256": "cc2217f2f6e680b35e9add96baa9c9dc67b14a67bcd0211006c5f9680d6dc54a",
     "ignored_sections": ["Deprecated", "Related Mods"],
     "active_message_fingerprint": "fc67c7947371e81886190b0eb2bfdd545d4443582df764c49e47a30c7bfb8e6b",
     "page_reviews": [

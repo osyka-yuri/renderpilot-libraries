@@ -3677,15 +3677,6 @@
         }
       ]
     },
-    "wiki_note_reviews": [
-      {
-        "section": "completed",
-        "name": "Medal of Honor: Airborne",
-        "fingerprint": "a1af92993113ce7ab195bb0e77aac1e6e122bc53adcc066c9744c6688090df15",
-        "disposition": "omitted",
-        "reason": "RenderPilot installs and configures the managed dgVoodoo dependency."
-      }
-    ],
     "game_target_ids": ["medal-of-honor-airborne"]
   },
   {

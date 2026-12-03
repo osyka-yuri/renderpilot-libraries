@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-25T00:00:00Z",
+  "generated_at": "2026-12-03T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -4512,6 +4512,30 @@
       ],
       "addon": {
         "slug": "sniperelite4"
+      }
+    },
+    {
+      "id": "sniper-elite-5",
+      "name": "Sniper Elite 5",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1029690",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "sniper-elite-5"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/sniperelite5/mods/22",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
       }
     },
     {

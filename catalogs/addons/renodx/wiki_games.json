@@ -1590,6 +1590,13 @@
     "id": "sniper-elite-4"
   },
   {
+    "name": "Sniper Elite 5",
+    "slug": "sniper-elite-5",
+    "arch": "X64",
+    "status": "working",
+    "id": "sniper-elite-5"
+  },
+  {
     "name": "Sonic Generations",
     "slug": "sonicgenerations",
     "arch": "X86",
