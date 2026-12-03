@@ -4538,6 +4538,48 @@
       ]
     },
     {
+      "product": "directstorage",
+      "package_id": "Microsoft.Direct3D.DirectStorage",
+      "package_version": "1.4.0",
+      "package_sha512": "lAXI2eA/kkQoZp+jbDQymp4WKiCpuhv7q4MckzYnAdo+j8lmqIIfeGVdHjUsDGQW8HoNWPjiOllUlXCI05BQYw==",
+      "published_at": "2026-11-24T23:57:25.940Z",
+      "artifacts": [
+        {
+          "architecture": "X64",
+          "package_path": "native/bin/x64/dstorage.dll",
+          "library_id": "dstorage",
+          "file_name": "dstorage.dll",
+          "pe_version": "1.4.2611.2305",
+          "dll_sha256": "7f8d110fff4aaba15ba50135daf0584faa098942dc24f5853abfc66bd617e19d",
+          "dll_size_bytes": 207128,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+            "signed_at": "2026-11-24T05:27:49.693Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/4e51830062ed96a8dca14193d5381b441eba475468f9c65b738fef94d1d64f93.dll.zst",
+            "zst_sha256": "4e51830062ed96a8dca14193d5381b441eba475468f9c65b738fef94d1d64f93",
+            "zst_size_bytes": 105151,
+            "compression_level": 12
+          }
+        }
+      ],
+      "legal_documents": [
+        {
+          "kind": "license",
+          "title": "Microsoft DirectStorage License",
+          "format": "text",
+          "file_name": "LICENSE.txt",
+          "package_path": "LICENSE.txt",
+          "sha256": "bb689acff3c600d66216dab91dfcec34016cb0b7dffd7a19bd8b761df7932803",
+          "size_bytes": 13369,
+          "object_key": "libraries/legal/sha256/bb689acff3c600d66216dab91dfcec34016cb0b7dffd7a19bd8b761df7932803.txt"
+        }
+      ]
+    },
+    {
       "product": "dxc",
       "package_id": "Microsoft.Direct3D.DXC",
       "package_version": "1.7.2207.7",
