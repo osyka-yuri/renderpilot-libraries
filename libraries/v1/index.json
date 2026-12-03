@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-24T23:57:25.940Z",
+  "generated_at": "2026-12-01T00:36:37.037Z",
   "vendors": [
     {
       "vendor_id": "amd",
@@ -19,9 +19,9 @@
     {
       "vendor_id": "microsoft",
       "display_name": "Microsoft",
-      "snapshot_key": "libraries/v1/vendors/microsoft/33c0080c49b91b19d0f13841f7eed377e53064002b3c79ff3370ebb6f69734f7.json",
-      "snapshot_sha256": "33c0080c49b91b19d0f13841f7eed377e53064002b3c79ff3370ebb6f69734f7",
-      "snapshot_size_bytes": 362130
+      "snapshot_key": "libraries/v1/vendors/microsoft/c47f5b433563faba168d8c37f8913a65048eb243ee9e5bee6915ffcdaf0fa06c.json",
+      "snapshot_sha256": "c47f5b433563faba168d8c37f8913a65048eb243ee9e5bee6915ffcdaf0fa06c",
+      "snapshot_size_bytes": 370174
     },
     {
       "vendor_id": "nvidia",

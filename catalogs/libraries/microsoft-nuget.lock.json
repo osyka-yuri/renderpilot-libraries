@@ -2713,6 +2713,69 @@
     {
       "product": "d3d12_agility",
       "package_id": "Microsoft.Direct3D.D3D12",
+      "package_version": "1.621.0",
+      "package_sha512": "+ikDLUsgyGxD93e1j7/GvTyzF4NsybYXyd7MSo4SE1VPtP2AKjrudgk2mnLqFxJjDPIQFcg1xs3FbERXqYN+tg==",
+      "published_at": "2026-12-01T00:36:37.037Z",
+      "artifacts": [
+        {
+          "architecture": "X64",
+          "package_path": "build/native/bin/x64/D3D12Core.dll",
+          "library_id": "d3d12_core",
+          "file_name": "D3D12Core.dll",
+          "pe_version": "1.621",
+          "dll_sha256": "156098a8827828f378fc62d1a148b44cd062429e7dec14f109540f7b5b2048df",
+          "dll_size_bytes": 4949312,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
+            "signed_at": "2026-11-30T23:30:05.002Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/b5e4aa3d378e2f50b64b8e678c75ceb76ddf7434a706a155e8da7b0dbb25e30f.dll.zst",
+            "zst_sha256": "b5e4aa3d378e2f50b64b8e678c75ceb76ddf7434a706a155e8da7b0dbb25e30f",
+            "zst_size_bytes": 1904226,
+            "compression_level": 12
+          }
+        },
+        {
+          "architecture": "X86",
+          "package_path": "build/native/bin/win32/D3D12Core.dll",
+          "library_id": "d3d12_core",
+          "file_name": "D3D12Core.dll",
+          "pe_version": "1.621",
+          "dll_sha256": "ca0b2e6a72ef3bb74c0de02f7f4b4e741edfbf10cdbbe4eb47594e39e3e1b6d7",
+          "dll_size_bytes": 3898672,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+            "signed_at": "2026-11-30T23:27:48.314Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/8f1bbf1eeb6dd9486bdb204e3df1f67db3e042750b7bef53ec08465ccf934394.dll.zst",
+            "zst_sha256": "8f1bbf1eeb6dd9486bdb204e3df1f67db3e042750b7bef53ec08465ccf934394",
+            "zst_size_bytes": 1580071,
+            "compression_level": 12
+          }
+        }
+      ],
+      "legal_documents": [
+        {
+          "kind": "license",
+          "title": "Microsoft D3D12 Agility SDK License",
+          "format": "text",
+          "file_name": "LICENSE.txt",
+          "package_path": "LICENSE.txt",
+          "sha256": "c30b054818f141f016901bbb6260069bed3bdb0ee30bbad52f389258ec1a50af",
+          "size_bytes": 13152,
+          "object_key": "libraries/legal/sha256/c30b054818f141f016901bbb6260069bed3bdb0ee30bbad52f389258ec1a50af.txt"
+        }
+      ]
+    },
+    {
+      "product": "d3d12_agility",
+      "package_id": "Microsoft.Direct3D.D3D12",
       "package_version": "1.700.10-preview",
       "package_sha512": "haoygNw2RQA1huRtyNpumBAbK0jaiPyZC3kXzquC3uhxXf/tau3DEDENJus6wfIfr8TgAvbkyJQp5fAwOToe/w==",
       "published_at": "2021-12-08T04:32:04.547Z",
@@ -7481,6 +7544,111 @@
             "object_key": "libraries/blobs/sha256/70ec1972867b4661fc24bbb2203590e3ab781cf8df005820bb1f892b66527b7d.dll.zst",
             "zst_sha256": "70ec1972867b4661fc24bbb2203590e3ab781cf8df005820bb1f892b66527b7d",
             "zst_size_bytes": 539148,
+            "compression_level": 12
+          }
+        }
+      ],
+      "legal_documents": [
+        {
+          "kind": "license",
+          "title": "Microsoft DirectX Shader Compiler License",
+          "format": "text",
+          "file_name": "LICENSE-LLVM.txt",
+          "package_path": "LICENSE-LLVM.txt",
+          "sha256": "729615317e28dd03907e46f0fc3b5e88f7853cee61d1a1471d2749335516b46f",
+          "size_bytes": 1979,
+          "object_key": "libraries/legal/sha256/729615317e28dd03907e46f0fc3b5e88f7853cee61d1a1471d2749335516b46f.txt"
+        }
+      ]
+    },
+    {
+      "product": "dxc",
+      "package_id": "Microsoft.Direct3D.DXC",
+      "package_version": "1.10.2611.19",
+      "package_sha512": "zG0+/9cNmoPmGgvTPk054Ot8aIegrE+/YIEt+QctXUlxepfG7B25a3bCYWOZt2Igib/yU2wW9Sy2lU6M3U4obg==",
+      "published_at": "2026-11-30T21:54:25.290Z",
+      "artifacts": [
+        {
+          "architecture": "X64",
+          "package_path": "build/native/bin/x64/dxcompiler.dll",
+          "library_id": "dxcompiler",
+          "file_name": "dxcompiler.dll",
+          "pe_version": "1.10.2611.19",
+          "dll_sha256": "518cca724267f5d89e1ab5610b70cdcb29311ed65bb9f20ce956f451e7245238",
+          "dll_size_bytes": 22462304,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
+            "signed_at": "2026-11-25T23:54:06.249Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/240f4ec32754d9f9cf7ece9a9247f139d56a06427b612e9c62e0fb6f9fca5bb9.dll.zst",
+            "zst_sha256": "240f4ec32754d9f9cf7ece9a9247f139d56a06427b612e9c62e0fb6f9fca5bb9",
+            "zst_size_bytes": 8323651,
+            "compression_level": 12
+          }
+        },
+        {
+          "architecture": "X64",
+          "package_path": "build/native/bin/x64/dxil.dll",
+          "library_id": "dxil",
+          "file_name": "dxil.dll",
+          "pe_version": "1.10.2611.19",
+          "dll_sha256": "5f85c590a2580c261c8969d1667b8ffeb9bd4bb4e983e067ec880ae4e7039b85",
+          "dll_size_bytes": 2070824,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "1D77A9B9E8FE2075D9AD15123257FB90DB0DA4A1",
+            "signed_at": "2026-11-25T23:55:25.793Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/d146db2af5703b76b2c5acee137da3edcefba3c1dcb54c67e368f4ef1de9876b.dll.zst",
+            "zst_sha256": "d146db2af5703b76b2c5acee137da3edcefba3c1dcb54c67e368f4ef1de9876b",
+            "zst_size_bytes": 858343,
+            "compression_level": 12
+          }
+        },
+        {
+          "architecture": "X86",
+          "package_path": "build/native/bin/x86/dxcompiler.dll",
+          "library_id": "dxcompiler",
+          "file_name": "dxcompiler.dll",
+          "pe_version": "1.10.2611.19",
+          "dll_sha256": "9e49ba4a0ace0f35650fcb3ce9c46c1afb4b70543c2020c5bed96b0a1fcfddb6",
+          "dll_size_bytes": 19657528,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+            "signed_at": "2026-11-26T00:03:19.402Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/8eaef4d5cd37af21fe2b68924529d76fec2be684bfb5a3023816cf34d4d023a7.dll.zst",
+            "zst_sha256": "8eaef4d5cd37af21fe2b68924529d76fec2be684bfb5a3023816cf34d4d023a7",
+            "zst_size_bytes": 7494628,
+            "compression_level": 12
+          }
+        },
+        {
+          "architecture": "X86",
+          "package_path": "build/native/bin/x86/dxil.dll",
+          "library_id": "dxil",
+          "file_name": "dxil.dll",
+          "pe_version": "1.10.2611.19",
+          "dll_sha256": "204c1f3bafb07aeea6a9d2d3eac50a602644570af0cc73bda79a7a0f4de55c3d",
+          "dll_size_bytes": 1799456,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Microsoft Corporation, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+            "thumbprint": "AB172913A2960A224809EE8A0C371CD47A079B72",
+            "signed_at": "2026-11-26T00:04:52.155Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/36fed1b00e537337168eada263d80a3b94c3e2f4bfe0126096ab1db20d25c4ba.dll.zst",
+            "zst_sha256": "36fed1b00e537337168eada263d80a3b94c3e2f4bfe0126096ab1db20d25c4ba",
+            "zst_size_bytes": 784436,
             "compression_level": 12
           }
         }
