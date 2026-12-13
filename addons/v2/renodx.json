@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T00:00:00Z",
+  "generated_at": "2026-12-13T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -1010,6 +1010,30 @@
       }
     },
     {
+      "id": "beyond-good-and-evil-20th-anniversary-edition",
+      "name": "Beyond Good and Evil - 20th Anniversary Edition",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2556990",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "beyond-good-and-evil-20th-anniversary-edition"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/beyondgoodandevil20thanniversaryedition/mods/1",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
+      }
+    },
+    {
       "id": "black-desert",
       "name": "Black Desert",
       "architecture": "X64",
@@ -1629,6 +1653,30 @@
       ],
       "addon": {
         "slug": "deadisland2"
+      }
+    },
+    {
+      "id": "dead-rising",
+      "name": "Dead Rising",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "427190",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "dead-rising"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://www.nexusmods.com/deadrising/mods/37",
+        "message": {
+          "id": "renodx.external.nexus",
+          "fallback_text": "Get the add-on from Nexus Mods, then install the downloaded file."
+        }
       }
     },
     {
@@ -5842,6 +5890,23 @@
       }
     },
     {
+      "id": "toy-story-3-complete-edition",
+      "name": "Toy Story 3: Complete Edition",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "4049180",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "toystory3ce",
+        "source": "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-toystory3ce.addon64"
+      }
+    },
+    {
       "id": "trackmania",
       "name": "Trackmania",
       "architecture": "X64",
@@ -9622,6 +9687,33 @@
       "profile_id": "ue_extended"
     },
     {
+      "id": "queen-s-domain",
+      "name": "Queen's Domain",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1799840",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "ue-extended",
+        "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
+      },
+      "renodx_config": {
+        "settings": [
+          {
+            "key": "Upgrade_B8G8R8A8_TYPELESS",
+            "value": 2
+          }
+        ]
+      },
+      "profile_id": "ue_extended",
+      "processing_path": "upgrade"
+    },
+    {
       "id": "ready-or-not",
       "name": "Ready or Not",
       "architecture": "X64",
@@ -10964,6 +11056,64 @@
         {
           "id": "renodx.ue.extended.the.midnight.walk.1",
           "message_id": "renodx.ue.extended.the.midnight.walk.1",
+          "kind": "engine_ini",
+          "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.AllowHDR",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.EnableHDROutput",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.Display.OutputDevice",
+                    "value": "3"
+                  },
+                  {
+                    "key": "r.HDR.Display.ColorGamut",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.HDR.UI.CompositeMode",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[SystemSettings]\nr.AllowHDR=1\nr.HDR.EnableHDROutput=1\nr.HDR.Display.OutputDevice=3\nr.HDR.Display.ColorGamut=2\nr.HDR.UI.CompositeMode=1"
+        }
+      ],
+      "profile_id": "ue_extended"
+    },
+    {
+      "id": "the-suicide-of-rachel-foster",
+      "name": "The Suicide of Rachel Foster",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1057750",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "ue-extended",
+        "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
+      },
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.the.suicide.of.rachel.foster.1",
+          "message_id": "renodx.ue.extended.the.suicide.of.rachel.foster.1",
           "kind": "engine_ini",
           "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
           "engine_ini": {

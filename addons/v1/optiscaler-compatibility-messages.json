@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-03.1",
+  "revision": "2026-12-13.1",
   "messages": [
     {
       "id": "optiscaler-1666-amsterdam-fsr4-color-space",
@@ -741,6 +741,12 @@
       "context": "compatibility"
     },
     {
+      "id": "optiscaler-satisfactory-dx12",
+      "fallback_text": "Run the game in DirectX 12 mode.",
+      "guidance_kind": "compatibility",
+      "context": "compatibility"
+    },
+    {
       "id": "optiscaler-scathe-dx12-fsr-input",
       "fallback_text": "FSR mode can crash the game.",
       "guidance_kind": "compatibility",
@@ -989,6 +995,12 @@
     {
       "id": "optiscaler-voidtrain-dx12-mode",
       "fallback_text": "Use the game’s DX12 mode.",
+      "guidance_kind": "compatibility",
+      "context": "compatibility"
+    },
+    {
+      "id": "optiscaler-warhammer-40-000-dawn-of-war-iv-dlss-spoofing",
+      "fallback_text": "Enable NVIDIA spoofing to use DLSS inputs, even though DLSS remains selectable in game settings.",
       "guidance_kind": "compatibility",
       "context": "compatibility"
     },

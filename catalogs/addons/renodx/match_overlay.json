@@ -3385,5 +3385,47 @@
   "zenless-zone-zero": {
     "download_url": "https://github.com/skyline330/renodx/releases/download/snapshot/renodx-zenless-zone-zero.addon64",
     "game_target_ids": ["zenless-zone-zero"]
+  },
+  "beyond-good-and-evil-20th-anniversary-edition": {
+    "external": {
+      "url": "https://www.nexusmods.com/beyondgoodandevil20thanniversaryedition/mods/1",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["beyond-good-and-evil-20th-anniversary-edition"]
+  },
+  "dead-rising": {
+    "external": {
+      "url": "https://www.nexusmods.com/deadrising/mods/37",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["dead-rising"]
+  },
+  "prince-of-persia-the-sands-of-time": {
+    "external": {
+      "url": "https://www.nexusmods.com/princeofpersiathesandsoftime/mods/33",
+      "label_key": "renodx.external.nexus"
+    }
+  },
+  "prince-of-persia-warrior-within": {
+    "external": {
+      "url": "https://www.nexusmods.com/princeofpersiawarriorwithin/mods/66",
+      "label_key": "renodx.external.nexus"
+    }
+  },
+  "prince-of-persia-the-two-thrones": {
+    "external": {
+      "url": "https://www.nexusmods.com/princeofpersiathetwothrones/mods/37",
+      "label_key": "renodx.external.nexus"
+    }
+  },
+  "toy-story-3-complete-edition": {
+    "download_url": "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-toystory3ce.addon64",
+    "game_target_ids": ["toy-story-3-complete-edition"]
+  },
+  "queen-s-domain": {
+    "game_target_ids": ["queen-s-domain"]
+  },
+  "the-suicide-of-rachel-foster": {
+    "game_target_ids": ["the-suicide-of-rachel-foster"]
   }
 }

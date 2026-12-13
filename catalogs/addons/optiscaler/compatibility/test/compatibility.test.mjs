@@ -13,20 +13,24 @@ import {
 import { createMatchRegistry } from "../../../../../scripts/lib/match-registry.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "../../../../..");
-const EXPECTED_PUBLISHED_ENTRY_COUNT = 703;
+const EXPECTED_PUBLISHED_ENTRY_COUNT = 707;
 const CURRENT_WIKI_SNAPSHOT = {
-  revision: "2026-11-23",
-  sha256: "bcc3a76fe107bff79c5998fd164306f6ca6dee1db6c5ae718fee65b4d40dad2c",
-  rows: 720,
+  revision: "2026-12-13",
+  sha256: "52844cef379faceebea7761d04e550f8f16f5b9cff979e3046e0143a88bde49b",
+  rows: 723,
 };
 const SHIFTED_MAIN_SOURCE_KEYS = [
   ...Array.from(
-    { length: 28 },
-    (_, index) => `main:${String(453 + index).padStart(4, "0")}`,
+    { length: 59 },
+    (_, index) => `main:${String(444 + index).padStart(4, "0")}`,
   ),
   ...Array.from(
-    { length: 193 },
-    (_, index) => `main:${String(482 + index).padStart(4, "0")}`,
+    { length: 141 },
+    (_, index) => `main:${String(504 + index).padStart(4, "0")}`,
+  ),
+  ...Array.from(
+    { length: 32 },
+    (_, index) => `main:${String(646 + index).padStart(4, "0")}`,
   ),
 ];
 const EXPECTED_REFRAMEWORK_FAMILY = [
@@ -76,7 +80,7 @@ const EXPECTED_REFRAMEWORK_FAMILY = [
   },
   {
     id: "resident-evil-requiem",
-    sourceKey: "main:0453",
+    sourceKey: "main:0454",
     inputs: ["dlss2_plus", "fsr2_plus"],
     steamAppId: "3764200",
     messageId: "optiscaler-resident-evil-requiem-reframework",
@@ -139,23 +143,22 @@ const EXPECTED_PENDING_IDENTITY_REASONS = {
     "The Epic launcher AppName is not verified; CatalogItemId alone is not a reachable runtime identity.",
   "main:0015": "No verified exact Epic Games Store identity is available.",
   "main:0193": "This is a mod distribution, not a game runtime target identity.",
-  "main:0265": "No verified exact match target or executable observation is available.",
   "main:0321":
     "Multiple distinct official Steam apps and demos share this title, so no exact identity can be selected.",
   "main:0368": "The UWP/Windows edition has no supported exact identity binding.",
   "main:0370": "No supported exact runtime or store identity is available.",
   "main:0420":
     "An Epic-only candidate exists, but no verified exact Epic Games Store identity is available.",
-  "main:0467":
+  "main:0468":
     "Store results are different products and do not establish an exact title binding.",
-  "main:0472": "The upstream source deliberately provides no bindable identity.",
-  "main:0488": "No exact verifiable store identity is available.",
-  "main:0550":
+  "main:0473": "The upstream source deliberately provides no bindable identity.",
+  "main:0489": "No exact verifiable store identity is available.",
+  "main:0552":
     "An Epic candidate exists, but no verified exact Epic Games Store identity is available.",
-  "main:0592":
+  "main:0594":
     "The prior Steam AppID 3763780 is no longer a current app; other Rift results are distinct games.",
-  "main:0601": "No verified exact match target or executable observation is available.",
-  "main:0615": "No verified exact match target or executable observation is available.",
+  "main:0603": "No verified exact match target or executable observation is available.",
+  "main:0617": "No verified exact match target or executable observation is available.",
 };
 const EXPECTED_REAUDITED_BINDINGS = {
   "main:0030": {
@@ -188,27 +191,27 @@ const EXPECTED_REAUDITED_BINDINGS = {
     targetId: "protocol-terminate",
     identity: { kind: "steam_appid", value: "3710560" },
   },
-  "main:0536": {
+  "main:0538": {
     entryId: "stygian-outer-gods",
     targetId: "stygian-outer-gods",
     identity: { kind: "steam_appid", value: "2581410" },
   },
-  "main:0578": {
+  "main:0580": {
     entryId: "the-last-oricru",
     targetId: "the-last-oricru",
     identity: { kind: "steam_appid", value: "1663640" },
   },
-  "main:0587": {
+  "main:0589": {
     entryId: "the-other-side",
     targetId: "the-other-side",
     identity: { kind: "steam_appid", value: "2764750" },
   },
-  "main:0622": {
+  "main:0624": {
     entryId: "undertaker",
     targetId: "undertaker",
     identity: { kind: "steam_appid", value: "4030360" },
   },
-  "main:0661": {
+  "main:0664": {
     entryId: "wonder-ball",
     targetId: "wonder-ball",
     identity: { kind: "steam_appid", value: "2640030" },
@@ -681,7 +684,7 @@ test("Russian compatibility guidance names technology modes and input color spac
   const technologyModeMessages = inputs.messages.messages.filter(
     (message) => isTechnologyInputMessage(message) && !isInputColorSpaceMessage(message),
   );
-  assert.equal(technologyModeMessages.length, 43);
+  assert.equal(technologyModeMessages.length, 44);
   for (const message of technologyModeMessages) {
     assert.match(
       message.translations.ru,
@@ -980,12 +983,12 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
       `${sourceKey} must retain its exact post-rekey source binding`,
     );
   }
-  assert.equal(snapshotBySource.get("main:0674")?.title, "Zouhri: The Cursed Blood Demo");
+  assert.equal(snapshotBySource.get("main:0677")?.title, "Zouhri: The Cursed Blood Demo");
 
   const zero = entriesById.get("star-wars-zero-company");
   assert.deepEqual(zero, {
     id: "star-wars-zero-company",
-    source_ref: "main:0526",
+    source_ref: "main:0528",
     status: "working",
     declared_inputs: ["dlss2_plus", "fsr2_plus", "xess"],
     guidance: [
@@ -1005,13 +1008,44 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
     ],
     game_target_id: "star-wars-zero-company",
   });
-  assert.deepEqual(ledgerBySource.get("main:0526")?.disposition, {
+  assert.deepEqual(ledgerBySource.get("main:0528")?.disposition, {
     kind: "published",
     entry_id: "star-wars-zero-company",
   });
-  assert.deepEqual(ledgerBySource.get("main:0526")?.notes?.[0]?.disposition, {
+  assert.deepEqual(ledgerBySource.get("main:0528")?.notes?.[0]?.disposition, {
     kind: "guidance",
     message_ids: ["optiscaler-star-wars-zero-company-vendor-options"],
+  });
+
+  assert.equal(entriesById.get("guns-of-eschaton")?.source_ref, "main:0265");
+  assert.equal(
+    entriesById.get("guns-of-eschaton")?.variants?.[0]?.optipatcher,
+    "supported",
+  );
+  assert.equal(entriesById.get("rayman-legends-retold")?.source_ref, "main:0443");
+  assert.equal(entriesById.get("slitterhead")?.source_ref, "main:0503");
+  assert.equal(entriesById.get("slitterhead")?.variants?.[0]?.optipatcher, "recommended");
+  assert.equal(entriesById.get("warhammer-40-000-dawn-of-war-iv")?.source_ref, "main:0645");
+  assert.deepEqual(entriesById.get("warhammer-40-000-dawn-of-war-iv")?.guidance, [
+    {
+      kind: "compatibility",
+      message_id: "optiscaler-warhammer-40-000-dawn-of-war-iv-dlss-spoofing",
+    },
+  ]);
+  assert.equal(entriesById.get("satisfactory")?.source_ref, "main:0479");
+  assert.deepEqual(entriesById.get("satisfactory")?.guidance, [
+    {
+      kind: "compatibility",
+      message_id: "optiscaler-satisfactory-dx12",
+    },
+  ]);
+  assert.equal(entriesById.get("where-winds-meet")?.source_ref, "main:0654");
+  assert.deepEqual(entriesById.get("where-winds-meet")?.declared_inputs, [
+    "dlss2_plus",
+    "xess",
+  ]);
+  assert.deepEqual(entriesById.get("where-winds-meet")?.variants?.[0]?.proxy, {
+    kind: "automatic",
   });
   assert.deepEqual(
     inputs.registry.targetsById

@@ -2720,6 +2720,20 @@
       ]
     },
     {
+      "id": "beyond-good-and-evil-20th-anniversary-edition",
+      "rules": [
+        {
+          "id": "steam-2556990",
+          "kind": "steam_appid",
+          "value": "2556990",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#beyond-good-and-evil-20th-anniversary-edition"
+          }
+        }
+      ]
+    },
+    {
       "id": "beyond-hanwell",
       "rules": [
         {
@@ -5650,6 +5664,20 @@
           "provenance": {
             "source": "optiscaler-reviewed-match",
             "locator": "main:0133"
+          }
+        }
+      ]
+    },
+    {
+      "id": "dead-rising",
+      "rules": [
+        {
+          "id": "steam-427190",
+          "kind": "steam_appid",
+          "value": "427190",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#dead-rising"
           }
         }
       ]
@@ -10058,6 +10086,20 @@
           "provenance": {
             "source": "optiscaler-reviewed-match",
             "locator": "main:0260"
+          }
+        }
+      ]
+    },
+    {
+      "id": "guns-of-eschaton",
+      "rules": [
+        {
+          "id": "steam-3734220",
+          "kind": "steam_appid",
+          "value": "3734220",
+          "provenance": {
+            "source": "optiscaler-reviewed-match",
+            "locator": "main:0265"
           }
         }
       ]
@@ -16919,6 +16961,20 @@
       ]
     },
     {
+      "id": "queen-s-domain",
+      "rules": [
+        {
+          "id": "steam-1799840",
+          "kind": "steam_appid",
+          "value": "1799840",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#queen-s-domain"
+          }
+        }
+      ]
+    },
+    {
       "id": "quern-undying-thoughts",
       "rules": [
         {
@@ -17063,6 +17119,20 @@
       ]
     },
     {
+      "id": "rayman-legends-retold",
+      "rules": [
+        {
+          "id": "steam-4084710",
+          "kind": "steam_appid",
+          "value": "4084710",
+          "provenance": {
+            "source": "optiscaler-reviewed-match",
+            "locator": "main:0443"
+          }
+        }
+      ]
+    },
+    {
       "id": "ready-or-not",
       "rules": [
         {
@@ -17196,7 +17266,7 @@
           "value": "1294810",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0443"
+            "locator": "main:0444"
           }
         }
       ]
@@ -17256,7 +17326,7 @@
           "value": "886060",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0444"
+            "locator": "main:0445"
           }
         }
       ]
@@ -17395,7 +17465,7 @@
           "value": "3335310",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0451"
+            "locator": "main:0452"
           }
         }
       ]
@@ -17710,7 +17780,7 @@
           "value": "1558830",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0450"
+            "locator": "main:0451"
           }
         }
       ]
@@ -17784,7 +17854,7 @@
           "value": "4094660",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0458"
+            "locator": "main:0459"
           }
         }
       ]
@@ -17798,7 +17868,7 @@
           "value": "1712350",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0454"
+            "locator": "main:0455"
           }
         }
       ]
@@ -17840,7 +17910,7 @@
           "value": "2104890",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0455"
+            "locator": "main:0456"
           }
         }
       ]
@@ -17877,7 +17947,7 @@
           "value": "3527760",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0457"
+            "locator": "main:0458"
           }
         }
       ]
@@ -17905,7 +17975,7 @@
           "value": "2623040",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0459"
+            "locator": "main:0460"
           }
         }
       ]
@@ -17919,7 +17989,7 @@
           "value": "1192810",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0460"
+            "locator": "main:0461"
           }
         }
       ]
@@ -17947,7 +18017,7 @@
           "value": "3050900",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0461"
+            "locator": "main:0462"
           }
         }
       ]
@@ -18035,7 +18105,7 @@
           "value": "2864560",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0464"
+            "locator": "main:0465"
           }
         }
       ]
@@ -18128,7 +18198,7 @@
           "value": "3130220",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0469"
+            "locator": "main:0470"
           }
         }
       ]
@@ -18142,7 +18212,7 @@
           "value": "742420",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0470"
+            "locator": "main:0471"
           }
         }
       ]
@@ -18179,7 +18249,7 @@
           "value": "3634520",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0471"
+            "locator": "main:0472"
           }
         }
       ]
@@ -18207,7 +18277,7 @@
           "value": "1119840",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0472"
+            "locator": "main:0473"
           }
         }
       ]
@@ -18286,7 +18356,7 @@
           "value": "1154830",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0474"
+            "locator": "main:0475"
           }
         }
       ]
@@ -18337,7 +18407,7 @@
           "value": "3872430",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0480"
+            "locator": "main:0481"
           }
         }
       ]
@@ -18351,7 +18421,7 @@
           "value": "1718130",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0476"
+            "locator": "main:0477"
           }
         }
       ]
@@ -18402,7 +18472,7 @@
           "value": "695330",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0477"
+            "locator": "main:0478"
           }
         }
       ]
@@ -18476,7 +18546,7 @@
           "value": "1702010",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0478"
+            "locator": "main:0479"
           }
         }
       ]
@@ -18606,7 +18676,7 @@
           "value": "3638110",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0485"
+            "locator": "main:0486"
           }
         }
       ]
@@ -18620,7 +18690,7 @@
           "value": "1036890",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0486"
+            "locator": "main:0487"
           }
         }
       ]
@@ -18750,7 +18820,7 @@
           "value": "2087030",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0487"
+            "locator": "main:0488"
           }
         }
       ]
@@ -18838,7 +18908,7 @@
           "value": "1949030",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0488"
+            "locator": "main:0489"
           }
         }
       ]
@@ -18926,7 +18996,7 @@
           "value": "4804160",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0489"
+            "locator": "main:0490"
           }
         }
       ]
@@ -19028,7 +19098,7 @@
           "value": "2067160",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0494"
+            "locator": "main:0495"
           }
         }
       ]
@@ -19084,7 +19154,7 @@
           "value": "1820140",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0495"
+            "locator": "main:0496"
           }
         }
       ]
@@ -19112,7 +19182,7 @@
           "value": "252330",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0496"
+            "locator": "main:0497"
           }
         }
       ]
@@ -19132,6 +19202,20 @@
       ]
     },
     {
+      "id": "slitterhead",
+      "rules": [
+        {
+          "id": "steam-2631250",
+          "kind": "steam_appid",
+          "value": "2631250",
+          "provenance": {
+            "source": "optiscaler-reviewed-match",
+            "locator": "main:0503"
+          }
+        }
+      ]
+    },
+    {
       "id": "smalland-survive-the-wilds",
       "rules": [
         {
@@ -19140,7 +19224,7 @@
           "value": "768200",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0497"
+            "locator": "main:0498"
           }
         }
       ]
@@ -19154,7 +19238,7 @@
           "value": "4793190",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0499"
+            "locator": "main:0500"
           }
         }
       ]
@@ -19321,7 +19405,7 @@
           "value": "2975950",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0500"
+            "locator": "main:0501"
           }
         }
       ]
@@ -19488,7 +19572,7 @@
           "value": "2646460",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0502"
+            "locator": "main:0504"
           }
         }
       ]
@@ -19502,7 +19586,7 @@
           "value": "2429240",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0503"
+            "locator": "main:0505"
           }
         }
       ]
@@ -19572,7 +19656,7 @@
           "value": "1133870",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0506"
+            "locator": "main:0508"
           }
         }
       ]
@@ -19697,7 +19781,7 @@
           "value": "1778840",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0507"
+            "locator": "main:0509"
           }
         }
       ]
@@ -19711,7 +19795,7 @@
           "value": "2538880",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0508"
+            "locator": "main:0510"
           }
         }
       ]
@@ -19804,7 +19888,7 @@
           "value": "2479650",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0510"
+            "locator": "main:0512"
           }
         }
       ]
@@ -19841,7 +19925,7 @@
           "value": "1549690",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0511"
+            "locator": "main:0513"
           }
         }
       ]
@@ -19892,7 +19976,7 @@
           "value": "2427430",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0512"
+            "locator": "main:0514"
           }
         }
       ]
@@ -19906,7 +19990,7 @@
           "value": "2427420",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0513"
+            "locator": "main:0515"
           }
         }
       ]
@@ -19920,7 +20004,7 @@
           "value": "2427410",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0514"
+            "locator": "main:0516"
           }
         }
       ]
@@ -19948,7 +20032,7 @@
           "value": "2055590",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0517"
+            "locator": "main:0519"
           }
         }
       ]
@@ -19962,7 +20046,7 @@
           "value": "2643390",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0518"
+            "locator": "main:0520"
           }
         }
       ]
@@ -20101,7 +20185,7 @@
           "value": "1296010",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0521"
+            "locator": "main:0523"
           }
         }
       ]
@@ -20249,7 +20333,7 @@
           "value": "1622910",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0525"
+            "locator": "main:0527"
           }
         }
       ]
@@ -20263,7 +20347,7 @@
           "value": "1442430",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0526"
+            "locator": "main:0528"
           }
         }
       ]
@@ -20277,7 +20361,7 @@
           "value": "1324130",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0528"
+            "locator": "main:0530"
           }
         }
       ]
@@ -20337,7 +20421,7 @@
           "value": "2162020",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0529"
+            "locator": "main:0531"
           }
         }
       ]
@@ -20388,7 +20472,7 @@
           "value": "2581410",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0536"
+            "locator": "main:0538"
           }
         }
       ]
@@ -20402,7 +20486,7 @@
           "value": "3290690",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0531"
+            "locator": "main:0533"
           }
         }
       ]
@@ -20439,7 +20523,7 @@
           "value": "2300840",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0532"
+            "locator": "main:0534"
           }
         }
       ]
@@ -20555,7 +20639,7 @@
           "value": "315210",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0534"
+            "locator": "main:0536"
           }
         }
       ]
@@ -20569,7 +20653,7 @@
           "value": "1429850",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0535"
+            "locator": "main:0537"
           }
         }
       ]
@@ -20662,7 +20746,7 @@
           "value": "3288210",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0536"
+            "locator": "main:0538"
           }
         }
       ]
@@ -20741,7 +20825,7 @@
           "value": "1522870",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0538"
+            "locator": "main:0540"
           }
         }
       ]
@@ -20755,7 +20839,7 @@
           "value": "1869290",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0539"
+            "locator": "main:0541"
           }
         }
       ]
@@ -20857,7 +20941,7 @@
           "value": "1471410",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0540"
+            "locator": "main:0542"
           }
         }
       ]
@@ -21075,7 +21159,7 @@
           "value": "1496590",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0545"
+            "locator": "main:0547"
           }
         }
       ]
@@ -21126,7 +21210,7 @@
           "value": "2498910",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0546"
+            "locator": "main:0548"
           }
         }
       ]
@@ -21223,7 +21307,7 @@
           "value": "1486920",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0548"
+            "locator": "main:0550"
           }
         }
       ]
@@ -21288,7 +21372,7 @@
           "value": "3596700",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0549"
+            "locator": "main:0551"
           }
         }
       ]
@@ -21302,7 +21386,7 @@
           "value": "1249970",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0550"
+            "locator": "main:0552"
           }
         }
       ]
@@ -21316,7 +21400,7 @@
           "value": "2176430",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0551"
+            "locator": "main:0553"
           }
         }
       ]
@@ -21367,7 +21451,7 @@
           "value": "4215750",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0552"
+            "locator": "main:0554"
           }
         }
       ]
@@ -21441,7 +21525,7 @@
           "value": "1807810",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0555"
+            "locator": "main:0557"
           }
         }
       ]
@@ -21455,7 +21539,7 @@
           "value": "3254050",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0556"
+            "locator": "main:0558"
           }
         }
       ]
@@ -21511,7 +21595,7 @@
           "value": "2223840",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0559"
+            "locator": "main:0561"
           }
         }
       ]
@@ -21525,7 +21609,7 @@
           "value": "1577250",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0560"
+            "locator": "main:0562"
           }
         }
       ]
@@ -21562,7 +21646,7 @@
           "value": "1399080",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0561"
+            "locator": "main:0563"
           }
         }
       ]
@@ -21613,7 +21697,7 @@
           "value": "489830",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0563"
+            "locator": "main:0565"
           }
         }
       ]
@@ -21803,7 +21887,7 @@
           "value": "4219940",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0565"
+            "locator": "main:0567"
           }
         }
       ]
@@ -21891,7 +21975,7 @@
           "value": "2948730",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0567"
+            "locator": "main:0569"
           }
         }
       ]
@@ -21919,7 +22003,7 @@
           "value": "2254890",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0568"
+            "locator": "main:0570"
           }
         }
       ]
@@ -21947,7 +22031,7 @@
           "value": "1783560",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0569"
+            "locator": "main:0571"
           }
         }
       ]
@@ -21961,7 +22045,7 @@
           "value": "1888930",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0570"
+            "locator": "main:0572"
           }
         }
       ]
@@ -21975,7 +22059,7 @@
           "value": "2531310",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0571"
+            "locator": "main:0573"
           }
         }
       ]
@@ -21989,7 +22073,7 @@
           "value": "1663640",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0578"
+            "locator": "main:0580"
           }
         }
       ]
@@ -22059,7 +22143,7 @@
           "value": "1265780",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0574"
+            "locator": "main:0576"
           }
         }
       ]
@@ -22073,7 +22157,7 @@
           "value": "2933130",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0575"
+            "locator": "main:0577"
           }
         }
       ]
@@ -22143,7 +22227,7 @@
           "value": "2569760",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0578"
+            "locator": "main:0580"
           }
         }
       ]
@@ -22157,7 +22241,7 @@
           "value": "2092840",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0579"
+            "locator": "main:0581"
           }
         }
       ]
@@ -22185,7 +22269,7 @@
           "value": "1096200",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0580"
+            "locator": "main:0582"
           }
         }
       ]
@@ -22199,7 +22283,7 @@
           "value": "2764750",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0587"
+            "locator": "main:0589"
           }
         }
       ]
@@ -22278,7 +22362,7 @@
           "value": "3000460",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0584"
+            "locator": "main:0586"
           }
         }
       ]
@@ -22329,7 +22413,7 @@
           "value": "1140100",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0585"
+            "locator": "main:0587"
           }
         }
       ]
@@ -22371,7 +22455,7 @@
           "value": "780310",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0587"
+            "locator": "main:0589"
           }
         }
       ]
@@ -22455,7 +22539,7 @@
           "value": "2429270",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0588"
+            "locator": "main:0590"
           }
         }
       ]
@@ -22497,7 +22581,7 @@
           "value": "3679080",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0589"
+            "locator": "main:0591"
           }
         }
       ]
@@ -22543,7 +22627,7 @@
           "value": "2825860",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0590"
+            "locator": "main:0592"
           }
         }
       ]
@@ -22558,6 +22642,20 @@
           "provenance": {
             "source": "renodx-match-overlay",
             "locator": "catalogs/addons/renodx/match_overlay.json#the-smurfs-dreams"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-suicide-of-rachel-foster",
+      "rules": [
+        {
+          "id": "steam-1057750",
+          "kind": "steam_appid",
+          "value": "1057750",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#the-suicide-of-rachel-foster"
           }
         }
       ]
@@ -22594,7 +22692,7 @@
           "value": "835960",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0593"
+            "locator": "main:0595"
           }
         }
       ]
@@ -22608,7 +22706,7 @@
           "value": "2806640",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0592"
+            "locator": "main:0594"
           }
         }
       ]
@@ -22840,7 +22938,7 @@
           "value": "1430930",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0596"
+            "locator": "main:0598"
           }
         }
       ]
@@ -22914,7 +23012,7 @@
           "value": "1623440",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0598"
+            "locator": "main:0600"
           }
         }
       ]
@@ -23016,7 +23114,7 @@
           "value": "1154030",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0601"
+            "locator": "main:0603"
           }
         }
       ]
@@ -23030,7 +23128,7 @@
           "value": "1881120",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0600"
+            "locator": "main:0602"
           }
         }
       ]
@@ -23072,7 +23170,7 @@
           "value": "1550270",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0602"
+            "locator": "main:0604"
           }
         }
       ]
@@ -23137,7 +23235,7 @@
           "value": "2545710",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0604"
+            "locator": "main:0606"
           }
         }
       ]
@@ -23301,6 +23399,20 @@
       ]
     },
     {
+      "id": "toy-story-3-complete-edition",
+      "rules": [
+        {
+          "id": "steam-4049180",
+          "kind": "steam_appid",
+          "value": "4049180",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#toy-story-3-complete-edition"
+          }
+        }
+      ]
+    },
+    {
       "id": "trackmania",
       "rules": [
         {
@@ -23332,7 +23444,7 @@
           "value": "1664220",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0606"
+            "locator": "main:0608"
           }
         }
       ]
@@ -23664,7 +23776,7 @@
           "value": "2479770",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0611"
+            "locator": "main:0613"
           }
         }
       ]
@@ -23771,7 +23883,7 @@
           "value": "1443630",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0612"
+            "locator": "main:0614"
           }
         }
       ]
@@ -23799,7 +23911,7 @@
           "value": "1662690",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0613"
+            "locator": "main:0615"
           }
         }
       ]
@@ -23850,7 +23962,7 @@
           "value": "494840",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0614"
+            "locator": "main:0616"
           }
         }
       ]
@@ -23929,7 +24041,7 @@
           "value": "4030360",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0622"
+            "locator": "main:0624"
           }
         }
       ]
@@ -23957,7 +24069,7 @@
           "value": "817020",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0617"
+            "locator": "main:0619"
           }
         }
       ]
@@ -23971,7 +24083,7 @@
           "value": "1477940",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0618"
+            "locator": "main:0620"
           }
         }
       ]
@@ -24064,7 +24176,7 @@
           "value": "1963210",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0620"
+            "locator": "main:0622"
           }
         }
       ]
@@ -24092,7 +24204,7 @@
           "value": "2828710",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0627"
+            "locator": "main:0629"
           }
         },
         {
@@ -24101,7 +24213,7 @@
           "value": "3949630",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0627"
+            "locator": "main:0629"
           }
         }
       ]
@@ -24189,7 +24301,7 @@
           "value": "1857950",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0623"
+            "locator": "main:0625"
           }
         }
       ]
@@ -24203,7 +24315,7 @@
           "value": "3155730",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0624"
+            "locator": "main:0626"
           }
         }
       ]
@@ -24259,7 +24371,7 @@
           "value": "2814860",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0625"
+            "locator": "main:0627"
           }
         }
       ]
@@ -24273,7 +24385,7 @@
           "value": "3112260",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0626"
+            "locator": "main:0628"
           }
         }
       ]
@@ -24301,7 +24413,7 @@
           "value": "1316680",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0628"
+            "locator": "main:0630"
           }
         }
       ]
@@ -24315,7 +24427,7 @@
           "value": "2615540",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0629"
+            "locator": "main:0631"
           }
         }
       ]
@@ -24343,7 +24455,7 @@
           "value": "1159690",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0630"
+            "locator": "main:0632"
           }
         }
       ]
@@ -24357,7 +24469,7 @@
           "value": "2464530",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0631"
+            "locator": "main:0633"
           }
         }
       ]
@@ -24371,7 +24483,7 @@
           "value": "3071240",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0632"
+            "locator": "main:0634"
           }
         }
       ]
@@ -24385,7 +24497,7 @@
           "value": "2686630",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0633"
+            "locator": "main:0635"
           }
         }
       ]
@@ -24413,7 +24525,7 @@
           "value": "1981610",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0634"
+            "locator": "main:0636"
           }
         }
       ]
@@ -24456,6 +24568,20 @@
           "provenance": {
             "source": "renodx-match-overlay",
             "locator": "catalogs/addons/renodx/match_overlay.json#warhammer-40-000-battlesector"
+          }
+        }
+      ]
+    },
+    {
+      "id": "warhammer-40-000-dawn-of-war-iv",
+      "rules": [
+        {
+          "id": "steam-2272360",
+          "kind": "steam_appid",
+          "value": "2272360",
+          "provenance": {
+            "source": "optiscaler-reviewed-match",
+            "locator": "main:0645"
           }
         }
       ]
@@ -24659,7 +24785,7 @@
           "value": "2239550",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0637"
+            "locator": "main:0639"
           }
         }
       ]
@@ -24687,7 +24813,7 @@
           "value": "1288320",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0638"
+            "locator": "main:0640"
           }
         }
       ]
@@ -24701,7 +24827,7 @@
           "value": "1171690",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0639"
+            "locator": "main:0641"
           }
         }
       ]
@@ -24743,7 +24869,7 @@
           "value": "4421200",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0643"
+            "locator": "main:0646"
           }
         }
       ]
@@ -24780,7 +24906,7 @@
           "value": "1519090",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0640"
+            "locator": "main:0642"
           }
         }
       ]
@@ -24794,7 +24920,7 @@
           "value": "3869850",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0641"
+            "locator": "main:0643"
           }
         }
       ]
@@ -24808,7 +24934,7 @@
           "value": "4235230",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0642"
+            "locator": "main:0644"
           }
         }
       ]
@@ -24859,7 +24985,7 @@
           "value": "3564740",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0644"
+            "locator": "main:0647"
           }
         }
       ]
@@ -24873,7 +24999,7 @@
           "value": "2489330",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0645"
+            "locator": "main:0648"
           }
         }
       ]
@@ -24915,7 +25041,7 @@
           "value": "1943730",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0646"
+            "locator": "main:0649"
           }
         }
       ]
@@ -24943,7 +25069,7 @@
           "value": "1938010",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0647"
+            "locator": "main:0650"
           }
         }
       ]
@@ -24971,7 +25097,7 @@
           "value": "3144860",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0648"
+            "locator": "main:0651"
           }
         }
       ]
@@ -25013,7 +25139,7 @@
           "value": "3041230",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0649"
+            "locator": "main:0652"
           }
         }
       ]
@@ -25027,7 +25153,7 @@
           "value": "3875670",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0650"
+            "locator": "main:0653"
           }
         }
       ]
@@ -25129,7 +25255,7 @@
           "value": "1056960",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0653"
+            "locator": "main:0656"
           }
         }
       ]
@@ -25143,7 +25269,7 @@
           "value": "2640030",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0661"
+            "locator": "main:0664"
           }
         }
       ]
@@ -25157,7 +25283,7 @@
           "value": "699130",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0655"
+            "locator": "main:0658"
           }
         }
       ]
@@ -25185,7 +25311,7 @@
           "value": "1953520",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0656"
+            "locator": "main:0659"
           }
         }
       ]
@@ -25199,7 +25325,7 @@
           "value": "1203190",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0657"
+            "locator": "main:0660"
           }
         }
       ]
@@ -25213,7 +25339,7 @@
           "value": "936720",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0658"
+            "locator": "main:0661"
           }
         }
       ]
@@ -25319,7 +25445,7 @@
           "value": "1249800",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0661"
+            "locator": "main:0664"
           }
         }
       ]
@@ -25370,7 +25496,7 @@
           "value": "2163330",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0662"
+            "locator": "main:0665"
           }
         }
       ]
@@ -25499,7 +25625,7 @@
           "value": "1801520",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0665"
+            "locator": "main:0668"
           }
         }
       ]
@@ -25513,7 +25639,7 @@
           "value": "2458560",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0666"
+            "locator": "main:0669"
           }
         }
       ]
@@ -25527,7 +25653,7 @@
           "value": "4254190",
           "provenance": {
             "source": "optiscaler-reviewed-match",
-            "locator": "main:0667"
+            "locator": "main:0670"
           }
         }
       ]

@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-03.1",
+  "revision": "2026-12-13.1",
   "upstream": {
     "source": "optiscaler-wiki-compatibility-list",
-    "snapshot_revision": "2026-11-23",
-    "snapshot_sha256": "bcc3a76fe107bff79c5998fd164306f6ca6dee1db6c5ae718fee65b4d40dad2c"
+    "snapshot_revision": "2026-12-13",
+    "snapshot_sha256": "52844cef379faceebea7761d04e550f8f16f5b9cff979e3046e0143a88bde49b"
   },
   "entries": [
     {
@@ -7164,6 +7164,29 @@
       ]
     },
     {
+      "id": "guns-of-eschaton",
+      "status": "working",
+      "identities": [
+        {
+          "kind": "steam_appid",
+          "value": "3734220"
+        }
+      ],
+      "declared_inputs": ["dlss2_plus"],
+      "guidance": [],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "supported",
+          "prerequisite": "none"
+        }
+      ]
+    },
+    {
       "id": "gylt",
       "status": "working",
       "identities": [
@@ -12017,6 +12040,29 @@
       ]
     },
     {
+      "id": "rayman-legends-retold",
+      "status": "working",
+      "identities": [
+        {
+          "kind": "steam_appid",
+          "value": "4084710"
+        }
+      ],
+      "declared_inputs": ["dlss2_plus", "xess"],
+      "guidance": [],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ]
+    },
+    {
       "id": "ready-or-not",
       "status": "working",
       "identities": [
@@ -13260,7 +13306,15 @@
         }
       ],
       "declared_inputs": ["dlss2_plus", "fsr2_plus", "xess"],
-      "guidance": [],
+      "guidance": [
+        {
+          "kind": "compatibility",
+          "message": {
+            "id": "optiscaler-satisfactory-dx12",
+            "fallback_text": "Run the game in DirectX 12 mode."
+          }
+        }
+      ],
       "variants": [
         {
           "proxy": {
@@ -13912,6 +13966,29 @@
           "ini_overrides": [],
           "restricted_modules": [],
           "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ]
+    },
+    {
+      "id": "slitterhead",
+      "status": "working",
+      "identities": [
+        {
+          "kind": "steam_appid",
+          "value": "2631250"
+        }
+      ],
+      "declared_inputs": ["fsr2_plus"],
+      "guidance": [],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "recommended",
           "prerequisite": "none"
         }
       ]
@@ -17593,6 +17670,37 @@
       ]
     },
     {
+      "id": "warhammer-40-000-dawn-of-war-iv",
+      "status": "working",
+      "identities": [
+        {
+          "kind": "steam_appid",
+          "value": "2272360"
+        }
+      ],
+      "declared_inputs": ["dlss2_plus"],
+      "guidance": [
+        {
+          "kind": "compatibility",
+          "message": {
+            "id": "optiscaler-warhammer-40-000-dawn-of-war-iv-dlss-spoofing",
+            "fallback_text": "Enable NVIDIA spoofing to use DLSS inputs, even though DLSS remains selectable in game settings."
+          }
+        }
+      ],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ]
+    },
+    {
       "id": "warhammer-40-000-space-marine-2",
       "status": "working",
       "identities": [
@@ -17855,13 +17963,12 @@
           "value": "3564740"
         }
       ],
-      "declared_inputs": ["dlss2_plus"],
+      "declared_inputs": ["dlss2_plus", "xess"],
       "guidance": [],
       "variants": [
         {
           "proxy": {
-            "kind": "exact",
-            "slot": "dxgi.dll"
+            "kind": "automatic"
           },
           "ini_overrides": [],
           "restricted_modules": [],

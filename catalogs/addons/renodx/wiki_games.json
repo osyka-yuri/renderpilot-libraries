@@ -323,6 +323,13 @@
     "id": "beyond-blue"
   },
   {
+    "name": "Beyond Good and Evil - 20th Anniversary Edition",
+    "slug": "beyond-good-and-evil-20th-anniversary-edition",
+    "arch": "X64",
+    "status": "working",
+    "id": "beyond-good-and-evil-20th-anniversary-edition"
+  },
+  {
     "name": "Black Desert",
     "slug": "black-desert-online",
     "arch": "X64",
@@ -532,6 +539,13 @@
     "arch": "X64",
     "status": "working",
     "id": "dead-island-2"
+  },
+  {
+    "name": "Dead Rising",
+    "slug": "dead-rising",
+    "arch": "X64",
+    "status": "working",
+    "id": "dead-rising"
   },
   {
     "name": "Dead Space",
@@ -1383,6 +1397,27 @@
     "id": "persona-5-royal"
   },
   {
+    "name": "Prince of Persia: The Sands of Time",
+    "slug": "prince-of-persia-the-sands-of-time",
+    "arch": "X64",
+    "status": "working",
+    "id": "prince-of-persia-the-sands-of-time"
+  },
+  {
+    "name": "Prince of Persia: Warrior Within",
+    "slug": "prince-of-persia-warrior-within",
+    "arch": "X64",
+    "status": "working",
+    "id": "prince-of-persia-warrior-within"
+  },
+  {
+    "name": "Prince of Persia: The Two Thrones",
+    "slug": "prince-of-persia-the-two-thrones",
+    "arch": "X64",
+    "status": "working",
+    "id": "prince-of-persia-the-two-thrones"
+  },
+  {
     "name": "PRAGMATA",
     "slug": "pragmata",
     "arch": "X64",
@@ -1990,6 +2025,13 @@
     "arch": "X64",
     "status": "working",
     "id": "total-war-three-kingdoms"
+  },
+  {
+    "name": "Toy Story 3: Complete Edition",
+    "slug": "toystory3ce",
+    "arch": "X64",
+    "status": "working",
+    "id": "toy-story-3-complete-edition"
   },
   {
     "name": "Trackmania",
@@ -2828,6 +2870,16 @@
     "section": "ue-extended"
   },
   {
+    "name": "Queen's Domain",
+    "slug": "ue-extended",
+    "arch": "X64",
+    "status": "working",
+    "id": "queen-s-domain",
+    "notes": "SDR to HDR, `B8G8R8A8_TYPELESS` `Output Ratio`.",
+    "source_key": "ue-extended:queen-s-domain",
+    "section": "ue-extended"
+  },
+  {
     "name": "Ready or Not",
     "slug": "ue-extended",
     "arch": "X64",
@@ -3075,6 +3127,16 @@
     "id": "the-midnight-walk",
     "notes": "Engine.ini",
     "source_key": "ue-extended:the-midnight-walk",
+    "section": "ue-extended"
+  },
+  {
+    "name": "The Suicide of Rachel Foster",
+    "slug": "ue-extended",
+    "arch": "X64",
+    "status": "working",
+    "id": "the-suicide-of-rachel-foster",
+    "notes": "Engine.ini",
+    "source_key": "ue-extended:the-suicide-of-rachel-foster",
     "section": "ue-extended"
   },
   {

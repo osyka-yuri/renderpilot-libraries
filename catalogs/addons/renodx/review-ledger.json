@@ -2,9 +2,9 @@
   "policy_version": "renodx-guidance-v2-2026-09-14",
   "source": {
     "wiki": "https://raw.githubusercontent.com/wiki/clshortfuse/renodx/Mods.md",
-    "wiki_content_sha256": "cc2217f2f6e680b35e9add96baa9c9dc67b14a67bcd0211006c5f9680d6dc54a",
+    "wiki_content_sha256": "a8fc1d3199dc6deb0964cacd26f55a5b80dc6d9257fc9ed28104b6c5488ac64b",
     "ignored_sections": ["Deprecated", "Related Mods"],
-    "active_message_fingerprint": "fc67c7947371e81886190b0eb2bfdd545d4443582df764c49e47a30c7bfb8e6b",
+    "active_message_fingerprint": "04e229c393400f941d17241e0e6431c34d5324630ba2997c255489d040c3d3c6",
     "page_reviews": [
       {
         "id": "installation.reshade-addon",
@@ -1159,6 +1159,16 @@
       "reason": null
     },
     {
+      "source_key": "ue-extended:queen-s-domain",
+      "game_id": "queen-s-domain",
+      "title": "Queen's Domain",
+      "section": "ue-extended",
+      "profile_source": "ue-extended",
+      "note_sha256": "ddc8f0fd1e2489ecbfab978e593ce8d8866650f978944341ee9e66b9c804d4fd",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "ue-extended:ready-or-not",
       "game_id": "ready-or-not",
       "title": "Ready or Not",
@@ -1422,6 +1432,16 @@
       "source_key": "ue-extended:the-midnight-walk",
       "game_id": "the-midnight-walk",
       "title": "The Midnight Walk",
+      "section": "ue-extended",
+      "profile_source": "ue-extended",
+      "note_sha256": "7818c8ca27d1eeb7b243664ea856ffa2dc06805a03177fa7c51e845424247f04",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "ue-extended:the-suicide-of-rachel-foster",
+      "game_id": "the-suicide-of-rachel-foster",
+      "title": "The Suicide of Rachel Foster",
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "7818c8ca27d1eeb7b243664ea856ffa2dc06805a03177fa7c51e845424247f04",

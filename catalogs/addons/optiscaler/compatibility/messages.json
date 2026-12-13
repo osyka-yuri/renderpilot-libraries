@@ -2704,6 +2704,38 @@
         "zh-Hans": "通过 Streamline 使用 DLSSG 时，可能需要在 Unreal Engine 配置的 [ConsoleVariables] 部分设置 r.Streamline.Load.DLSSG=1。",
         "zh-Hant": "透過 Streamline 使用 DLSSG 時，可能需要在 Unreal Engine 設定的 [ConsoleVariables] 區段設定 r.Streamline.Load.DLSSG=1。"
       }
+    },
+    {
+      "id": "optiscaler-satisfactory-dx12",
+      "fallback_text": "Run the game in DirectX 12 mode.",
+      "guidance_kind": "compatibility",
+      "context": "compatibility",
+      "translations": {
+        "de": "Führe das Spiel im DirectX-12-Modus aus.",
+        "es": "Ejecuta el juego en modo DirectX 12.",
+        "fr": "Lancez le jeu en mode DirectX 12.",
+        "ja": "ゲームを DirectX 12 モードで起動してください。",
+        "pt-BR": "Execute o jogo no modo DirectX 12.",
+        "ru": "Запускайте игру в режиме DirectX 12.",
+        "zh-Hans": "请以 DirectX 12 模式运行游戏。",
+        "zh-Hant": "請以 DirectX 12 模式執行遊戲。"
+      }
+    },
+    {
+      "id": "optiscaler-warhammer-40-000-dawn-of-war-iv-dlss-spoofing",
+      "fallback_text": "Enable NVIDIA spoofing to use DLSS inputs, even though DLSS remains selectable in game settings.",
+      "guidance_kind": "compatibility",
+      "context": "compatibility",
+      "translations": {
+        "de": "Aktiviere NVIDIA-Spoofing, um DLSS-Eingaben zu verwenden, auch wenn DLSS in den Spieleinstellungen weiterhin auswählbar bleibt.",
+        "es": "Activa el spoofing de NVIDIA para usar entradas DLSS, incluso aunque DLSS siga apareciendo seleccionable en los ajustes del juego.",
+        "fr": "Activez l’usurpation NVIDIA pour utiliser les entrées DLSS, même si le DLSS reste sélectionnable dans les paramètres du jeu.",
+        "ja": "ゲーム内設定で DLSS が選択可能なままでも、DLSS 入力を使用するには NVIDIA スプーフィングを有効にしてください。",
+        "pt-BR": "Ative a simulação de GPU NVIDIA para usar entradas DLSS, mesmo que o DLSS continue selecionável nas configurações do jogo.",
+        "ru": "Для работы режима DLSS включите спуфинг NVIDIA, даже если DLSS остаётся доступным для выбора в настройках игры.",
+        "zh-Hans": "即使游戏设置中仍可选择 DLSS，也请启用 NVIDIA 伪装以使用 DLSS 输入。",
+        "zh-Hant": "即使遊戲設定中仍可選擇 DLSS，仍請啟用 NVIDIA 偽裝以使用 DLSS 輸入。"
+      }
     }
   ]
 }

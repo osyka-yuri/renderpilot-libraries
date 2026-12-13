@@ -293,7 +293,7 @@ test("structured guidance rejects presentation-code drift", () => {
 test("the checked-in ledger covers every active note and excludes unrelated sections", () => {
   const result = verifyCurationLedger(messages, wikiSource);
   assert.equal(result.entries.length, messages.length);
-  assert.equal(messages.length, 590);
+  assert.equal(messages.length, 592);
   assert.deepEqual(result.source.ignored_sections, ["Deprecated", "Related Mods"]);
   assert.equal(
     result.entries.filter((entry) => entry.disposition === "pending").length,
@@ -380,8 +380,8 @@ test("generated Engine.ini guidance has exactly one manual exception", () => {
   const engineIni = allGuidance.filter((item) => item.kind === "engine_ini");
   const structured = engineIni.filter((item) => item.engine_ini);
   const manual = engineIni.filter((item) => !item.engine_ini);
-  assert.equal(engineIni.length, 67);
-  assert.equal(structured.length, 66);
+  assert.equal(engineIni.length, 68);
+  assert.equal(structured.length, 67);
   assert.deepEqual(
     manual.map((item) => item.id),
     ["renodx.black_myth_wukong.hdr"],
@@ -438,7 +438,7 @@ test("double-tonemapping advice is neutral compatibility guidance", () => {
 
 test("processing policy is the reviewed UE Extended matrix", () => {
   const ueExtended = manifest.games.filter((game) => game.profile_id === "ue_extended");
-  assert.equal(ueExtended.length, 94);
+  assert.equal(ueExtended.length, 96);
   const upgradeIds = [
     "a-way-out",
     "abzu",
@@ -464,6 +464,7 @@ test("processing policy is the reviewed UE Extended matrix", () => {
     "pacific-drive",
     "persona-3-reload",
     "pih",
+    "queen-s-domain",
     "scorn",
     "sifu",
     "sprawl",
@@ -889,6 +890,22 @@ test("review ledger leaves only genuinely incomplete or unverified notes pending
   assert.ok(
     deliverUsTheMoon?.renodx_config?.settings?.some(
       (s) => s.key === "Upgrade_B8G8R8A8_TYPELESS" && s.value === 1,
+    ),
+  );
+  const queensDomain = manifest.games.find(({ id }) => id === "queen-s-domain");
+  assert.equal(queensDomain?.processing_path, "upgrade");
+  assert.ok(
+    queensDomain?.renodx_config?.settings?.some(
+      (s) => s.key === "Upgrade_B8G8R8A8_TYPELESS" && s.value === 2,
+    ),
+  );
+  const rachelFoster = manifest.games.find(
+    ({ id }) => id === "the-suicide-of-rachel-foster",
+  );
+  assert.equal(rachelFoster?.processing_path, undefined);
+  assert.ok(
+    rachelFoster?.guidance?.some(
+      (g) => g.kind === "engine_ini" && Boolean(g.engine_ini?.sections?.length),
     ),
   );
 });

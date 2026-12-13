@@ -1555,18 +1555,18 @@
     },
     {
       "id": "luma.saints-row-the-third-remastered.game_setting",
-      "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLAA or FSR 3, or FXAA for SMAA. Enable Ambient Occlusion to use XeGTAO.",
+      "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLAA, FSR, XeSS, or SMAA T2x, or to FXAA for SMAA. Enable Ambient Occlusion to use XeGTAO.",
       "kind": "game_setting",
       "context": "guidance.game_setting",
       "translations": {
-        "de": "Wähle in den Spieleinstellungen Anti-Aliasing auf TAA für DLAA oder FSR 3, oder FXAA für SMAA. Aktiviere Ambient Occlusion, um XeGTAO zu nutzen.",
-        "es": "En los ajustes del juego, selecciona Anti-Aliasing en TAA para DLAA o FSR 3, o FXAA para SMAA. Activa Ambient Occlusion para usar XeGTAO.",
-        "fr": "Dans les paramètres du jeu, réglez l’anticrénelage sur TAA pour le DLAA ou le FSR 3, ou sur FXAA pour le SMAA. Activez l’Ambient Occlusion pour utiliser XeGTAO.",
-        "ja": "ゲーム内設定で、DLAA または FSR 3 の場合はアンチエイリアスを TAA に、SMAA の場合は FXAA に設定してください。XeGTAO を使用するにはアンビエントオクルージョンを有効にしてください。",
-        "pt-BR": "Nas configurações do jogo, defina Anti-Aliasing como TAA para DLAA ou FSR 3, ou FXAA para SMAA. Ative a Oclusão de Ambiente para usar XeGTAO.",
-        "ru": "В настройках игры выберите сглаживание TAA для DLAA или FSR 3, либо FXAA для SMAA. Для использования XeGTAO включите Ambient Occlusion.",
-        "zh-Hans": "在游戏设置中，若使用 DLAA 或 FSR 3 请将抗锯齿设为 TAA，使用 SMAA 请设为 FXAA。开启环境光遮蔽以启用 XeGTAO。",
-        "zh-Hant": "在遊戲設定中，若使用 DLAA 或 FSR 3 請將消除鋸齒設為 TAA，使用 SMAA 請設為 FXAA。開啟環境光遮蔽以啟用 XeGTAO。"
+        "de": "Wähle in den Spieleinstellungen Anti-Aliasing auf TAA für DLAA, FSR, XeSS oder SMAA T2x, oder FXAA für SMAA. Aktiviere Ambient Occlusion, um XeGTAO zu nutzen.",
+        "es": "En los ajustes del juego, selecciona Anti-Aliasing en TAA para DLAA, FSR, XeSS o SMAA T2x, o FXAA para SMAA. Activa Ambient Occlusion para usar XeGTAO.",
+        "fr": "Dans les paramètres du jeu, réglez l’anticrénelage sur TAA pour le DLAA, le FSR, le XeSS ou le SMAA T2x, ou sur FXAA pour le SMAA. Activez l’Ambient Occlusion pour utiliser XeGTAO.",
+        "ja": "ゲーム内設定で、DLAA、FSR、XeSS、または SMAA T2x の場合はアンチエイリアスを TAA に、SMAA の場合は FXAA に設定してください。XeGTAO を使用するにはアンビエントオクルージョンを有効にしてください。",
+        "pt-BR": "Nas configurações do jogo, defina Anti-Aliasing como TAA para DLAA, FSR, XeSS ou SMAA T2x, ou FXAA para SMAA. Ative a Oclusão de Ambiente para usar XeGTAO.",
+        "ru": "В настройках игры выберите сглаживание TAA для DLAA, FSR, XeSS или SMAA T2x, либо FXAA для SMAA. Для использования XeGTAO включите Ambient Occlusion.",
+        "zh-Hans": "在游戏设置中，若使用 DLAA、FSR、XeSS 或 SMAA T2x 请将抗锯齿设为 TAA，使用 SMAA 请设为 FXAA。开启环境光遮蔽以启用 XeGTAO。",
+        "zh-Hant": "在遊戲設定中，若使用 DLAA、FSR、XeSS 或 SMAA T2x 請將消除鋸齒設為 TAA，使用 SMAA 請設為 FXAA。開啟環境光遮蔽以啟用 XeGTAO。"
       }
     },
     {
@@ -1583,6 +1583,118 @@
         "ru": "После игрового патча 2026 года этот аддон больше не требуется.",
         "zh-Hans": "安装 2026 年游戏补丁后不再需要此插件。",
         "zh-Hant": "安裝 2026 年遊戲修補程式後即不再需要此附加元件。"
+      }
+    },
+    {
+      "id": "luma.borderlands-goty-enhanced.game_setting",
+      "fallback_text": "In the game settings, enable Anti-Aliasing to use SMAA and RCAS, and enable Ambient Occlusion to use XeGTAO.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Aktiviere in den Spieleinstellungen Anti-Aliasing, um SMAA und RCAS zu nutzen, und aktiviere Ambient Occlusion, um XeGTAO zu nutzen.",
+        "es": "En los ajustes del juego, activa Anti-Aliasing para usar SMAA y RCAS, y activa Ambient Occlusion para usar XeGTAO.",
+        "fr": "Dans les paramètres du jeu, activez l’anticrénelage pour utiliser SMAA et RCAS, et activez l’Ambient Occlusion pour utiliser XeGTAO.",
+        "ja": "ゲーム内設定で、SMAA と RCAS を使用するにはアンチエイリアスを、XeGTAO を使用するにはアンビエントオクルージョンを有効にしてください。",
+        "pt-BR": "Nas configurações do jogo, ative o Anti-Aliasing para usar SMAA e RCAS e ative a Oclusão de Ambiente para usar XeGTAO.",
+        "ru": "В настройках игры включите сглаживание для работы SMAA и RCAS и Ambient Occlusion для использования XeGTAO.",
+        "zh-Hans": "在游戏设置中，开启抗锯齿以使用 SMAA 和 RCAS，开启环境光遮蔽以使用 XeGTAO。",
+        "zh-Hant": "在遊戲設定中，開啟消除鋸齒以使用 SMAA 與 RCAS，開啟環境光遮蔽以使用 XeGTAO。"
+      }
+    },
+    {
+      "id": "luma.mass-effect-legendary-edition.game_setting",
+      "fallback_text": "In the game settings, enable Anti-Aliasing to use SMAA and RCAS, and enable Ambient Occlusion to use XeGTAO.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Aktiviere in den Spieleinstellungen Anti-Aliasing, um SMAA und RCAS zu nutzen, und aktiviere Ambient Occlusion, um XeGTAO zu nutzen.",
+        "es": "En los ajustes del juego, activa Anti-Aliasing para usar SMAA y RCAS, y activa Ambient Occlusion para usar XeGTAO.",
+        "fr": "Dans les paramètres du jeu, activez l’anticrénelage pour utiliser SMAA et RCAS, et activez l’Ambient Occlusion pour utiliser XeGTAO.",
+        "ja": "ゲーム内設定で、SMAA と RCAS を使用するにはアンチエイリアスを、XeGTAO を使用するにはアンビエントオクルージョンを有効にしてください。",
+        "pt-BR": "Nas configurações do jogo, ative o Anti-Aliasing para usar SMAA e RCAS e ative a Oclusão de Ambiente para usar XeGTAO.",
+        "ru": "В настройках игры включите сглаживание для работы SMAA и RCAS и Ambient Occlusion для использования XeGTAO.",
+        "zh-Hans": "在游戏设置中，开启抗锯齿以使用 SMAA 和 RCAS，开启环境光遮蔽以使用 XeGTAO。",
+        "zh-Hant": "在遊戲設定中，開啟消除鋸齒以使用 SMAA 與 RCAS，開啟環境光遮蔽以使用 XeGTAO。"
+      }
+    },
+    {
+      "id": "luma.mass-effect-andromeda.game_setting",
+      "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLSS or FSR, or to FXAA for SMAA.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Wähle in den Spieleinstellungen Anti-Aliasing auf TAA für DLSS oder FSR, oder FXAA für SMAA.",
+        "es": "En los ajustes del juego, selecciona Anti-Aliasing en TAA para DLSS o FSR, o FXAA para SMAA.",
+        "fr": "Dans les paramètres du jeu, réglez l’anticrénelage sur TAA pour le DLSS ou le FSR, ou sur FXAA pour le SMAA.",
+        "ja": "ゲーム内設定で、DLSS または FSR の場合はアンチエイリアスを TAA に、SMAA の場合は FXAA に設定してください。",
+        "pt-BR": "Nas configurações do jogo, defina Anti-Aliasing como TAA para DLSS ou FSR, ou FXAA para SMAA.",
+        "ru": "В настройках игры выберите сглаживание TAA для DLSS или FSR, либо FXAA для SMAA.",
+        "zh-Hans": "在游戏设置中，若使用 DLSS 或 FSR 请将抗锯齿设为 TAA，使用 SMAA 请设为 FXAA。",
+        "zh-Hant": "在遊戲設定中，若使用 DLSS 或 FSR 請將消除鋸齒設為 TAA，使用 SMAA 請設為 FXAA。"
+      }
+    },
+    {
+      "id": "luma.sunset-overdrive.game_setting",
+      "fallback_text": "In Video (Advanced) settings, enable SSAO to use XeGTAO.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Aktiviere in den Videoeinstellungen (Erweitert) SSAO, um XeGTAO zu nutzen.",
+        "es": "En los ajustes de vídeo avanzados, activa SSAO para usar XeGTAO.",
+        "fr": "Dans les paramètres vidéo avancés, activez le SSAO pour utiliser XeGTAO.",
+        "ja": "ビデオ（詳細）設定で SSAO を有効にすると XeGTAO が使用できます。",
+        "pt-BR": "Nas configurações de Vídeo (Avançado), ative o SSAO para usar XeGTAO.",
+        "ru": "В разделе Video (Advanced) настроек видео включите SSAO для использования XeGTAO.",
+        "zh-Hans": "在视频（高级）设置中开启 SSAO 以使用 XeGTAO。",
+        "zh-Hant": "在視訊（進階）設定中開啟 SSAO 以使用 XeGTAO。"
+      }
+    },
+    {
+      "id": "luma.the-witcher-2.game_setting",
+      "fallback_text": "In the game settings, enable SSAO to use XeGTAO.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Aktiviere in den Spieleinstellungen SSAO, um XeGTAO zu nutzen.",
+        "es": "En los ajustes del juego, activa SSAO para usar XeGTAO.",
+        "fr": "Dans les paramètres du jeu, activez le SSAO pour utiliser XeGTAO.",
+        "ja": "ゲーム内設定で SSAO を有効にすると XeGTAO が使用できます。",
+        "pt-BR": "Nas configurações do jogo, ative o SSAO para usar XeGTAO.",
+        "ru": "В настройках игры включите SSAO для использования XeGTAO.",
+        "zh-Hans": "在游戏设置中开启 SSAO 以使用 XeGTAO。",
+        "zh-Hant": "在遊戲設定中開啟 SSAO 以使用 XeGTAO。"
+      }
+    },
+    {
+      "id": "luma.vanquish.game_setting",
+      "fallback_text": "In the game settings, turn Anti-Aliasing off to use DLAA, FSR, or XeSS.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Deaktiviere in den Spieleinstellungen Anti-Aliasing, um DLAA, FSR oder XeSS zu nutzen.",
+        "es": "En los ajustes del juego, desactiva Anti-Aliasing para usar DLAA, FSR o XeSS.",
+        "fr": "Dans les paramètres du jeu, désactivez l’anticrénelage pour utiliser le DLAA, le FSR ou le XeSS.",
+        "ja": "ゲーム内設定でアンチエイリアスをオフにすると、DLAA、FSR、または XeSS を使用できます。",
+        "pt-BR": "Nas configurações do jogo, desative o Anti-Aliasing para usar DLAA, FSR ou XeSS.",
+        "ru": "В настройках игры отключите сглаживание для работы DLAA, FSR или XeSS.",
+        "zh-Hans": "在游戏设置中关闭抗锯齿以使用 DLAA、FSR 或 XeSS。",
+        "zh-Hant": "在遊戲設定中關閉消除鋸齒以使用 DLAA、FSR 或 XeSS。"
+      }
+    },
+    {
+      "id": "luma.vanquish.compatibility",
+      "fallback_text": "Frame rate fixes require the Steam version of the game.",
+      "kind": "compatibility",
+      "context": "guidance.compatibility",
+      "translations": {
+        "de": "Die Korrekturen für die Bildrate erfordern die Steam-Version des Spiels.",
+        "es": "Las correcciones de velocidad de fotogramas requieren la versión de Steam del juego.",
+        "fr": "Les correctifs de fréquence d’images nécessitent la version Steam du jeu.",
+        "ja": "フレームレート修正機能を使用するには Steam 版のゲームが必要です。",
+        "pt-BR": "As correções de taxa de quadros exigem a versão Steam do jogo.",
+        "ru": "Исправления частоты кадров работают только в версии игры для Steam.",
+        "zh-Hans": "帧率修复功能仅适用于游戏的 Steam 版本。",
+        "zh-Hant": "幀率修正功能僅適用於遊戲的 Steam 版本。"
       }
     }
   ]

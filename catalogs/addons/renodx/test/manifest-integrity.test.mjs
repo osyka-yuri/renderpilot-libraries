@@ -22,12 +22,37 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
     "Manifest should have at least one engine profile",
   );
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 1034);
+  assert.equal(manifest.games.length, 1039);
 
   const pragmata = manifest.games.find((title) => title.id === "pragmata");
   assert.ok(pragmata, "PRAGMATA must be present in RenoDX manifest");
   assert.equal(pragmata.addon.slug, "pragmata");
   assert.equal(pragmata.availability, undefined);
+
+  const toyStory3 = manifest.games.find(
+    (title) => title.id === "toy-story-3-complete-edition",
+  );
+  assert.ok(toyStory3, "Toy Story 3: Complete Edition must be present in RenoDX manifest");
+  assert.equal(toyStory3.addon.slug, "toystory3ce");
+  assert.ok(
+    toyStory3.match.some((rule) => rule.kind === "steam_appid" && rule.value === "4049180"),
+  );
+
+  const deadRising = manifest.games.find((title) => title.id === "dead-rising");
+  assert.ok(deadRising, "Dead Rising must be present in RenoDX manifest");
+  assert.equal(deadRising.availability?.kind, "external");
+  assert.ok(
+    deadRising.match.some((rule) => rule.kind === "steam_appid" && rule.value === "427190"),
+  );
+
+  const bge20 = manifest.games.find(
+    (title) => title.id === "beyond-good-and-evil-20th-anniversary-edition",
+  );
+  assert.ok(bge20, "Beyond Good & Evil - 20th Anniversary Edition must be present");
+  assert.equal(bge20.availability?.kind, "external");
+  assert.ok(
+    bge20.match.some((rule) => rule.kind === "steam_appid" && rule.value === "2556990"),
+  );
 
   const dragonQuestS = manifest.games.find((title) => title.id === "dragon-quest-11-s");
   assert.ok(dragonQuestS, "Dragon Quest XI S must be a distinct exact RenoDX target");

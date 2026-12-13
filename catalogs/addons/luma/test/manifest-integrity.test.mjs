@@ -178,6 +178,7 @@ test("manifest integrity - committed Luma v1 document is well-formed and interna
     ["psychonauts-2", ["-dx11"]],
     ["redout", ["-dx11"]],
     ["redout-2", ["-dx11"]],
+    ["shin-megami-tensei-5-vengeance", ["-dx11"]],
     ["the-ascent", ["-dx11"]],
     ["the-dark-pictures-man-of-medan", ["-dx11"]],
     ["witch-it", ["-dx11"]],

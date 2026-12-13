@@ -472,6 +472,22 @@
     "addon_file": "Luma-Mass Effect Andromeda.addon",
     "arch": "X64",
     "status": "working",
+    "guidance": [
+      {
+        "id": "luma.mass-effect-andromeda.game_setting",
+        "kind": "game_setting",
+        "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLSS or FSR, or to FXAA for SMAA."
+      }
+    ],
+    "wiki_note_reviews": [
+      {
+        "section": "completed",
+        "name": "Mass Effect: Andromeda",
+        "fingerprint": "f84b0b6e23c665c943faf32074c2d52dd6d7edf86fd678a5f619400b89bb2d02",
+        "disposition": "published",
+        "guidance_ids": ["luma.mass-effect-andromeda.game_setting"]
+      }
+    ],
     "game_target_ids": ["mass-effect-andromeda"]
   },
   {
@@ -481,6 +497,22 @@
     "addon_file": "Luma-Mass Effect Legendary Edition.addon",
     "arch": "X64",
     "status": "working",
+    "guidance": [
+      {
+        "id": "luma.mass-effect-legendary-edition.game_setting",
+        "kind": "game_setting",
+        "fallback_text": "In the game settings, enable Anti-Aliasing to use SMAA and RCAS, and enable Ambient Occlusion to use XeGTAO."
+      }
+    ],
+    "wiki_note_reviews": [
+      {
+        "section": "completed",
+        "name": "Mass Effect Legendary Edition",
+        "fingerprint": "8817d6f432abc115b8c08a3e6add6fff80f57f2dcabf60e7f52fdf0c06fa775b",
+        "disposition": "published",
+        "guidance_ids": ["luma.mass-effect-legendary-edition.game_setting"]
+      }
+    ],
     "game_target_ids": ["mass-effect-legendary-edition"]
   },
   {
@@ -2364,11 +2396,13 @@
       {
         "section": "unreal",
         "name": "Shin Megami Tensei V: Vengeance",
-        "fingerprint": "c22c74d92200c8f88753929508d9683407d8f67033d50f71e745bf1ce15aec46",
+        "fingerprint": "f986d6c3a86f37b34f3f3a43c822ee3ddb77b55b8c8a0bb5c8ba5e5d6db2f581",
         "disposition": "published",
-        "guidance_ids": ["luma.shin-megami-tensei-5-vengeance.warning"]
+        "guidance_ids": ["luma.shin-megami-tensei-5-vengeance.warning"],
+        "launch_arguments": true
       }
     ],
+    "launch_args": ["-dx11"],
     "game_target_ids": ["shin-megami-tensei-5-vengeance"]
   },
   {
@@ -3401,6 +3435,22 @@
     "arch": "X64",
     "status": "working",
     "wiki_aliases": ["Borderlands GOTY Enhanced"],
+    "guidance": [
+      {
+        "id": "luma.borderlands-goty-enhanced.game_setting",
+        "kind": "game_setting",
+        "fallback_text": "In the game settings, enable Anti-Aliasing to use SMAA and RCAS, and enable Ambient Occlusion to use XeGTAO."
+      }
+    ],
+    "wiki_note_reviews": [
+      {
+        "section": "completed",
+        "name": "Borderlands GOTY Enhanced",
+        "fingerprint": "8817d6f432abc115b8c08a3e6add6fff80f57f2dcabf60e7f52fdf0c06fa775b",
+        "disposition": "published",
+        "guidance_ids": ["luma.borderlands-goty-enhanced.game_setting"]
+      }
+    ],
     "game_target_ids": ["borderlands-goty-enhanced"]
   },
   {
@@ -3787,14 +3837,14 @@
       {
         "id": "luma.saints-row-the-third-remastered.game_setting",
         "kind": "game_setting",
-        "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLAA or FSR 3, or FXAA for SMAA. Enable Ambient Occlusion to use XeGTAO."
+        "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLAA, FSR, XeSS, or SMAA T2x, or to FXAA for SMAA. Enable Ambient Occlusion to use XeGTAO."
       }
     ],
     "wiki_note_reviews": [
       {
         "section": "completed",
         "name": "Saints Row: The Third Remastered",
-        "fingerprint": "7b0923a7e8b71bfd981efd3e9c22a330ab0abba31f00ad494603fbd735677a5b",
+        "fingerprint": "dcdf1c9ab782a7c523d1084b1065460fe133c0c9633f7d042b54be8a9b61870f",
         "disposition": "published",
         "guidance_ids": ["luma.saints-row-the-third-remastered.game_setting"]
       }
@@ -3817,6 +3867,22 @@
     "addon_file": "Luma-Sunset Overdrive.addon",
     "arch": "X64",
     "status": "working",
+    "guidance": [
+      {
+        "id": "luma.sunset-overdrive.game_setting",
+        "kind": "game_setting",
+        "fallback_text": "In Video (Advanced) settings, enable SSAO to use XeGTAO."
+      }
+    ],
+    "wiki_note_reviews": [
+      {
+        "section": "completed",
+        "name": "Sunset Overdrive",
+        "fingerprint": "1ff45827c7dec980ff4006f4c8127da1200471df8e4e5e71fb90f45c27f1f326",
+        "disposition": "published",
+        "guidance_ids": ["luma.sunset-overdrive.game_setting"]
+      }
+    ],
     "game_target_ids": ["sunset-overdrive"]
   },
   {
@@ -4590,9 +4656,21 @@
       {
         "section": "completed",
         "name": "Vanquish",
-        "fingerprint": "d4e88dcf1984f9f847c09899d92be7d43438f9edfd9720346ab9c311f0534e6b",
-        "disposition": "omitted",
-        "reason": "RenderPilot installs and configures the managed dgVoodoo dependency."
+        "fingerprint": "b835ac8793270385d979900827197db1c39274e17e05453456e47119d8d6f089",
+        "disposition": "published",
+        "guidance_ids": ["luma.vanquish.game_setting", "luma.vanquish.compatibility"]
+      }
+    ],
+    "guidance": [
+      {
+        "id": "luma.vanquish.game_setting",
+        "kind": "game_setting",
+        "fallback_text": "In the game settings, turn Anti-Aliasing off to use DLAA, FSR, or XeSS."
+      },
+      {
+        "id": "luma.vanquish.compatibility",
+        "kind": "compatibility",
+        "fallback_text": "Frame rate fixes require the Steam version of the game."
       }
     ],
     "game_target_ids": ["vanquish"]
@@ -4653,6 +4731,22 @@
         }
       ]
     },
+    "guidance": [
+      {
+        "id": "luma.the-witcher-2.game_setting",
+        "kind": "game_setting",
+        "fallback_text": "In the game settings, enable SSAO to use XeGTAO."
+      }
+    ],
+    "wiki_note_reviews": [
+      {
+        "section": "completed",
+        "name": "The Witcher 2: Assassins of Kings Enhanced Edition",
+        "fingerprint": "f63892f2515cfb8c6d43b62c837f5fe24cebcedd57fef84f2371a512fbfccd6f",
+        "disposition": "published",
+        "guidance_ids": ["luma.the-witcher-2.game_setting"]
+      }
+    ],
     "game_target_ids": ["the-witcher-2"]
   },
   {

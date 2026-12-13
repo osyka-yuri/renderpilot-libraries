@@ -2002,6 +2002,22 @@
       }
     },
     {
+      "id": "renodx.ue.extended.the.suicide.of.rachel.foster.1",
+      "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
+      "kind": "engine_ini",
+      "context": "guidance.engine_ini",
+      "translations": {
+        "de": "Füge diese Einstellungen für den erweiterten UE-HDR-Pfad zu Engine.ini hinzu.",
+        "es": "Añade estos ajustes a Engine.ini para la ruta HDR extendida de Unreal Engine.",
+        "fr": "Ajoutez ces paramètres à Engine.ini pour le chemin Unreal Engine Extended HDR.",
+        "ja": "UE Extended の HDR パスを利用するには、これらの設定を Engine.ini に追加してください。",
+        "pt-BR": "Adicione estas configurações ao Engine.ini para o caminho HDR do UE Extended.",
+        "ru": "Добавьте эти настройки в Engine.ini для расширенного HDR-пути Unreal Engine.",
+        "zh-Hans": "请将这些设置添加到 Engine.ini 以使用 UE Extended HDR 路径。",
+        "zh-Hant": "請將這些設定加入 Engine.ini 以使用 UE Extended HDR 路徑。"
+      }
+    },
+    {
       "id": "renodx.ue.extended.tokyo.xtreme.racer.1",
       "fallback_text": "Enable the game's native HDR.",
       "kind": "game_setting",

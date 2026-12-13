@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-03T00:00:00Z",
+  "generated_at": "2026-12-13T00:00:00Z",
   "minimum_reshade_version": "6.7.0",
   "games": [
     {
@@ -861,7 +861,14 @@
         "release_asset": "Luma-Mass_Effect_Andromeda.zip",
         "addon_file": "Luma-Mass Effect Andromeda.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.mass-effect-andromeda.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLSS or FSR, or to FXAA for SMAA."
+        }
+      ]
     },
     {
       "id": "mass-effect-legendary-edition",
@@ -879,7 +886,14 @@
         "release_asset": "Luma-Mass_Effect_Legendary_Edition.zip",
         "addon_file": "Luma-Mass Effect Legendary Edition.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.mass-effect-legendary-edition.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, enable Anti-Aliasing to use SMAA and RCAS, and enable Ambient Occlusion to use XeGTAO."
+        }
+      ]
     },
     {
       "id": "abiotic-factor",
@@ -3225,6 +3239,9 @@
         "dlss_fsr": "supported",
         "hdr": "unknown"
       },
+      "requirements": {
+        "launch_arguments": ["-dx11"]
+      },
       "guidance": [
         {
           "id": "luma.shin-megami-tensei-5-vengeance.warning",
@@ -4615,7 +4632,14 @@
         "release_asset": "Luma-Borderlands_GOTY_Enhanced.zip",
         "addon_file": "Luma-Borderlands GOTY Enhanced.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.borderlands-goty-enhanced.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, enable Anti-Aliasing to use SMAA and RCAS, and enable Ambient Occlusion to use XeGTAO."
+        }
+      ]
     },
     {
       "id": "borderlands-2",
@@ -5203,7 +5227,7 @@
         {
           "id": "luma.saints-row-the-third-remastered.game_setting",
           "kind": "game_setting",
-          "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLAA or FSR 3, or FXAA for SMAA. Enable Ambient Occlusion to use XeGTAO."
+          "fallback_text": "In the game settings, set Anti-Aliasing to TAA for DLAA, FSR, XeSS, or SMAA T2x, or to FXAA for SMAA. Enable Ambient Occlusion to use XeGTAO."
         }
       ]
     },
@@ -5246,7 +5270,14 @@
         "release_asset": "Luma-Sunset_Overdrive.zip",
         "addon_file": "Luma-Sunset Overdrive.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.sunset-overdrive.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In Video (Advanced) settings, enable SSAO to use XeGTAO."
+        }
+      ]
     },
     {
       "id": "the-evil-within-2",
@@ -6153,7 +6184,19 @@
             }
           ]
         }
-      }
+      },
+      "guidance": [
+        {
+          "id": "luma.vanquish.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, turn Anti-Aliasing off to use DLAA, FSR, or XeSS."
+        },
+        {
+          "id": "luma.vanquish.compatibility",
+          "kind": "compatibility",
+          "fallback_text": "Frame rate fixes require the Steam version of the game."
+        }
+      ]
     },
     {
       "id": "the-witcher-2",
@@ -6226,7 +6269,14 @@
             }
           ]
         }
-      }
+      },
+      "guidance": [
+        {
+          "id": "luma.the-witcher-2.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, enable SSAO to use XeGTAO."
+        }
+      ]
     },
     {
       "id": "destroy-all-humans",

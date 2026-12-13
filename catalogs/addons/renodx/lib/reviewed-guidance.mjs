@@ -318,7 +318,7 @@ omit(
 assign(
   keyList(
     "ue-extended",
-    "bodycam broken-pieces choo-choo-charles chromatic-conundrum code-vein-ii conan-exiles-enhanced crab-champions cthulu-the-cosmin-abyss destroy-all-humans-2-reprobed directive-8020 everwind garfield-escape-from-monday grounded-2 half-sword inzoi marsupilami-2-salsa-palombia meccha-chameleon mortal-shell-ii nikoderiko-the-magical-world nobody-wants-to-die quarantine-zone-the-last-check rv-there-yet satisfactory solarpunk song-of-nunu-a-league-of-legends-story subnautica-2 system-shock-remake the-blood-of-dawnwalker the-enjenir-the-engineering-physics-building-simulator the-midnight-walk",
+    "bodycam broken-pieces choo-choo-charles chromatic-conundrum code-vein-ii conan-exiles-enhanced crab-champions cthulu-the-cosmin-abyss destroy-all-humans-2-reprobed directive-8020 everwind garfield-escape-from-monday grounded-2 half-sword inzoi marsupilami-2-salsa-palombia meccha-chameleon mortal-shell-ii nikoderiko-the-magical-world nobody-wants-to-die quarantine-zone-the-last-check rv-there-yet satisfactory solarpunk song-of-nunu-a-league-of-legends-story subnautica-2 system-shock-remake the-blood-of-dawnwalker the-enjenir-the-engineering-physics-building-simulator the-midnight-walk the-suicide-of-rachel-foster",
   ),
   [
     ini(
@@ -395,6 +395,17 @@ assign(
       "Set the B8G8R8A8_TYPELESS resource upgrade to Output Size.",
     ),
     info("This configuration has limited playtesting."),
+  ],
+  { processingPath: "upgrade" },
+);
+assign(
+  keyList("ue-extended", "queen-s-domain"),
+  [
+    addonSetting(
+      "B8G8R8A8_TYPELESS",
+      "Output Ratio",
+      "Set the B8G8R8A8_TYPELESS resource upgrade to Output Ratio.",
+    ),
   ],
   { processingPath: "upgrade" },
 );

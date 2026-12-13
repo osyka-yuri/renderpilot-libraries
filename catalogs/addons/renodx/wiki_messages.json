@@ -872,6 +872,14 @@
     "note": "Engine.ini"
   },
   {
+    "source_key": "ue-extended:queen-s-domain",
+    "game_id": "queen-s-domain",
+    "title": "Queen's Domain",
+    "section": "ue-extended",
+    "profile_source": "ue-extended",
+    "note": "SDR to HDR, `B8G8R8A8_TYPELESS` `Output Ratio`."
+  },
+  {
     "source_key": "ue-extended:ready-or-not",
     "game_id": "ready-or-not",
     "title": "Ready or Not",
@@ -1083,6 +1091,14 @@
     "source_key": "ue-extended:the-midnight-walk",
     "game_id": "the-midnight-walk",
     "title": "The Midnight Walk",
+    "section": "ue-extended",
+    "profile_source": "ue-extended",
+    "note": "Engine.ini"
+  },
+  {
+    "source_key": "ue-extended:the-suicide-of-rachel-foster",
+    "game_id": "the-suicide-of-rachel-foster",
+    "title": "The Suicide of Rachel Foster",
     "section": "ue-extended",
     "profile_source": "ue-extended",
     "note": "Engine.ini"

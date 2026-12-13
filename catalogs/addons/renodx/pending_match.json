@@ -48,6 +48,24 @@
     "arch": "X64"
   },
   {
+    "id": "prince-of-persia-the-sands-of-time",
+    "name": "Prince of Persia: The Sands of Time",
+    "slug": "prince-of-persia-the-sands-of-time",
+    "arch": "X64"
+  },
+  {
+    "id": "prince-of-persia-warrior-within",
+    "name": "Prince of Persia: Warrior Within",
+    "slug": "prince-of-persia-warrior-within",
+    "arch": "X64"
+  },
+  {
+    "id": "prince-of-persia-the-two-thrones",
+    "name": "Prince of Persia: The Two Thrones",
+    "slug": "prince-of-persia-the-two-thrones",
+    "arch": "X64"
+  },
+  {
     "id": "splatoon",
     "name": "Splatoon",
     "slug": "splatoon",

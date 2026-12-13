@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_sha256": "bcc3a76fe107bff79c5998fd164306f6ca6dee1db6c5ae718fee65b4d40dad2c",
+  "snapshot_sha256": "52844cef379faceebea7761d04e550f8f16f5b9cff979e3046e0143a88bde49b",
   "rows": [
     {
       "source_key": "main:0001",
@@ -3512,10 +3512,10 @@
     },
     {
       "source_key": "main:0265",
-      "row_fingerprint": "dca43d1d407b2c7723895c3739d194e39c2d44f646586a9911ba10df8c2bb1f2",
+      "row_fingerprint": "4fa880b2dec29d7016f2c022002619a3a079756aaab207cbc7fa9403a1d62f2b",
       "disposition": {
-        "kind": "pending_identity",
-        "reason": "No verified exact match target or executable observation is available."
+        "kind": "published",
+        "entry_id": "guns-of-eschaton"
       }
     },
     {
@@ -5789,7 +5789,24 @@
     },
     {
       "source_key": "main:0443",
-      "row_fingerprint": "88a96e950e7e9e8d57c2733f4c139aba3f8e35ae17e7107f8f396480b333df68",
+      "row_fingerprint": "f65a2b55ed703fa2edb63d811013b25b582c34f278d7545e367e5441526acdf2",
+      "disposition": {
+        "kind": "published",
+        "entry_id": "rayman-legends-retold"
+      },
+      "notes": [
+        {
+          "fingerprint": "76dcb668169c4fd8fc7edda3fa078b65a6728cac929ae9c77fc414915c3e6846",
+          "disposition": {
+            "kind": "omitted",
+            "reason": "The external compatibility page reference adds no bounded policy or guidance in the snapshot."
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "main:0444",
+      "row_fingerprint": "a759552aecbf3e39cdd550d67551e1ed179d1cf4fc2ddb2a79bcbb096e05ce70",
       "disposition": {
         "kind": "published",
         "entry_id": "ready-or-not"
@@ -5805,8 +5822,8 @@
       ]
     },
     {
-      "source_key": "main:0444",
-      "row_fingerprint": "a473247f05c918b21b35fb8a32324975e060997a89ba7f499f6d5ef86c1a4e84",
+      "source_key": "main:0445",
+      "row_fingerprint": "9541be6c6bb0d425e8adf3df898ff8dd054f8afcc175cdb9a0755dd02cfaba36",
       "disposition": {
         "kind": "published",
         "entry_id": "realmwalker"
@@ -5822,24 +5839,24 @@
       ]
     },
     {
-      "source_key": "main:0445",
-      "row_fingerprint": "f3208169c17794ea3cd4f52429c85efa9971143d67a136262fa422df7304988f",
+      "source_key": "main:0446",
+      "row_fingerprint": "cf3ff8df507fc2f33474c542e77e1c6835e9dec2c8887a4aa7e8c349cd20961b",
       "disposition": {
         "kind": "published",
         "entry_id": "reanimal"
       }
     },
     {
-      "source_key": "main:0446",
-      "row_fingerprint": "9ff67c2b71304c279f2e7e3f9e1a7643aaad4935be2447d354c060f85bd7cd2e",
+      "source_key": "main:0447",
+      "row_fingerprint": "3f16d2c5da7cdb5027ad41a4cead562b2eb0aa79ddfe41db14113de9b3136d55",
       "disposition": {
         "kind": "published",
         "entry_id": "red-dead-redemption"
       }
     },
     {
-      "source_key": "main:0447",
-      "row_fingerprint": "cd10d2a0112b15081e341afb2fd04b04ec9c9f2eb46efbaf97f4d31a5f17db74",
+      "source_key": "main:0448",
+      "row_fingerprint": "558daad4d8bd56ec12f28bb6a8c8a275d8dc5fc5fa24fe5863399231e0f9c227",
       "disposition": {
         "kind": "published",
         "entry_id": "red-dead-redemption-2-vulkan"
@@ -5855,8 +5872,8 @@
       ]
     },
     {
-      "source_key": "main:0448",
-      "row_fingerprint": "d9e4585b8051d35599cdfd3265eace5e97a21a1704edae57b45ba56631d94bd3",
+      "source_key": "main:0449",
+      "row_fingerprint": "3f243eb07e30ecb0e418b44b983f0705868b13c97d4b25cc553f30c72655f50e",
       "disposition": {
         "kind": "published",
         "entry_id": "redfall"
@@ -5872,16 +5889,16 @@
       ]
     },
     {
-      "source_key": "main:0449",
-      "row_fingerprint": "c5a96f7c5155f59198a7686ee942950eb98c2a682c728c37948d6e3ed60f5e4e",
+      "source_key": "main:0450",
+      "row_fingerprint": "a56cc2b0a4867c5907fb0777f38795c6f912ed8922e5f80f9e41c60f94cee520",
       "disposition": {
         "kind": "published",
         "entry_id": "redout-space-assault"
       }
     },
     {
-      "source_key": "main:0450",
-      "row_fingerprint": "924cf2c2a0a750d81e8b1473b55117b11b60d4110ef0482df87967613f71c081",
+      "source_key": "main:0451",
+      "row_fingerprint": "8cb9b8b878b1f3e0286d4a3d952bad1a2aa48cdf93c0c59d160682bf358044d3",
       "disposition": {
         "kind": "published",
         "entry_id": "redout-2"
@@ -5897,16 +5914,16 @@
       ]
     },
     {
-      "source_key": "main:0451",
-      "row_fingerprint": "53edc89a884785ff0a061959eb50a64639fdb97fd1aacd92155a62e4cf01e52b",
+      "source_key": "main:0452",
+      "row_fingerprint": "69e9c5b445093d79986ed8eaa05abe71cd2add66f460805c9db2d81be6d6fa23",
       "disposition": {
         "kind": "published",
         "entry_id": "remnant-2"
       }
     },
     {
-      "source_key": "main:0452",
-      "row_fingerprint": "089c812939b2da291d5be3a4fc02aefd786af7224fb584f1bbaacd2e210a45c3",
+      "source_key": "main:0453",
+      "row_fingerprint": "9fefb6cd357405c22409497ed4ce405ae9cb50259896f1cb63e4d596bf59297a",
       "disposition": {
         "kind": "published",
         "entry_id": "remothered-red-nuns-legacy"
@@ -5922,8 +5939,8 @@
       ]
     },
     {
-      "source_key": "main:0453",
-      "row_fingerprint": "5ac838860f1470bbefcbbec18cc80e05e268a349342648eb620e135cabfec0bd",
+      "source_key": "main:0454",
+      "row_fingerprint": "472fcea685833f4fa83ebc2e6e1e701b4955054b71bd7873e65ed0cd78b8a661",
       "disposition": {
         "kind": "published",
         "entry_id": "resident-evil-requiem"
@@ -5939,8 +5956,8 @@
       ]
     },
     {
-      "source_key": "main:0454",
-      "row_fingerprint": "f1ac1596620315c4d46e208d55227402b24e4798dcc35e501dd3783988676195",
+      "source_key": "main:0455",
+      "row_fingerprint": "224eead308eabf2375a537eb2a7f3298c23ad2898905f5345a9e14e8de4de9d1",
       "disposition": {
         "kind": "published",
         "entry_id": "returnal"
@@ -5956,8 +5973,8 @@
       ]
     },
     {
-      "source_key": "main:0455",
-      "row_fingerprint": "784127f700b4b36bb0460506558bcad2d8a96b27eed0d1192440c84cb949b023",
+      "source_key": "main:0456",
+      "row_fingerprint": "9254d6beb53928ecb16a6fbf4f29a0bc58d605bed5b285b0cd407cd424e96916",
       "disposition": {
         "kind": "published",
         "entry_id": "revenge-of-the-savage-planet"
@@ -5973,16 +5990,16 @@
       ]
     },
     {
-      "source_key": "main:0456",
-      "row_fingerprint": "1b5c0f9d3efd33daa363a5aad071a33bbb7865974cd6fba00c89bc3ebd4a6a49",
+      "source_key": "main:0457",
+      "row_fingerprint": "4c32bb551ae313cec3aef53a1a47f8a1e1f82027f46034b3bd656c641f9c5bfc",
       "disposition": {
         "kind": "published",
         "entry_id": "ripout"
       }
     },
     {
-      "source_key": "main:0457",
-      "row_fingerprint": "c9f131468613a255686639da1dcbc68f7b6d2c2b6e2960a03d15f4ea7612eb2f",
+      "source_key": "main:0458",
+      "row_fingerprint": "9c7be021519c6c9ffc5ad937504ac44e5c32b9c9537574bf4cb3142c8d38faf2",
       "disposition": {
         "kind": "published",
         "entry_id": "rise-of-the-ronin"
@@ -5998,24 +6015,24 @@
       ]
     },
     {
-      "source_key": "main:0458",
-      "row_fingerprint": "b677d1d6eb50812df53a5d96ca749f9abfd94ca42016fe2282efa2f60adb92cd",
+      "source_key": "main:0459",
+      "row_fingerprint": "955562727b29b415aaefd41de7e46b9bfd37928b649c6ad5e8fcfb436356d997",
       "disposition": {
         "kind": "published",
         "entry_id": "rise-of-the-tomb-raider"
       }
     },
     {
-      "source_key": "main:0459",
-      "row_fingerprint": "41bf5ce60928825da62de16acaf0f4a2aaacb49c9daed19ba2331baf88c1211b",
+      "source_key": "main:0460",
+      "row_fingerprint": "ef0c1163a2dab07f2c719dd27a74b5fbef8febe7ca493e8142729b5ee4dc57a2",
       "disposition": {
         "kind": "published",
         "entry_id": "rivage"
       }
     },
     {
-      "source_key": "main:0460",
-      "row_fingerprint": "af18c94b2e7b1521edb4249e28b8e25a4de1fca338a643e7d86a5dce0ea225ad",
+      "source_key": "main:0461",
+      "row_fingerprint": "3c269b572642f9287f5ad38bba296f54fc8278942d6bc92c1d168bc6b64fc90d",
       "disposition": {
         "kind": "published",
         "entry_id": "riven"
@@ -6031,16 +6048,16 @@
       ]
     },
     {
-      "source_key": "main:0461",
-      "row_fingerprint": "0c5f2473b186b52cce5c3f47c0cd70784c89e80d5abaa1d355908d5930a5583c",
+      "source_key": "main:0462",
+      "row_fingerprint": "49d76eef49f3fffa3d42aefc7fbd9bb73a40826eb209fbc250e09d7de8af214c",
       "disposition": {
         "kind": "published",
         "entry_id": "roadcraft"
       }
     },
     {
-      "source_key": "main:0462",
-      "row_fingerprint": "655f32b9b9abd72917c4cfc6b83347169aa463b7e283820afe324720fd04575c",
+      "source_key": "main:0463",
+      "row_fingerprint": "b72b51056ef30a9642ff7ad08a0753c4851872a4889487311c046966f5644773",
       "disposition": {
         "kind": "published",
         "entry_id": "robocop-rogue-city"
@@ -6056,8 +6073,8 @@
       ]
     },
     {
-      "source_key": "main:0463",
-      "row_fingerprint": "6e344839f29ec5fa0d41720e1bbfb3ec7c1f39f84e6b092aa471da7600608375",
+      "source_key": "main:0464",
+      "row_fingerprint": "c1781bfabffb9537c64307f7e1d654575d7f6dc60c8bde09dcd1a821c0614fa8",
       "disposition": {
         "kind": "published",
         "entry_id": "robocop-rogue-city-unfinished-business"
@@ -6075,8 +6092,8 @@
       ]
     },
     {
-      "source_key": "main:0464",
-      "row_fingerprint": "7e7fa9919d765d889aeeafc6ee26492b73dc3a803ef1b87654a5a7285ea4d9ba",
+      "source_key": "main:0465",
+      "row_fingerprint": "718f45142e89bfe1eff05d09381b2b25a29ac06cee08a89b115052e941d19548",
       "disposition": {
         "kind": "published",
         "entry_id": "robots-at-midnight"
@@ -6092,8 +6109,8 @@
       ]
     },
     {
-      "source_key": "main:0465",
-      "row_fingerprint": "5eb19ae45c59e66a721784b0b806f7920abe4f8421cb7d40137807fc0c02c8a8",
+      "source_key": "main:0466",
+      "row_fingerprint": "1d4ff1e5f9489d1f1e546c950e78c9d8c91554a33c209ed622760246a3e4f057",
       "disposition": {
         "kind": "published",
         "entry_id": "romancelvania"
@@ -6110,8 +6127,8 @@
       ]
     },
     {
-      "source_key": "main:0466",
-      "row_fingerprint": "5622fed90301f62bd09a1a40e61238ec81da14342c18b94d1d9673f7a105c4a9",
+      "source_key": "main:0467",
+      "row_fingerprint": "36ea7b3bba3290ca1bc2516a209ba813232b68249ad6c15247b8be58411751cb",
       "disposition": {
         "kind": "published",
         "entry_id": "romeo-is-a-dead-man"
@@ -6127,8 +6144,8 @@
       ]
     },
     {
-      "source_key": "main:0467",
-      "row_fingerprint": "1ec8dd9706a744278846cd109ae91cde7bb512b1d890cdfd47a0f85178ab2ba1",
+      "source_key": "main:0468",
+      "row_fingerprint": "633fb9e716d577b0eb47c9271c1c121d4d84e25e16f62639742191ffefd3a3f8",
       "disposition": {
         "kind": "pending_identity",
         "reason": "Store results are different products and do not establish an exact title binding."
@@ -6144,16 +6161,16 @@
       ]
     },
     {
-      "source_key": "main:0468",
-      "row_fingerprint": "e53974b4f51f38cfae82a31e46a84af93b90d93589588680ffa503b6ddb2057e",
+      "source_key": "main:0469",
+      "row_fingerprint": "09def3a1675945378927bb19485aaefc145f9b4ded320977a7b936586ef8768a",
       "disposition": {
         "kind": "published",
         "entry_id": "routine"
       }
     },
     {
-      "source_key": "main:0469",
-      "row_fingerprint": "6c92dded51ea3dcd6fa00d06914c550bee14a70d42f592b472ac04f5ea559d24",
+      "source_key": "main:0470",
+      "row_fingerprint": "0d284d21e4c500aab69e8f5cb84dc8347432b5eedd35b77b5b8b63451ead6657",
       "disposition": {
         "kind": "published",
         "entry_id": "rune-factory-guardians-of-azuma"
@@ -6169,8 +6186,8 @@
       ]
     },
     {
-      "source_key": "main:0470",
-      "row_fingerprint": "acbc58d1e6917004487b82569f779b5b3416cea1fc751672ab04447aac21a3f6",
+      "source_key": "main:0471",
+      "row_fingerprint": "7064a14b3e8b627f8e93a6944d6f6e01989092449182b0173b4a91b5cc6b2d31",
       "disposition": {
         "kind": "published",
         "entry_id": "runescape-dragonwilds"
@@ -6186,16 +6203,16 @@
       ]
     },
     {
-      "source_key": "main:0471",
-      "row_fingerprint": "e7bbd9c4d3dcacace4119b5e3af7939d01022fe6662c9700297e9879f16dadd6",
+      "source_key": "main:0472",
+      "row_fingerprint": "51c1141b9d739e31f230761c981f8c21844aec07ceadd36779eeb3ad23dff144",
       "disposition": {
         "kind": "published",
         "entry_id": "rv-there-yet"
       }
     },
     {
-      "source_key": "main:0472",
-      "row_fingerprint": "e28baee93eefe6fd6a170f8490c28f7bdb9de67ef55f605fe8aaa395dbca56e6",
+      "source_key": "main:0473",
+      "row_fingerprint": "648f957381df7636e978391bb992f362238ce9c2c6fe67a11e869f7fa53fcf8c",
       "disposition": {
         "kind": "pending_identity",
         "reason": "The upstream source deliberately provides no bindable identity."
@@ -6211,24 +6228,24 @@
       ]
     },
     {
-      "source_key": "main:0473",
-      "row_fingerprint": "5e76be0141475928b1415f063104c6713bce58d1364272da69dbdb8f5c121945",
+      "source_key": "main:0474",
+      "row_fingerprint": "c6b3999f0d57b3c083b6dac7a736005ba3779662d7ccf8d6fccbf4709b220b59",
       "disposition": {
         "kind": "published",
         "entry_id": "sackboy-a-big-adventure"
       }
     },
     {
-      "source_key": "main:0474",
-      "row_fingerprint": "242cf39336feb5d14850589d7b17eba4a617350127d36959aef3dc8657568dbb",
+      "source_key": "main:0475",
+      "row_fingerprint": "3482ff7be4ca96a28cc8926cd9aba38f1039aa1a035b530de35887494c1cd16d",
       "disposition": {
         "kind": "published",
         "entry_id": "sagas-of-lumin"
       }
     },
     {
-      "source_key": "main:0475",
-      "row_fingerprint": "a049590af482a603a0c6732a7dbdc3afecc1b5eb777a003b000bb4ed5924fdca",
+      "source_key": "main:0476",
+      "row_fingerprint": "178f0d6edefb5dbb75c83281665778bae932b4b9a554a2ffd513a77eb8ac3b84",
       "disposition": {
         "kind": "published",
         "entry_id": "saints-row-2022"
@@ -6244,16 +6261,16 @@
       ]
     },
     {
-      "source_key": "main:0476",
-      "row_fingerprint": "184a95189275cc58c3a8962b00c874397f6988f63551065c459d7f709e116100",
+      "source_key": "main:0477",
+      "row_fingerprint": "04aaa3779f34efe0f182f091e774cca0413b511dca3237a63b8f50f6ae6a46c9",
       "disposition": {
         "kind": "published",
         "entry_id": "samson"
       }
     },
     {
-      "source_key": "main:0477",
-      "row_fingerprint": "6436cc4ef7899189a2d54366737d696c7d96b3f3ba188d45e91fe8b39ba6e811",
+      "source_key": "main:0478",
+      "row_fingerprint": "6d5e1b8e91f831369800803a7bd587d8892c0baa477e79ed8f9cb8f31a0c547c",
       "disposition": {
         "kind": "published",
         "entry_id": "sands-of-aura"
@@ -6269,25 +6286,25 @@
       ]
     },
     {
-      "source_key": "main:0478",
-      "row_fingerprint": "9a636fa8954f08b4d067b10df077c8bd4c4fea9f22310e3625bdb22443eccc87",
+      "source_key": "main:0479",
+      "row_fingerprint": "2dca89293c44da69e1b65c127195c4c0a7fba2d49cb046d8d36fd523e9bbc452",
       "disposition": {
         "kind": "published",
         "entry_id": "satisfactory"
       },
       "notes": [
         {
-          "fingerprint": "d8906a0cb1b2989b85e5b96284dadd97264611c41825feb03c11bad4acb2ba30",
+          "fingerprint": "40234d120fe0f4d6dd306fe11fb46b73f999968a5c60ec0b780c01412931623d",
           "disposition": {
-            "kind": "omitted",
-            "reason": "The path-specific installation directive is not represented by a portable typed policy."
+            "kind": "guidance",
+            "message_ids": ["optiscaler-satisfactory-dx12"]
           }
         }
       ]
     },
     {
-      "source_key": "main:0479",
-      "row_fingerprint": "52631d72949adf5bd8b25cf62c57b34cfa9b53b626891be31c2d26b57e778778",
+      "source_key": "main:0480",
+      "row_fingerprint": "67c0dfaf31ca94736c41a8235d433adb07b25b595a152e0b5babe36c7d33683f",
       "disposition": {
         "kind": "published",
         "entry_id": "scathe"
@@ -6304,8 +6321,8 @@
       ]
     },
     {
-      "source_key": "main:0480",
-      "row_fingerprint": "a0ab90a584dde406385e180caa0ae4121aa981c22f8b0f86efa14b7fcc7fe76f",
+      "source_key": "main:0481",
+      "row_fingerprint": "a13ae489d63fa772af40c2d734faea71865c5e026ef6fe70dda129acd011d660",
       "disposition": {
         "kind": "published",
         "entry_id": "scorn"
@@ -6321,8 +6338,8 @@
       ]
     },
     {
-      "source_key": "main:0481",
-      "row_fingerprint": "b8b16a569701a0f54332d98ed52373c12ede8486942a0ff117382b2de10d555c",
+      "source_key": "main:0482",
+      "row_fingerprint": "51b3fc217d71752a54aa0f869f2b783a5d14f9bc455001c3ff42067e2e14de12",
       "disposition": {
         "kind": "published",
         "entry_id": "scp-project-pneuma-demo"
@@ -6338,8 +6355,8 @@
       ]
     },
     {
-      "source_key": "main:0482",
-      "row_fingerprint": "2123096b755891024857e99961af61957c372f7468734778b5f8cf97042f70c8",
+      "source_key": "main:0483",
+      "row_fingerprint": "0042fb4ceca41bdd0bcfe4800e7fc9cf6eccac3385f7feba565b4408d4fddd18",
       "disposition": {
         "kind": "published",
         "entry_id": "scp-secret-files"
@@ -6356,8 +6373,8 @@
       ]
     },
     {
-      "source_key": "main:0483",
-      "row_fingerprint": "f097f1efec58fe897783d15a90fdac1603361b86f8b444dce53f968cecf37ba9",
+      "source_key": "main:0484",
+      "row_fingerprint": "7553c73a96f880f0c0479d6b20f3272331eea128f957ff171643aa42b65975f2",
       "disposition": {
         "kind": "published",
         "entry_id": "season-a-letter-to-the-future"
@@ -6373,16 +6390,16 @@
       ]
     },
     {
-      "source_key": "main:0484",
-      "row_fingerprint": "14880b7f886b89af141132b54a4154ea1fc5e07508436c9383b1d0c8da3dc09c",
+      "source_key": "main:0485",
+      "row_fingerprint": "a2cc7d6ef56e2c3eb3ac751e4c31b713108fa1f14cbcefe9868b0106fa80212c",
       "disposition": {
         "kind": "published",
         "entry_id": "sengoku-dynasty"
       }
     },
     {
-      "source_key": "main:0485",
-      "row_fingerprint": "4e63619f77eb09401f025af5703e34ad2a447fd2f0e3d6763d110646f5ede657",
+      "source_key": "main:0486",
+      "row_fingerprint": "6913eb5b1289375444eccf831cfd85cd35cd6878b127ab8b769924d194af945a",
       "disposition": {
         "kind": "published",
         "entry_id": "hellblade-ii-senuas-saga"
@@ -6398,8 +6415,8 @@
       ]
     },
     {
-      "source_key": "main:0486",
-      "row_fingerprint": "a57bdfd05d33d2f52ad1e92695a425c42bb328542247a7f82d43e09a33bac317",
+      "source_key": "main:0487",
+      "row_fingerprint": "cc2aa8121ef9c52264e42bb6ae469f1495e8a3734fbbee17f2e2ed140d84661f",
       "disposition": {
         "kind": "published",
         "entry_id": "severed-steel"
@@ -6415,32 +6432,32 @@
       ]
     },
     {
-      "source_key": "main:0487",
-      "row_fingerprint": "c101c169876ca9cd821054a3924e660b615806711127f6541a15c855f75fe9b9",
+      "source_key": "main:0488",
+      "row_fingerprint": "75cbe548037e5d5dd329e283222ed188d3e9a3446a53cb1e42ee6755ea12b9e0",
       "disposition": {
         "kind": "published",
         "entry_id": "shadow-of-the-tomb-raider"
       }
     },
     {
-      "source_key": "main:0488",
-      "row_fingerprint": "00034b2094bbd3ea31f647b33c8010256b74e8f77a8f1a68d578daaee1976db5",
+      "source_key": "main:0489",
+      "row_fingerprint": "5b4dc8356011aaf8d662140b8fa70a23c46cb559bfe8aa0b966a3eff779afe6b",
       "disposition": {
         "kind": "pending_identity",
         "reason": "No exact verifiable store identity is available."
       }
     },
     {
-      "source_key": "main:0489",
-      "row_fingerprint": "386272f711bfc479f5a957c89003a0c1f93a487a65e67fd5a81dde0bc617c083",
+      "source_key": "main:0490",
+      "row_fingerprint": "fedc34022c8dc11039f7d4db8998e84406dec66a803c0349095d826199085e59",
       "disposition": {
         "kind": "published",
         "entry_id": "shadows-of-doubt"
       }
     },
     {
-      "source_key": "main:0490",
-      "row_fingerprint": "585c3d9b87529c510c06d9ecf6da8f8c1db34d7c37172fadc0781315aa985883",
+      "source_key": "main:0491",
+      "row_fingerprint": "699cbe0f03ee934d663054c29eaf9a5a0f6b0cd0f426dc9acbbfddea15270983",
       "disposition": {
         "kind": "published",
         "entry_id": "shadow-project-demo"
@@ -6456,8 +6473,8 @@
       ]
     },
     {
-      "source_key": "main:0491",
-      "row_fingerprint": "31b7b640087f8cef8537cde33e0fe22879ad050b28bbda28101593c26b530f20",
+      "source_key": "main:0492",
+      "row_fingerprint": "19c5115c49e922198356085293b78879f0988875dd99055097945cdac78772ef",
       "disposition": {
         "kind": "published",
         "entry_id": "shadow-warrior-3"
@@ -6474,8 +6491,8 @@
       ]
     },
     {
-      "source_key": "main:0492",
-      "row_fingerprint": "ea717bc39c467ddd72a2122e3423f6828c2f2d926cff28851d41661cf838c376",
+      "source_key": "main:0493",
+      "row_fingerprint": "ae571170d06e45e2b1fd395cf871efec22debde00bfdc499d4639ad021cb1786",
       "disposition": {
         "kind": "published",
         "entry_id": "shatterline"
@@ -6491,16 +6508,16 @@
       ]
     },
     {
-      "source_key": "main:0493",
-      "row_fingerprint": "cc2691ac66e54f8277234de7460d6988365efad70f4001da072f9a3b456407a3",
+      "source_key": "main:0494",
+      "row_fingerprint": "5c23c69d4f7d8cd14cdc42d944e921fb23571d433a9558d4e38c467312616bb1",
       "disposition": {
         "kind": "published",
         "entry_id": "sherlock-holmes-the-awakened"
       }
     },
     {
-      "source_key": "main:0494",
-      "row_fingerprint": "4a0586a0f123a612b0abe285af4246625976ca0e74fc06c0da1851245413c342",
+      "source_key": "main:0495",
+      "row_fingerprint": "9a55e3e45f48dbd6f4dc8b21b08b85deaf43df39d3a2f4198f70e1c2871e1e5d",
       "disposition": {
         "kind": "published",
         "entry_id": "shrot-demo"
@@ -6516,16 +6533,16 @@
       ]
     },
     {
-      "source_key": "main:0495",
-      "row_fingerprint": "4d6eccabfd8fc0f4da83475c2de843b9e1a8fdbffc093c54dc136f5b2917b4c5",
+      "source_key": "main:0496",
+      "row_fingerprint": "4050e9ac44491ec7439f3246d3aa85a996eccf156c1c3181c7c1efa14b997a4d",
       "disposition": {
         "kind": "published",
         "entry_id": "sifu"
       }
     },
     {
-      "source_key": "main:0496",
-      "row_fingerprint": "5241c6b5d823f0d2a26686533d3d158986a50f270e902e1b349fee576123064b",
+      "source_key": "main:0497",
+      "row_fingerprint": "0df802ddb7f334cff2a3ac730bc85b60edf0d27b5e164b23e86847e37f098bba",
       "disposition": {
         "kind": "published",
         "entry_id": "silent-hill-2-remake"
@@ -6541,8 +6558,8 @@
       ]
     },
     {
-      "source_key": "main:0497",
-      "row_fingerprint": "e6e9d42e34b53edbdc8a7588c572135f2d80512d29daad9de159f982ba2dad70",
+      "source_key": "main:0498",
+      "row_fingerprint": "c783a85412ab158284e250c35a43fa07937866ce7da8ea6a053fcd3cf4737ce1",
       "disposition": {
         "kind": "published",
         "entry_id": "silent-hill-f"
@@ -6558,8 +6575,8 @@
       ]
     },
     {
-      "source_key": "main:0498",
-      "row_fingerprint": "96424d783981a74e21e599c6e57a2cdd02fe624517f0ac49a0b7302637604c98",
+      "source_key": "main:0499",
+      "row_fingerprint": "60d3193a8314d97d55ad58c022034046ab80d0ce34b5354c94adb98439415bb3",
       "disposition": {
         "kind": "published",
         "entry_id": "silent-hill-townfall"
@@ -6575,48 +6592,65 @@
       ]
     },
     {
-      "source_key": "main:0499",
-      "row_fingerprint": "4b1142b8d21c4a744371e1e9fc7a2bd84cafd49468208695d0ac0f1bb22f42c8",
+      "source_key": "main:0500",
+      "row_fingerprint": "cc6162f0456fb581b9fb22c80960ccb40c18e4d8633444229020a29807cfc7df",
       "disposition": {
         "kind": "published",
         "entry_id": "simulakros"
       }
     },
     {
-      "source_key": "main:0500",
-      "row_fingerprint": "ff32ed51c77dc3066754d874da8dc9f602553fefff41d0dc6cf3b3e7ffa41a54",
+      "source_key": "main:0501",
+      "row_fingerprint": "4820a2578a312260ba236b4ee091c4187b66999d5a9f59a7bb768c2ce2b671c7",
       "disposition": {
         "kind": "published",
         "entry_id": "slavicpunk-oldtimer"
       }
     },
     {
-      "source_key": "main:0501",
-      "row_fingerprint": "76185ab6f158ad3bda542ae37cd66bd14cac2bf7d0fb5bd423a4865a9dd2ba14",
+      "source_key": "main:0502",
+      "row_fingerprint": "23df9194154472a3bf79754cb2ce4f4695d50618d2994e6dea86d4959772b8e2",
       "disposition": {
         "kind": "published",
         "entry_id": "slender-the-arrival"
       }
     },
     {
-      "source_key": "main:0502",
-      "row_fingerprint": "a62f6de4d0f36ce1fa1643b4f47a45c180b2838fd0c8bda05572a804d003d04d",
+      "source_key": "main:0503",
+      "row_fingerprint": "134aa2a8440376c71bb9764e033966aac8bb95990a2aeccffa6d0d6374dfb1d8",
+      "disposition": {
+        "kind": "published",
+        "entry_id": "slitterhead"
+      },
+      "notes": [
+        {
+          "fingerprint": "3a48c52821219092f544cd7fa97ed8645e875a632293ce9d5de0b0222304a3c3",
+          "disposition": {
+            "kind": "typed_policy",
+            "reason": "The declared FSR 2+ input policy and recommended OptiPatcher policy encode the supported route; the external compatibility link adds no bounded policy."
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "main:0504",
+      "row_fingerprint": "f26f83e2f429aacc6bef8cc5f04e3dba85011cb608fe7bfc1610fd3bb2860314",
       "disposition": {
         "kind": "published",
         "entry_id": "smalland-survive-the-wilds"
       }
     },
     {
-      "source_key": "main:0503",
-      "row_fingerprint": "18fe6fae28bd7f96016aa5a1f0cf0faa599236477f94b84fbb03275e1856b821",
+      "source_key": "main:0505",
+      "row_fingerprint": "f41403b36482a60e8557280df89b24c1d03e08547c5c19abf4629806b07d5f03",
       "disposition": {
         "kind": "omitted",
         "reason": "This duplicates upstream row main:0497 and has no independent policy."
       }
     },
     {
-      "source_key": "main:0504",
-      "row_fingerprint": "fc6afe1e1350f55e36d7aeffe46b81df2ccab0de1645b7fd4a9697e695af6464",
+      "source_key": "main:0506",
+      "row_fingerprint": "2924ad9e40e6cba67af94ec5665988a8d5c0b012b6f7686a4413c4d73551a8e5",
       "disposition": {
         "kind": "published",
         "entry_id": "smile-protocol-demo"
@@ -6632,16 +6666,16 @@
       ]
     },
     {
-      "source_key": "main:0505",
-      "row_fingerprint": "a45a30bec9a19e2c1369fce3cb655f2a9856a477aeb6248e948892abdd8ce558",
+      "source_key": "main:0507",
+      "row_fingerprint": "f1c4eaea4a7d4df24d7ebe0372b27eb76cb0050efc6ba07b732b54e94b600d87",
       "disposition": {
         "kind": "published",
         "entry_id": "solasta-ii"
       }
     },
     {
-      "source_key": "main:0506",
-      "row_fingerprint": "8e5293c849dab475591afd96f03f70561e2c3deddbab2540729f9ea40134ea2e",
+      "source_key": "main:0508",
+      "row_fingerprint": "7c46269f258403126d11c729956e4870b0f425ff377b1ea353423ca8cffe4657",
       "disposition": {
         "kind": "published",
         "entry_id": "sons-of-the-forest"
@@ -6657,8 +6691,8 @@
       ]
     },
     {
-      "source_key": "main:0507",
-      "row_fingerprint": "b2d70c2da3d9e643469b91e78fa3c3d6cf2838375cd1d00c99323ef038233904",
+      "source_key": "main:0509",
+      "row_fingerprint": "620140b425e997a481dc69c7d1d16eec98a175742c7ab2aafe8b3269a73f2f6c",
       "disposition": {
         "kind": "published",
         "entry_id": "soulmask"
@@ -6674,8 +6708,8 @@
       ]
     },
     {
-      "source_key": "main:0508",
-      "row_fingerprint": "12729a1c13396dc2bf350e3b77da68be416ebcc9de98d5d4564646ab49695baf",
+      "source_key": "main:0510",
+      "row_fingerprint": "df29564a2816a4293b5cbd9f5b5cda66e661edd599ddabd38ac9cd3722d8b5f2",
       "disposition": {
         "kind": "published",
         "entry_id": "soulslinger-envoy-of-death"
@@ -6693,8 +6727,8 @@
       ]
     },
     {
-      "source_key": "main:0509",
-      "row_fingerprint": "6834613171793cfb49566dc3ed75ff519feac0b4789832b2bd744e2f02034f72",
+      "source_key": "main:0511",
+      "row_fingerprint": "63ce1e0d582496dfa0eeb75e48d9d765ac0a77a7d6649a3161373a09d6343e0e",
       "disposition": {
         "kind": "published",
         "entry_id": "soulstice"
@@ -6710,16 +6744,16 @@
       ]
     },
     {
-      "source_key": "main:0510",
-      "row_fingerprint": "a05b7013583e076b5ffb1c562b4ad171415c81fce1ebaddebfcf4b60828465fd",
+      "source_key": "main:0512",
+      "row_fingerprint": "4350dc62b177cf1bc837cbabde5e82e5416cd19dfb0a05dc6e68c9e89476806e",
       "disposition": {
         "kind": "published",
         "entry_id": "south-of-midnight"
       }
     },
     {
-      "source_key": "main:0511",
-      "row_fingerprint": "81dd2dcc941e0a7fe142bcd4fe69f849e05657710ad65071b45ccb498b545c31",
+      "source_key": "main:0513",
+      "row_fingerprint": "747292bcb50179e2a21a8f7b4ccf785747696ae027062ea90b2bd9c599012131",
       "disposition": {
         "kind": "published",
         "entry_id": "space-engineers-2"
@@ -6735,40 +6769,40 @@
       ]
     },
     {
-      "source_key": "main:0512",
-      "row_fingerprint": "2596b1c5a0d3e4834534122c48e6d71d8b8ce933b3020d986cc7c41862e7e086",
+      "source_key": "main:0514",
+      "row_fingerprint": "bb32055e0e779ea1a6dd84fb9654d7d6cb8b218fca8be2bd0ca126f3e50e2f62",
       "disposition": {
         "kind": "published",
         "entry_id": "spirit-of-the-north-2"
       }
     },
     {
-      "source_key": "main:0513",
-      "row_fingerprint": "40247f6ed652cc96b9b44eda2f1e2218445892a09a650e7e1f62053d31967bc0",
+      "source_key": "main:0515",
+      "row_fingerprint": "f26e209d125c07c1c69945e81120096b3eee0f4ed8b8f1da76bcba4fb39e6b48",
       "disposition": {
         "kind": "published",
         "entry_id": "spirit-x-strike"
       }
     },
     {
-      "source_key": "main:0514",
-      "row_fingerprint": "0e66a4e22203082241e2332a115e9278aaa920979c16393066d61cc339268fa5",
+      "source_key": "main:0516",
+      "row_fingerprint": "503d10666ca91519cb74dee3641239c7734847c4984373f71ed405d8792fdacf",
       "disposition": {
         "kind": "published",
         "entry_id": "split-fiction"
       }
     },
     {
-      "source_key": "main:0515",
-      "row_fingerprint": "e11eb15d47520089d4d26f97354d551386e763693a8137d6fdf74a858c68c2bb",
+      "source_key": "main:0517",
+      "row_fingerprint": "eaf612a05098d791de68b98f7fb15e809573e0952bd3c2a82b0ba8e7f5ded1eb",
       "disposition": {
         "kind": "published",
         "entry_id": "spongebob-squarepants-titans-of-the-tide"
       }
     },
     {
-      "source_key": "main:0516",
-      "row_fingerprint": "206ea175cd902558141a8581d5ac2a9fbb4b3a427bf17b3f93a7ba8af95976c7",
+      "source_key": "main:0518",
+      "row_fingerprint": "e5a45921fb5827763e6cc510ff73eb54047110df138357522620549e3fb53fa6",
       "disposition": {
         "kind": "published",
         "entry_id": "sprawl"
@@ -6784,8 +6818,8 @@
       ]
     },
     {
-      "source_key": "main:0517",
-      "row_fingerprint": "b72377ba0397cf8b75430a219cbb92b30cf40c56189b837cfaf905a09c3494d9",
+      "source_key": "main:0519",
+      "row_fingerprint": "297aec943287686b9bc299e08cc96bb7285e68810b231fffeb490bfc49387173",
       "disposition": {
         "kind": "published",
         "entry_id": "stalker-call-of-prypiat-enhanced-edition"
@@ -6803,8 +6837,8 @@
       ]
     },
     {
-      "source_key": "main:0518",
-      "row_fingerprint": "e18df7574710e326bb6e91a67cd96ee9bdacc499f31f2eeb0582dffcfdb4c059",
+      "source_key": "main:0520",
+      "row_fingerprint": "30cf3b28078e711e02ba3edc636974792db609ab4d4a1b0a55b6a46f363d5f78",
       "disposition": {
         "kind": "published",
         "entry_id": "stalker-clear-sky-enhanced-edition"
@@ -6820,8 +6854,8 @@
       ]
     },
     {
-      "source_key": "main:0519",
-      "row_fingerprint": "e9fc71fcce058de7ca9fac148163f7c2dbd2431ba75a6cb9bc1b1e0a3d636a5c",
+      "source_key": "main:0521",
+      "row_fingerprint": "75928d20003eb6f4d21a5ec765afc4a9818dfcc089fa70748d94c14596aeb699",
       "disposition": {
         "kind": "published",
         "entry_id": "stalker-shadow-of-chornobyl-enhanced-edition"
@@ -6839,40 +6873,40 @@
       ]
     },
     {
-      "source_key": "main:0520",
-      "row_fingerprint": "c7002e43a020a12c565fe4dfb94ab354ef021b6194f48e6ac41e07929636f94b",
+      "source_key": "main:0522",
+      "row_fingerprint": "62e53b7c84ffdb6df83808dab083523332a70bcb6ec0e0a03fc4f93f136294a9",
       "disposition": {
         "kind": "published",
         "entry_id": "s-t-a-l-k-e-r-2-heart-of-chornobyl"
       }
     },
     {
-      "source_key": "main:0521",
-      "row_fingerprint": "780bd3e2aab2b1a77e65cbbe862e9209cf238f48d97817da68d332276f85e0e9",
+      "source_key": "main:0523",
+      "row_fingerprint": "776c36f92d2017845039d734a6b1e6f775bab7b83b4f68f3f6d3542478c923b3",
       "disposition": {
         "kind": "published",
         "entry_id": "starfield"
       }
     },
     {
-      "source_key": "main:0522",
-      "row_fingerprint": "4bd0024d9d71958d369ff47c271b9b9c4295b3112d468f1f02f5f120a1a04dba",
+      "source_key": "main:0524",
+      "row_fingerprint": "19e4a3f3594697fd3e2be8c5f89e88873f0e0564140e7e8205f48f6d48d33735",
       "disposition": {
         "kind": "published",
         "entry_id": "star-overdrive"
       }
     },
     {
-      "source_key": "main:0523",
-      "row_fingerprint": "d9e79d3959259417722adc97994697762f45a141c288b4d02aed5c7526993fda",
+      "source_key": "main:0525",
+      "row_fingerprint": "c11b4ab965ced1bf625f858a293c87b7e544c422441167b893285f0b72c4acca",
       "disposition": {
         "kind": "published",
         "entry_id": "star-trek-voyager-across-the-unknown"
       }
     },
     {
-      "source_key": "main:0524",
-      "row_fingerprint": "4ba4c9febf192c93d12b89b4aceb3c953002a6829641ad0be9327b678b6059b7",
+      "source_key": "main:0526",
+      "row_fingerprint": "6f1bb88afb75d5593160d5e91f97deeb46a62ea4d8e2eda5d14359b185edffd9",
       "disposition": {
         "kind": "published",
         "entry_id": "jedi-survivor"
@@ -6891,16 +6925,16 @@
       ]
     },
     {
-      "source_key": "main:0525",
-      "row_fingerprint": "90729fe5b116b79f15a69eadabd483bcdb3272f786252e12e1d02abcf08e1f2d",
+      "source_key": "main:0527",
+      "row_fingerprint": "dd0af6ad7e81d6fe509ce90a396fd4a52389e1ff50713c91df7db2dd494103dd",
       "disposition": {
         "kind": "published",
         "entry_id": "star-wars-outlaws"
       }
     },
     {
-      "source_key": "main:0526",
-      "row_fingerprint": "c8bb80aa22958e217cd22f05f4eb362d2594d547af2b23a241ac4ca43057e75b",
+      "source_key": "main:0528",
+      "row_fingerprint": "da2feb9d3350d1eb9ddd3b6099799a73f0667efbac0c8d92c9ef85ea94486a5e",
       "disposition": {
         "kind": "published",
         "entry_id": "star-wars-zero-company"
@@ -6916,16 +6950,16 @@
       ]
     },
     {
-      "source_key": "main:0527",
-      "row_fingerprint": "f437506b4fdbbd2f92963c08de4ab72655f4adceb1c8118a5187f88ade4eb14c",
+      "source_key": "main:0529",
+      "row_fingerprint": "bf3a9d6ae1c198626dc23452ecbad43f0226342457138b206c4c257a18e633ad",
       "disposition": {
         "kind": "published",
         "entry_id": "stay-in-the-light"
       }
     },
     {
-      "source_key": "main:0528",
-      "row_fingerprint": "3618907bb8dbc6d2894ad0f5203cea165d7c6612d67520362011a77dcb2755d0",
+      "source_key": "main:0530",
+      "row_fingerprint": "6b71c7ecb4548885cb947b6e88d483af58cb3c9cdfba0350ceba68a14bd04347",
       "disposition": {
         "kind": "published",
         "entry_id": "steel-seed"
@@ -6941,8 +6975,8 @@
       ]
     },
     {
-      "source_key": "main:0529",
-      "row_fingerprint": "5d5765ec78cceb0454a4789a8578ded14dc9c3e5a81e04e1013348ea904462aa",
+      "source_key": "main:0531",
+      "row_fingerprint": "34f89c0ca6ec460f69d34185acbbaaf474eb218be130ab33a8f1b17cc7dca729",
       "disposition": {
         "kind": "published",
         "entry_id": "steelrising"
@@ -6958,8 +6992,8 @@
       ]
     },
     {
-      "source_key": "main:0530",
-      "row_fingerprint": "714fb119125c7733f9eab128f493bb6f6b130690e14692cbaece34406949e94f",
+      "source_key": "main:0532",
+      "row_fingerprint": "48fbfb140022bbf838c221ac4a0e846fb45debf605481e4d1d833830ca7cc5db",
       "disposition": {
         "kind": "published",
         "entry_id": "stellar-blade"
@@ -6975,16 +7009,16 @@
       ]
     },
     {
-      "source_key": "main:0531",
-      "row_fingerprint": "4ebd911c7d806750a18de39782156f66cce5e8f55b28397ec7214f782cf25665",
+      "source_key": "main:0533",
+      "row_fingerprint": "c121c424cbef5b7b6abd0c378a9b3937b7ca77722f4426a678b876c7a1fe4bde",
       "disposition": {
         "kind": "published",
         "entry_id": "still-wakes-the-deep"
       }
     },
     {
-      "source_key": "main:0532",
-      "row_fingerprint": "cc7c11bc6f36a440252be7b67c8dc56f935360c785926356f63c530b971b7f57",
+      "source_key": "main:0534",
+      "row_fingerprint": "577ef29f59259030cf36c0e6126ccee6319df25d94f84e0c6484fe6fed315ff3",
       "disposition": {
         "kind": "published",
         "entry_id": "storage-hunter-simulator"
@@ -7000,8 +7034,8 @@
       ]
     },
     {
-      "source_key": "main:0533",
-      "row_fingerprint": "cea9ac3c4d30efd6168e076f734607778b429fbc92a7db0ad15ed1c16d9be7e7",
+      "source_key": "main:0535",
+      "row_fingerprint": "4791adb197b464adbeba195bc6300c9735c4b334386033a968816e9d4f3146f5",
       "disposition": {
         "kind": "published",
         "entry_id": "stranger-of-paradise-final-fantasy-origin"
@@ -7017,8 +7051,8 @@
       ]
     },
     {
-      "source_key": "main:0534",
-      "row_fingerprint": "3487fbb3eee1efb3ad3cf2afbfb888b03b6b416109032a1f6e181491f1bb15cd",
+      "source_key": "main:0536",
+      "row_fingerprint": "ba570dc65e11ec7c7f469109346b27a06fdc561d28666ce044d3e0e85df4ec24",
       "disposition": {
         "kind": "published",
         "entry_id": "stranded-alien-dawn"
@@ -7034,24 +7068,24 @@
       ]
     },
     {
-      "source_key": "main:0535",
-      "row_fingerprint": "79cbab2844850f3e99095f9e6929599311b4d075c4e55eaa97eeaa9c33bf470e",
+      "source_key": "main:0537",
+      "row_fingerprint": "add1c8f8942e7bb91f25ffc6c5f14999d50887737e03b5957969445e8128f10a",
       "disposition": {
         "kind": "published",
         "entry_id": "strayed-lights"
       }
     },
     {
-      "source_key": "main:0536",
-      "row_fingerprint": "8b4e8d33e2633d7b92ad5757252c1b440393bb4083369f41713aff1ce1873514",
+      "source_key": "main:0538",
+      "row_fingerprint": "62b93637d629e7bd58894656454dc3f418a62f55ca5748f941006989eab6ff18",
       "disposition": {
         "kind": "published",
         "entry_id": "stygian-outer-gods"
       }
     },
     {
-      "source_key": "main:0537",
-      "row_fingerprint": "29829d86f9de1b925d7a093a5200fefa90ffdc60c99113f49e1fdfacf8df72b7",
+      "source_key": "main:0539",
+      "row_fingerprint": "9ee5c0b8da82f3895fee54caf886fa599e91a800e6101a9c535b8ed8fd735420",
       "disposition": {
         "kind": "published",
         "entry_id": "styx-blades-of-greed"
@@ -7067,16 +7101,16 @@
       ]
     },
     {
-      "source_key": "main:0538",
-      "row_fingerprint": "f403afb19e5034429853d2ac879989b6d1fd16fe096b03001c4ac223e7522dce",
+      "source_key": "main:0540",
+      "row_fingerprint": "8c0ee2620c1501386aeaa5a9918b0606544b1282ec567d2ba42144d01e31f874",
       "disposition": {
         "kind": "published",
         "entry_id": "subliminal"
       }
     },
     {
-      "source_key": "main:0539",
-      "row_fingerprint": "d5fe08f6602b959a629d5a143be1ef91521c431f12708faa13d60279f98907f6",
+      "source_key": "main:0541",
+      "row_fingerprint": "39ebb282c0563e97b4f68521032e59af28076829f4f361d5bd3c960a1f29545e",
       "disposition": {
         "kind": "published",
         "entry_id": "subnautica-2"
@@ -7092,8 +7126,8 @@
       ]
     },
     {
-      "source_key": "main:0540",
-      "row_fingerprint": "a0bb7279f1d58a992dc00433272f2e40542a1131e014703cdde8ec18b01de330",
+      "source_key": "main:0542",
+      "row_fingerprint": "79906bdb9074083a52495d7d9ae9c030084da41b976cd7275042f0a239bc6736",
       "disposition": {
         "kind": "published",
         "entry_id": "suicide-squad-kill-the-justice-league"
@@ -7109,8 +7143,8 @@
       ]
     },
     {
-      "source_key": "main:0541",
-      "row_fingerprint": "c3c74bc9e3fca198f2534caadfd0cec948a6081d41d4ab913a6a112f1593b0d7",
+      "source_key": "main:0543",
+      "row_fingerprint": "f1a06ee50469b74b55c453a71495495fd92c46829e3e4d04ac384c2884994e41",
       "disposition": {
         "kind": "published",
         "entry_id": "sumerian-six"
@@ -7126,8 +7160,8 @@
       ]
     },
     {
-      "source_key": "main:0542",
-      "row_fingerprint": "06cedf799a82d050b38d76672276174b77432279d2c0a78f1ae128223ccd41c4",
+      "source_key": "main:0544",
+      "row_fingerprint": "b5bb2470beea702edebe8b5b16c3a3a47961ca9396f15ee1806707d2bf32ac7a",
       "disposition": {
         "kind": "published",
         "entry_id": "super-meat-boy-3d"
@@ -7143,8 +7177,8 @@
       ]
     },
     {
-      "source_key": "main:0543",
-      "row_fingerprint": "61fba1425bc08af7a40f1ca5ade2aa4163623181a566f10ef8269ca0426c0e64",
+      "source_key": "main:0545",
+      "row_fingerprint": "140540e87ff43f285ef68c5f77199c0273cde68018222e16ceb013ead68ff074",
       "disposition": {
         "kind": "published",
         "entry_id": "supraland"
@@ -7160,8 +7194,8 @@
       ]
     },
     {
-      "source_key": "main:0544",
-      "row_fingerprint": "f1ae75fbfb122361a237101faf309db394568aefc9ef686ee4cf81370b39a2d4",
+      "source_key": "main:0546",
+      "row_fingerprint": "78a3d9218cbf3b13ea31aea49a77d0c976ae731b9d735fc22a618cde2753f790",
       "disposition": {
         "kind": "published",
         "entry_id": "supraland-six-inches-under"
@@ -7177,8 +7211,8 @@
       ]
     },
     {
-      "source_key": "main:0545",
-      "row_fingerprint": "0c072afc7590b2cba75080d8586062fc9dfe5ecbfcf97f63bc2468746557011e",
+      "source_key": "main:0547",
+      "row_fingerprint": "c441cd76bc5ef6756ec39601ce324318924a2aea4df2fd2cc400e8fc22cf7d30",
       "disposition": {
         "kind": "published",
         "entry_id": "supraworld"
@@ -7194,16 +7228,16 @@
       ]
     },
     {
-      "source_key": "main:0546",
-      "row_fingerprint": "6e8f937f8ecb8612a4c933996493b8a71d5792ed68cb00c78659566d6ac2c3c4",
+      "source_key": "main:0548",
+      "row_fingerprint": "2f98865769dac49d510047af63baef155ef4018e453c72435bfb6405f9dee498",
       "disposition": {
         "kind": "published",
         "entry_id": "synthetik-2"
       }
     },
     {
-      "source_key": "main:0547",
-      "row_fingerprint": "1486012ef5cb7e119aa97b5b0fdf4798eeb2dbb9b43a9a84f743470b461a4bae",
+      "source_key": "main:0549",
+      "row_fingerprint": "2ab88a35594b3d8713c2c0524717cd5acd9199f47f273df651fca7a63d7fe019",
       "disposition": {
         "kind": "published",
         "entry_id": "system-shock-remake"
@@ -7219,8 +7253,8 @@
       ]
     },
     {
-      "source_key": "main:0548",
-      "row_fingerprint": "3f5f6a1b5df39f702b205bac650b45014f2d38be346256828ec19e05cb100989",
+      "source_key": "main:0550",
+      "row_fingerprint": "d7629d2c2fa594eb863709a9ba3e13fcb05394927fc6b67af052d84e99952e7a",
       "disposition": {
         "kind": "published",
         "entry_id": "tainted-grail-the-fall-of-avalon"
@@ -7237,24 +7271,24 @@
       ]
     },
     {
-      "source_key": "main:0549",
-      "row_fingerprint": "df34422279d9a3a6db6af1689784220e70921b3813851f0f9f0410a2dbcce11f",
+      "source_key": "main:0551",
+      "row_fingerprint": "a7c43cb644284895cd28b3b710b26a22053b53caf016e039799bfde952cf74bf",
       "disposition": {
         "kind": "published",
         "entry_id": "tales-of-kenzera-zau"
       }
     },
     {
-      "source_key": "main:0550",
-      "row_fingerprint": "34a96ca212b66e882d892f0b0535c27cc1949673dde047c04b6500ea0199b70c",
+      "source_key": "main:0552",
+      "row_fingerprint": "d825c6d50934cefa7a4f1b8708d26ccad65d0196d3df0cd524697004a1f2b0c2",
       "disposition": {
         "kind": "pending_identity",
         "reason": "An Epic candidate exists, but no verified exact Epic Games Store identity is available."
       }
     },
     {
-      "source_key": "main:0551",
-      "row_fingerprint": "c4ba78b8c76cc860d7d18b9bc12aa74cce68a278a7aca2c53b03fc3d90a7bfdb",
+      "source_key": "main:0553",
+      "row_fingerprint": "c6bf29162d26a7735e6f818302c249d197c98e95b2d768e1e1dc2c51654e02f3",
       "disposition": {
         "kind": "published",
         "entry_id": "tchia"
@@ -7270,16 +7304,16 @@
       ]
     },
     {
-      "source_key": "main:0552",
-      "row_fingerprint": "45eb44f23cc1b0836f019d79540a75c8c5fc99c7bad704029469308179cbad48",
+      "source_key": "main:0554",
+      "row_fingerprint": "8ad3a9a65746c9f7450120740ec2bbf0c714bf2c3dfcea26b8f0a82fd13429fa",
       "disposition": {
         "kind": "published",
         "entry_id": "technofumer"
       }
     },
     {
-      "source_key": "main:0553",
-      "row_fingerprint": "9dcae155359549a05f04e40dd5e9638a5ca20e445529014e62b4e0143c759832",
+      "source_key": "main:0555",
+      "row_fingerprint": "14631fc44fb17d63dbca2b2c56556dd354408a2a118c511cb2e775e209482122",
       "disposition": {
         "kind": "published",
         "entry_id": "tekken-8"
@@ -7295,8 +7329,8 @@
       ]
     },
     {
-      "source_key": "main:0554",
-      "row_fingerprint": "8666e64ae15e26b2ff95e8f3eff0def60fac5e0c054be772d0feb9d208839633",
+      "source_key": "main:0556",
+      "row_fingerprint": "121eb25f6d3a6703a1028b1a7d21757fe56d6d8f2275a331391508a31be03184",
       "disposition": {
         "kind": "published",
         "entry_id": "tempest-rising"
@@ -7312,8 +7346,8 @@
       ]
     },
     {
-      "source_key": "main:0555",
-      "row_fingerprint": "153ad0a201c25616c17a2189da32ae423e54588ee29f6aebdc1128495da4c134",
+      "source_key": "main:0557",
+      "row_fingerprint": "e9d0a29f23500734c9f35dab521b84d8b1653d417812b79b6aaf7d99d7717e0b",
       "disposition": {
         "kind": "published",
         "entry_id": "terratech-legion"
@@ -7329,16 +7363,16 @@
       ]
     },
     {
-      "source_key": "main:0556",
-      "row_fingerprint": "47294e7e9bd5148c5ade64ead544c17f125d6b1aecc7878be59445cbf3f924d7",
+      "source_key": "main:0558",
+      "row_fingerprint": "422dcea4555e74f0af8f68d866f984a4147fc289e4c1dbf6865d28ee78eda258",
       "disposition": {
         "kind": "published",
         "entry_id": "test-drive-unlimited-solar-crown"
       }
     },
     {
-      "source_key": "main:0557",
-      "row_fingerprint": "09286891b7cebed6a9bd6b4fdffff6a2407b83a27335e2220d1169bca71fb213",
+      "source_key": "main:0559",
+      "row_fingerprint": "6183fe4f296d21da05d102a3c2f30d0190853735f63dc49fd0759ebf4e5cca80",
       "disposition": {
         "kind": "published",
         "entry_id": "testament-the-order-of-high-human"
@@ -7354,8 +7388,8 @@
       ]
     },
     {
-      "source_key": "main:0558",
-      "row_fingerprint": "9b36131ec4ac39162eeb54fc888d52c763620f344fd41c4778200f25d4f0ad0f",
+      "source_key": "main:0560",
+      "row_fingerprint": "b5b525e09f68a6df4aef189b44ea766c0cb4d3ee878b054eac74aa936229cbce",
       "disposition": {
         "kind": "published",
         "entry_id": "the-alley-demo"
@@ -7371,8 +7405,8 @@
       ]
     },
     {
-      "source_key": "main:0559",
-      "row_fingerprint": "0a46168d00ee3b9cff8f8cb4dea731b965dbf05af13a9fd397af33aa81361cff",
+      "source_key": "main:0561",
+      "row_fingerprint": "2aeccc6958f3b3817f847db2257e1e4ed4c38e25d0b705e5e79e5e63b689e8f9",
       "disposition": {
         "kind": "published",
         "entry_id": "the-alters"
@@ -7388,8 +7422,8 @@
       ]
     },
     {
-      "source_key": "main:0560",
-      "row_fingerprint": "e414714fe6f4be6ea256f4be88d7e4f88302e1cc2537631cc6df4acfad0a8e4d",
+      "source_key": "main:0562",
+      "row_fingerprint": "2284891dd29176d6982a44e9b2b025387cf366e9f22783365e7dad0876ab7a49",
       "disposition": {
         "kind": "published",
         "entry_id": "the-ascent"
@@ -7405,32 +7439,32 @@
       ]
     },
     {
-      "source_key": "main:0561",
-      "row_fingerprint": "36c811cb52c2f14e270ef94dbeea3c1ceddda32517f53623e4f7adeb0bbbb406",
+      "source_key": "main:0563",
+      "row_fingerprint": "a89acebc6383d0a1cf83e8be0eab749a0dec44f8844a4e1235e4e292f23d1a75",
       "disposition": {
         "kind": "published",
         "entry_id": "the-axis-unseen"
       }
     },
     {
-      "source_key": "main:0562",
-      "row_fingerprint": "d85642e45dd4a6f610392eb455be2c0b4deda2e53d0291164d5beea1abad5146",
+      "source_key": "main:0564",
+      "row_fingerprint": "ab5c1f139df22e753009c68002751639d3c2c3771b3ea753795972d1a7819746",
       "disposition": {
         "kind": "published",
         "entry_id": "the-black-ice"
       }
     },
     {
-      "source_key": "main:0563",
-      "row_fingerprint": "4fc67ba9a57063ba270027b5aa536ead235c894f770a068f8b489c43374a7f04",
+      "source_key": "main:0565",
+      "row_fingerprint": "d29f0dc5fe7eeb2f4fd0de6f8bc94a604b7c9b4156448b68afe820433befce36",
       "disposition": {
         "kind": "published",
         "entry_id": "the-blood-of-dawnwalker"
       }
     },
     {
-      "source_key": "main:0564",
-      "row_fingerprint": "4d006b168378593920c7b422eb8c16cda24579410a8bae2d2032977f8ed48599",
+      "source_key": "main:0566",
+      "row_fingerprint": "ce82cfba042820a88cfa5b2d5a755138f9dba623f248551ea5e06ac3655ed3d6",
       "disposition": {
         "kind": "published",
         "entry_id": "the-callisto-protocol"
@@ -7446,8 +7480,8 @@
       ]
     },
     {
-      "source_key": "main:0565",
-      "row_fingerprint": "e524428728cc937a481dcf429f89660749888c4c58396d272334c883ece3039e",
+      "source_key": "main:0567",
+      "row_fingerprint": "4d8d80319fac67b5c4b1102df478befada88b58e3d73a5913cb93044bd536681",
       "disposition": {
         "kind": "published",
         "entry_id": "the-casting-of-frank-stone"
@@ -7463,8 +7497,8 @@
       ]
     },
     {
-      "source_key": "main:0566",
-      "row_fingerprint": "ffe42010a7c51694ab53785ca4164883aa68e9099028a941e7229501ce686782",
+      "source_key": "main:0568",
+      "row_fingerprint": "d2f9bcc63e2d9b852e1b8e172a2ea0cdc781cff47ce7838cc7f01f4cd2b02089",
       "disposition": {
         "kind": "published",
         "entry_id": "the-chant"
@@ -7480,16 +7514,16 @@
       ]
     },
     {
-      "source_key": "main:0567",
-      "row_fingerprint": "0c02d8fd803e1d1dcdb31f8013defc0533463acb2b9958bf29c4eccd13d4ff44",
+      "source_key": "main:0569",
+      "row_fingerprint": "2d81d3b7e82e5fbd7555f9a238b3d89cc95e004438de586d5ee656c4f77cc09b",
       "disposition": {
         "kind": "published",
         "entry_id": "the-diofield-chronicle"
       }
     },
     {
-      "source_key": "main:0568",
-      "row_fingerprint": "0820abd4b1686fd057858e7e7ba338cfe039b6fcbedd469ccf3c98c34264d56a",
+      "source_key": "main:0570",
+      "row_fingerprint": "b6b30187b6a55e290330061619e2c219e9bfc762d6a5ae2b6f0c90f6200a8063",
       "disposition": {
         "kind": "published",
         "entry_id": "the-elder-scrolls-iv-oblivion-remastered"
@@ -7505,24 +7539,24 @@
       ]
     },
     {
-      "source_key": "main:0569",
-      "row_fingerprint": "43904d3067470e1d7c189c6bda1bc492673e933313b3ebfec4069e8aa7bf1b53",
+      "source_key": "main:0571",
+      "row_fingerprint": "1787a4e829bb27ee370795bed8e2bf031ec0982dd23eb7a7591bac042210bcdf",
       "disposition": {
         "kind": "published",
         "entry_id": "the-elder-scrolls-v-skyrim-special-edition"
       }
     },
     {
-      "source_key": "main:0570",
-      "row_fingerprint": "94e58eb1c72b69f1f6ca9b5d30f7529505b1887d1395553cf853a372f6f0291f",
+      "source_key": "main:0572",
+      "row_fingerprint": "33790ec44e7faed04b7eb8fd2f5adcd2902ff6607aaa6856a61d8f0e5645c21e",
       "disposition": {
         "kind": "published",
         "entry_id": "the-first-berserker-khazan"
       }
     },
     {
-      "source_key": "main:0571",
-      "row_fingerprint": "7076f8f3d45ecd24e645a6804c90dffb72afa5617ad80081e74a14f34a2adc80",
+      "source_key": "main:0573",
+      "row_fingerprint": "c5f468f3b79e559951ef1a1383282f13946c0112643b9d622093fd470b2652bf",
       "disposition": {
         "kind": "published",
         "entry_id": "the-hollow-complex-demo"
@@ -7538,8 +7572,8 @@
       ]
     },
     {
-      "source_key": "main:0572",
-      "row_fingerprint": "079b239833ad158084c95e795672da1be96048ec0f3aad28b72fb98e8ac0d30a",
+      "source_key": "main:0574",
+      "row_fingerprint": "a440c6981daf3bd1cc1b9671db8393b06fe947e956d6461dcac0ed790bb0a3f4",
       "disposition": {
         "kind": "published",
         "entry_id": "the-invincible"
@@ -7555,8 +7589,8 @@
       ]
     },
     {
-      "source_key": "main:0573",
-      "row_fingerprint": "3b8069f1f65cd4fb9b6218fa2e9da73e6e35d32be0b862fa461e2d224c36c6b5",
+      "source_key": "main:0575",
+      "row_fingerprint": "d8a2ada9aae38c4497e0ff4e00ba25755b5155cfe30a46d4f6d89fe4eeb4fc4c",
       "disposition": {
         "kind": "published",
         "entry_id": "the-joy-of-creation"
@@ -7572,72 +7606,72 @@
       ]
     },
     {
-      "source_key": "main:0574",
-      "row_fingerprint": "9cd3428a731f1a96135fcdba97ead3bf09138e1d4e4a285897a84ce81ba215e7",
+      "source_key": "main:0576",
+      "row_fingerprint": "6faca5844a55d24d79c468f630cb308f08506f9805ba5ec3035972a47dc82534",
       "disposition": {
         "kind": "published",
         "entry_id": "the-killing-antidote"
       }
     },
     {
-      "source_key": "main:0575",
-      "row_fingerprint": "14132eec6943294b7729a20876cb591aeb1602868f5943677d7c7c7d6bae2a1c",
+      "source_key": "main:0577",
+      "row_fingerprint": "fef292c53ec4dd86addd250429eff45dc6770e32a41d7b6223f8890ff6608757",
       "disposition": {
         "kind": "published",
         "entry_id": "the-last-caretaker"
       }
     },
     {
-      "source_key": "main:0576",
-      "row_fingerprint": "da22aca13ca7cf81b14dec6daef275674e9bebdb8a9398adf668e6c747786bbd",
+      "source_key": "main:0578",
+      "row_fingerprint": "78ef9e22496703a5a07dff17edf9c698edabbc7a7f07203b4cae436eab3d1891",
       "disposition": {
         "kind": "published",
         "entry_id": "the-last-of-us-part-i"
       }
     },
     {
-      "source_key": "main:0577",
-      "row_fingerprint": "025388e26f83e6d561322c6f69d6dd8c445ca6e8518eea2d2212b3049d6c51ed",
+      "source_key": "main:0579",
+      "row_fingerprint": "9e7ba67ebb06330ed94b555d074cfe624dfcf2df5c1ca7a0bb78467ab199cfa7",
       "disposition": {
         "kind": "published",
         "entry_id": "the-last-of-us-part-ii-remastered"
       }
     },
     {
-      "source_key": "main:0578",
-      "row_fingerprint": "ea8adebbcda51113b7850ab75c1cc9d1cb8841f346d566b9184420667b6c2311",
+      "source_key": "main:0580",
+      "row_fingerprint": "2ba3d40f9df31bfd1c10173fe37ce3de64151236c820d6193609d40d66e7f03a",
       "disposition": {
         "kind": "published",
         "entry_id": "the-last-oricru"
       }
     },
     {
-      "source_key": "main:0579",
-      "row_fingerprint": "e72b91f07405a8454b8a243d9420d2089b72c6d1829bd725de3aa6e401cc717b",
+      "source_key": "main:0581",
+      "row_fingerprint": "0d342fffb09ac4b48f6d3dd63d8b9e3b5b36c7ad63f3b4580b78fb28257bac2a",
       "disposition": {
         "kind": "published",
         "entry_id": "trails-through-daybreak-1-2-d2"
       }
     },
     {
-      "source_key": "main:0580",
-      "row_fingerprint": "88e418540a9cc27c82094e48ce5e90ba0f6f68c5dd46309cb9b45467fbfe07bd",
+      "source_key": "main:0582",
+      "row_fingerprint": "3e163d550fc8ac1c30a3c20b9edc3d099dc50853499893e72b4aa87a8ec54840",
       "disposition": {
         "kind": "published",
         "entry_id": "the-lord-of-the-rings-gollum"
       }
     },
     {
-      "source_key": "main:0581",
-      "row_fingerprint": "8a3f231277ed3ba04f31c698f27a95efa19f5d7b3108d93aa9ab7679e0e49ef8",
+      "source_key": "main:0583",
+      "row_fingerprint": "3e075f46e4db6b0a21243eec5d3057258f33dabe156f56d56aa2f5122447fdae",
       "disposition": {
         "kind": "published",
         "entry_id": "the-lord-of-the-rings-return-to-moria"
       }
     },
     {
-      "source_key": "main:0582",
-      "row_fingerprint": "ef3b2389390f4db61fd6586a718b2a138653216d775bb6da8a443fe3f5a60baa",
+      "source_key": "main:0584",
+      "row_fingerprint": "22cf66a3c196bd3302c185f0f8f9fc44d5666cab676750f6b1e151dd5c14fb01",
       "disposition": {
         "kind": "published",
         "entry_id": "the-medium"
@@ -7653,8 +7687,8 @@
       ]
     },
     {
-      "source_key": "main:0583",
-      "row_fingerprint": "ae46d5cd70ab1536fdb1f35330ee0aa9e11d89da63a79bdd44c8e6a094aaf2cb",
+      "source_key": "main:0585",
+      "row_fingerprint": "82fbc3b8b01526e9b61991bdcfd31d6a3cff294d04fc99f8faa7ab1463c6b81c",
       "disposition": {
         "kind": "published",
         "entry_id": "the-midnight-walk"
@@ -7670,16 +7704,16 @@
       ]
     },
     {
-      "source_key": "main:0584",
-      "row_fingerprint": "9798f1cbeef46e0f643762b6751b116ade478e3410eb440f904f4e973f7afe9e",
+      "source_key": "main:0586",
+      "row_fingerprint": "f1bd2635062c1e76f47301618bba55d0f465ffbbe21975e271d4ebaa33378f27",
       "disposition": {
         "kind": "published",
         "entry_id": "the-mound-omen-of-cthulhu"
       }
     },
     {
-      "source_key": "main:0585",
-      "row_fingerprint": "472c925cb67892088394828a1ddfa5f3a5e2263f831b44b2db50665b0f7d3a42",
+      "source_key": "main:0587",
+      "row_fingerprint": "1c517fe109b727601eeb68151fff2a7f100a1a45d2e40e119c5d03b9798660a0",
       "disposition": {
         "kind": "published",
         "entry_id": "the-occultist"
@@ -7697,8 +7731,8 @@
       ]
     },
     {
-      "source_key": "main:0586",
-      "row_fingerprint": "118c5639e7ebbb876c6180d0d861aa2e742b34fc41b31467ebdfb81d27eb0300",
+      "source_key": "main:0588",
+      "row_fingerprint": "f6f8b0795d532a733646b78d2922d2733d674102235a4a4eacd375624a88e82e",
       "disposition": {
         "kind": "published",
         "entry_id": "the-orville-interactive-fan-experience"
@@ -7716,8 +7750,8 @@
       ]
     },
     {
-      "source_key": "main:0587",
-      "row_fingerprint": "d4a5e3f91b26d5bce2811fad41f9b15590d2de22f5d6a375c508fa1c98310ee6",
+      "source_key": "main:0589",
+      "row_fingerprint": "b2f1713a8e82d362d1509b8548c553576a19136101ca5b8bc40d88f1f124e564",
       "disposition": {
         "kind": "published",
         "entry_id": "the-other-side"
@@ -7733,24 +7767,24 @@
       ]
     },
     {
-      "source_key": "main:0588",
-      "row_fingerprint": "b3dcb98038b778f0674d7538d8ac7aebd7338059a8896c81a6908598ba600979",
+      "source_key": "main:0590",
+      "row_fingerprint": "fc4430d77b59597f163a1c2797db872fa25440c19f953969a9216134fd8bb9b1",
       "disposition": {
         "kind": "published",
         "entry_id": "the-outer-worlds-spacer-s-choice-edition"
       }
     },
     {
-      "source_key": "main:0589",
-      "row_fingerprint": "c5f69a8ce1de5b4d22c810acb56b839a7784cc3c3d35d8bbdf223362d57ef6f3",
+      "source_key": "main:0591",
+      "row_fingerprint": "4635331bb24198e17785a416c6d46c1659e463d76a27ff6850e63090509f4ad8",
       "disposition": {
         "kind": "published",
         "entry_id": "the-outer-worlds-2"
       }
     },
     {
-      "source_key": "main:0590",
-      "row_fingerprint": "8aca487df9c44adca7f8116370f776700fa55832eb510551b8e251b92082afef",
+      "source_key": "main:0592",
+      "row_fingerprint": "0aa5d44c607a9a8d15d38b692d1d7e277db0accde577d83c1021f9f962d2458a",
       "disposition": {
         "kind": "published",
         "entry_id": "the-path-into-the-abyss"
@@ -7766,32 +7800,32 @@
       ]
     },
     {
-      "source_key": "main:0591",
-      "row_fingerprint": "1917ceb980f9dfe940fbcf3ca3cb7626ab8cc78f35a2788071eb7a62eafd4405",
+      "source_key": "main:0593",
+      "row_fingerprint": "e890f80d5d83e5c136d152fd0e56daa68d0f63620a640533543cae43aef9f98e",
       "disposition": {
         "kind": "published",
         "entry_id": "the-persistence"
       }
     },
     {
-      "source_key": "main:0592",
-      "row_fingerprint": "83639ab49cff570a041cf76a94de2bc8862dc1cfbd8166a99d03473a4a67e6ec",
+      "source_key": "main:0594",
+      "row_fingerprint": "063d42e1edbeb061353b3e979f217350f9a46a525efde32f1322159b3a22a268",
       "disposition": {
         "kind": "pending_identity",
         "reason": "The prior Steam AppID 3763780 is no longer a current app; other Rift results are distinct games."
       }
     },
     {
-      "source_key": "main:0593",
-      "row_fingerprint": "a244716108626d25826b37f6ee908ae637d267a2c1c47e98686604683a5238b5",
+      "source_key": "main:0595",
+      "row_fingerprint": "ea101679d9f97ec175fdeb1f31ce07c44282f0ef535adc9bc9965a26a6a3684e",
       "disposition": {
         "kind": "published",
         "entry_id": "the-riftbreaker"
       }
     },
     {
-      "source_key": "main:0594",
-      "row_fingerprint": "f339144e0952af83f091328df8246e0aa3ced3cea59546133b52e2ecfd48d4fa",
+      "source_key": "main:0596",
+      "row_fingerprint": "c8ce504daf83454d4f7e583b868a977df6ae9d17493b036aa5842e59d53a42ce",
       "disposition": {
         "kind": "published",
         "entry_id": "the-rpg"
@@ -7807,8 +7841,8 @@
       ]
     },
     {
-      "source_key": "main:0595",
-      "row_fingerprint": "7900d79525c39af6db45f85542540e2e3cfa3eea8735053b1fb177183c4f3146",
+      "source_key": "main:0597",
+      "row_fingerprint": "c104ae38fc5100b5e3d42e114c3cef0faacec191abdaa8f7211be0ede00bfa3c",
       "disposition": {
         "kind": "published",
         "entry_id": "the-seven-deadly-sins-origin"
@@ -7824,32 +7858,32 @@
       ]
     },
     {
-      "source_key": "main:0596",
-      "row_fingerprint": "af3959b830fa611daa24b6841d83543c05cb62546379cf32fa2ac1aeaa3917c3",
+      "source_key": "main:0598",
+      "row_fingerprint": "93167cd3445423ce247783644861f8cb283c0ae77604992a7aa4d615fc51c308",
       "disposition": {
         "kind": "published",
         "entry_id": "the-sinking-city-2"
       }
     },
     {
-      "source_key": "main:0597",
-      "row_fingerprint": "f6f51f299a7c992c2f91914861410873f0014a8af2f57eaeb734f9f31856a729",
+      "source_key": "main:0599",
+      "row_fingerprint": "a6907193b52d73bd198650d4f6e9f66359b50dc1db1f8b3ebbd10fb5a89f1bca",
       "disposition": {
         "kind": "published",
         "entry_id": "the-sinking-city"
       }
     },
     {
-      "source_key": "main:0598",
-      "row_fingerprint": "18a14e8e3a86b43ea541076d254ef3e4f10beedee23488131da2d0bf6c98e727",
+      "source_key": "main:0600",
+      "row_fingerprint": "17faaa20a2b4d274850f4ebae242838f18e7e68a006b9e61988788c2d6f67e6f",
       "disposition": {
         "kind": "published",
         "entry_id": "the-talos-principle-reawakened"
       }
     },
     {
-      "source_key": "main:0599",
-      "row_fingerprint": "754ab86438b2995e5823732bb6c04403aa72a4b0d40c24ad95f387ae6868cea0",
+      "source_key": "main:0601",
+      "row_fingerprint": "a21ccf70801db992c9dcc9271f0688ded829e93a959586c92d62e77da3c06973",
       "disposition": {
         "kind": "published",
         "entry_id": "the-talos-principle-2"
@@ -7865,8 +7899,8 @@
       ]
     },
     {
-      "source_key": "main:0600",
-      "row_fingerprint": "bd828313912638ef608cdf1343c39447f7c5a486a83f7dfeb7c617ff11aa37fc",
+      "source_key": "main:0602",
+      "row_fingerprint": "4c1827711de30bc85b1f8c7cc85db86b6a69ee75caea3ed36f06cc21ab174b25",
       "disposition": {
         "kind": "published",
         "entry_id": "the-thaumaturge"
@@ -7882,8 +7916,8 @@
       ]
     },
     {
-      "source_key": "main:0601",
-      "row_fingerprint": "eedc3035f60adc8b709ccb2d794c27227128e12185e25e0b5380bde9e2a89b19",
+      "source_key": "main:0603",
+      "row_fingerprint": "c66af09e15758f8fc38ad0c93b8e97bcad6232fdac199dd45ba3131d20ee6cbe",
       "disposition": {
         "kind": "pending_identity",
         "reason": "No verified exact match target or executable observation is available."
@@ -7899,16 +7933,16 @@
       ]
     },
     {
-      "source_key": "main:0602",
-      "row_fingerprint": "e67c653148b3345c316b6645540ce7d31275cc24ea7e68670fc3c985b831ef9b",
+      "source_key": "main:0604",
+      "row_fingerprint": "fb714b13726c19a6e483360599977e9e141be1fa872f692009830f9c7e6d9cba",
       "disposition": {
         "kind": "published",
         "entry_id": "the-witcher-3"
       }
     },
     {
-      "source_key": "main:0603",
-      "row_fingerprint": "6a71c146a6977aa4bfaedbd675e84cafc7136ab9dd80fe8830fbc912fd36e120",
+      "source_key": "main:0605",
+      "row_fingerprint": "b2633c82846482b60784714c3b25623368bc3567d7cad6e122bbbf408531ab9c",
       "disposition": {
         "kind": "published",
         "entry_id": "thiefs-shelter"
@@ -7924,40 +7958,40 @@
       ]
     },
     {
-      "source_key": "main:0604",
-      "row_fingerprint": "b4715b7abd167fd8cd145f3d5c1a78f5d2975eee7ec403136ed106d6b91849d7",
+      "source_key": "main:0606",
+      "row_fingerprint": "dcc4435682debaf36662067a41acf77a4cd3601256af517a77e29889ecd0f40f",
       "disposition": {
         "kind": "published",
         "entry_id": "thymesia"
       }
     },
     {
-      "source_key": "main:0605",
-      "row_fingerprint": "e741e623b1fd028ee75925326a721729be03d3a356ab008153b219f9c74f1db1",
+      "source_key": "main:0607",
+      "row_fingerprint": "9ee72f50647c944f72d3b16c54d271479e486405595f7b57166990ee3590d2dc",
       "disposition": {
         "kind": "published",
         "entry_id": "time-breaker"
       }
     },
     {
-      "source_key": "main:0606",
-      "row_fingerprint": "dcaf2e73a34013a9227b1300f7065839079fdf1bffd242035c64058681f25b30",
+      "source_key": "main:0608",
+      "row_fingerprint": "611a64a38b9868fa9f36591aabec14d757584074f02006f285003f62a70fc69a",
       "disposition": {
         "kind": "published",
         "entry_id": "tiny-tina-s-wonderlands"
       }
     },
     {
-      "source_key": "main:0607",
-      "row_fingerprint": "45c5fcb507c3c1d9166c7075ddd9029cad1106ed550beab66a0dcf3ef4f10f90",
+      "source_key": "main:0609",
+      "row_fingerprint": "53b40b2e9ea3b5ec8d0892546f2d3db129012cf919ea03fb17bb73de1493f2d3",
       "disposition": {
         "kind": "published",
         "entry_id": "titan-station"
       }
     },
     {
-      "source_key": "main:0608",
-      "row_fingerprint": "4cd0114ce8e1f820cfb9cc6887a28d5768f0d020aea19decbdf1fa6c60928825",
+      "source_key": "main:0610",
+      "row_fingerprint": "0fc8cc43135f66a085e3d2c8353e74c77b820f3cd9cd8925a52be711d30de9d7",
       "disposition": {
         "kind": "published",
         "entry_id": "titan-quest-ii"
@@ -7973,24 +8007,24 @@
       ]
     },
     {
-      "source_key": "main:0609",
-      "row_fingerprint": "b21defc980cdda75ef3f66867811e52ad85af2f3cd7e2e417cbfc03b030de38e",
+      "source_key": "main:0611",
+      "row_fingerprint": "c6c3e07f6941fb3dc937213e58520938099ff344e31142f708ab7b7031017b80",
       "disposition": {
         "kind": "published",
         "entry_id": "togges"
       }
     },
     {
-      "source_key": "main:0610",
-      "row_fingerprint": "151f2e6a3f4ad67c76f118b4f301e5be5886d71fdf8cbcb673ae74a415b7da5c",
+      "source_key": "main:0612",
+      "row_fingerprint": "1d32ff44f925f7609733769ff580a9a5f2cc86609e1a42dc49013e16d00bd8fc",
       "disposition": {
         "kind": "published",
         "entry_id": "tokyo-xtreme-racer"
       }
     },
     {
-      "source_key": "main:0611",
-      "row_fingerprint": "d7ad79ec09122fd208ebc36dc38987e116b437e6a66ed2acf65c2351c73a7789",
+      "source_key": "main:0613",
+      "row_fingerprint": "e9f117fe9878cfc6155a142e70b57a0ec4bc077dff86c54e66907f5c3aefda7e",
       "disposition": {
         "kind": "published",
         "entry_id": "tony-hawks-pro-skater-3-4"
@@ -8006,8 +8040,8 @@
       ]
     },
     {
-      "source_key": "main:0612",
-      "row_fingerprint": "5b495c2ea3f6e1fdf93867f599f9b086a0a5880f60f975bbf7d0a335f6fb4b8d",
+      "source_key": "main:0614",
+      "row_fingerprint": "eaaa81d7b69ab9e1e67518f1688fc0a640fc074a01e8071ade79cca92c4432cf",
       "disposition": {
         "kind": "published",
         "entry_id": "tormented-souls-2"
@@ -8023,16 +8057,16 @@
       ]
     },
     {
-      "source_key": "main:0613",
-      "row_fingerprint": "9e1544a699948d8a3618f3bb1746a84006ed1c11718442757fa054a5f6e47ec1",
+      "source_key": "main:0615",
+      "row_fingerprint": "7ff8c7add929fb91a75ef9ceffebe05f8af07410ace4ae94e2e49d85ff314e22",
       "disposition": {
         "kind": "published",
         "entry_id": "trail-out"
       }
     },
     {
-      "source_key": "main:0614",
-      "row_fingerprint": "16d0a41165c4b39ac44fbaf25508f7d67084ed2ef69cda3e40bdd9bd10c79c81",
+      "source_key": "main:0616",
+      "row_fingerprint": "3247f208f5e94bb9612126812e56a359648202868cf2b71c448779cdf287870e",
       "disposition": {
         "kind": "published",
         "entry_id": "trails-in-the-sky-1st-chapter"
@@ -8050,8 +8084,8 @@
       ]
     },
     {
-      "source_key": "main:0615",
-      "row_fingerprint": "45f4b72129357b3783d63fc7fe9d9116e19a5765e347e3081d0a1aad33ce1194",
+      "source_key": "main:0617",
+      "row_fingerprint": "ff81d3067902d34b492bb4c2210324e5f3276589e34224d2a9f2d6d1e7efc0bf",
       "disposition": {
         "kind": "pending_identity",
         "reason": "No verified exact match target or executable observation is available."
@@ -8067,8 +8101,8 @@
       ]
     },
     {
-      "source_key": "main:0616",
-      "row_fingerprint": "975d485d6eafcd65fb4e1e68c17cee92fe8b7ae8f74e5104b286f4b1737c3f38",
+      "source_key": "main:0618",
+      "row_fingerprint": "7da87e98970a5621aa3333c8d802716ca43ccf20222f4628a0b1bd5b66a3f443",
       "disposition": {
         "kind": "published",
         "entry_id": "trepang2"
@@ -8085,8 +8119,8 @@
       ]
     },
     {
-      "source_key": "main:0617",
-      "row_fingerprint": "c3475d68f5370d96bd888d12f4d2532847608fc86b4d98eaf827f72a6f513e38",
+      "source_key": "main:0619",
+      "row_fingerprint": "51505708ed315aa9e95c1eafd66a54d4252f93d54364ccf9145e2e03f02b1e3f",
       "disposition": {
         "kind": "published",
         "entry_id": "trine-5"
@@ -8102,24 +8136,24 @@
       ]
     },
     {
-      "source_key": "main:0618",
-      "row_fingerprint": "04a080139b8d2e97a5e98fc1fd6824aa506c1e21e38ec684ffea8b7e75668414",
+      "source_key": "main:0620",
+      "row_fingerprint": "e74719dacf01010bdc32d8ba86a3d840880ceae02173366e5697c0330bad49d2",
       "disposition": {
         "kind": "published",
         "entry_id": "troublemaker-2-beyond-dream"
       }
     },
     {
-      "source_key": "main:0619",
-      "row_fingerprint": "5a23a714b9e023aafeb1ea0b67b9eb27f6104501a51f6061cb6f7cc084aeef72",
+      "source_key": "main:0621",
+      "row_fingerprint": "42bae2a65588f82a83ab4556c96c9952d6f20b87a8ab44f6fd80a64784431c72",
       "disposition": {
         "kind": "published",
         "entry_id": "turbo-sloths"
       }
     },
     {
-      "source_key": "main:0620",
-      "row_fingerprint": "a8afd105d6df38700e62e4bfe91a7ce0d2e1d7610669fbc0ace6a8e4c5ba82d6",
+      "source_key": "main:0622",
+      "row_fingerprint": "34b3962450443a3f04c4e80c4a6ca1e631538cb23626c5c961a23135ee09a18d",
       "disposition": {
         "kind": "published",
         "entry_id": "twin-stones-the-journey-of-bukka"
@@ -8135,48 +8169,48 @@
       ]
     },
     {
-      "source_key": "main:0621",
-      "row_fingerprint": "4f0f81c409ca7a179c6333aea41ecb459f3a3319cbab8b95b08a88814378586c",
+      "source_key": "main:0623",
+      "row_fingerprint": "c620093d149f3b0cc4d174dc5299fb7092fcac83089f3f6fe06d28a01a22aad1",
       "disposition": {
         "kind": "published",
         "entry_id": "uboat"
       }
     },
     {
-      "source_key": "main:0622",
-      "row_fingerprint": "9e910014dc6cd0f9952aa8cd9e5192596870db8b7a65f12c9feaa90d58a938a2",
+      "source_key": "main:0624",
+      "row_fingerprint": "c90cffeadcca1cd98cffa7e901c8aa0f8fe1c8bfa09896bfb9248cfa5f3e6c23",
       "disposition": {
         "kind": "published",
         "entry_id": "undertaker"
       }
     },
     {
-      "source_key": "main:0623",
-      "row_fingerprint": "3269ac278d368ef4be2f87cea040aef95c73f7a82a2656fbb0f0cab1b5c32997",
+      "source_key": "main:0625",
+      "row_fingerprint": "92017b2d479368ad552fadf691782fbe0a714b81094d4495ed4e54c58a1d3674",
       "disposition": {
         "kind": "published",
         "entry_id": "uncharted-legacy-of-thieves-collection"
       }
     },
     {
-      "source_key": "main:0624",
-      "row_fingerprint": "baa77f538684b8e8c10e014a891027d5bcaeb796efa80fccbe8267e83a1d44e4",
+      "source_key": "main:0626",
+      "row_fingerprint": "2c2ceaba216e361fa974979a23b5bf3e5722d75974282c1c1ac7de2327eae820",
       "disposition": {
         "kind": "published",
         "entry_id": "unholy"
       }
     },
     {
-      "source_key": "main:0625",
-      "row_fingerprint": "fa5583d6d093fe8de357fa9a394d5102254def3672e35c04ee6212f381d93123",
+      "source_key": "main:0627",
+      "row_fingerprint": "c6421357c998cb02a785249775d3fdf1626265a8cb6e88fbcb132bc8abe8b74f",
       "disposition": {
         "kind": "published",
         "entry_id": "unknown-9-awakening"
       }
     },
     {
-      "source_key": "main:0626",
-      "row_fingerprint": "eadfdb5b4872989553d9e56fdb3d84fdf0fbfcb34e290d2843a96024316ff6e1",
+      "source_key": "main:0628",
+      "row_fingerprint": "bff72daee19cdb716b1c34ddeefaf585f4e6b1d0809b8132f66310654c59ff38",
       "disposition": {
         "kind": "published",
         "entry_id": "until-dawn"
@@ -8192,32 +8226,32 @@
       ]
     },
     {
-      "source_key": "main:0627",
-      "row_fingerprint": "1b9feeb73d38840301bb5af261dc10cc8f13442e360b2fff78153e4738704031",
+      "source_key": "main:0629",
+      "row_fingerprint": "b78ab8760e117352ff067eaccd31fa0ee38b1ab51846c2f5caac984d457030db",
       "disposition": {
         "kind": "published",
         "entry_id": "valkyrie-elysium"
       }
     },
     {
-      "source_key": "main:0628",
-      "row_fingerprint": "f971adfb2d2aa3ba2d5fe756af8d7a1ee5bc873ffb20e9c001edea5b6f670556",
+      "source_key": "main:0630",
+      "row_fingerprint": "2b91f666ac13c01f61f42891a65c179fd25f906860eaf944229281af10e81a58",
       "disposition": {
         "kind": "published",
         "entry_id": "valor-mortis"
       }
     },
     {
-      "source_key": "main:0629",
-      "row_fingerprint": "d641383e2ab66a6b845a6e964c68372e4c1fed6c1b243dc8dc4774b2d6fab6d2",
+      "source_key": "main:0631",
+      "row_fingerprint": "14348a80a8d66e5fb85d48cc709d4786f8ee43731ca3622369c8962ad4c86df3",
       "disposition": {
         "kind": "published",
         "entry_id": "vampire-the-masquerade-bloodlines-2"
       }
     },
     {
-      "source_key": "main:0630",
-      "row_fingerprint": "d5b4bd0eede51dc8abf3d971a7fc0d3617b9a05d6490a353975cdd10658e7934",
+      "source_key": "main:0632",
+      "row_fingerprint": "4f5d1ea7270705aa1225fc2a9491a0ab3148074996ce56df1b52d9d9b7bff7bd",
       "disposition": {
         "kind": "published",
         "entry_id": "vein"
@@ -8233,16 +8267,16 @@
       ]
     },
     {
-      "source_key": "main:0631",
-      "row_fingerprint": "c532a0c8665c061a660224b286b92fdf71571a7e6688386cd4f69ee3b16a0e28",
+      "source_key": "main:0633",
+      "row_fingerprint": "cd6597a2180ca41594138a0b5d3ae045907a37bc17712cc2aa224298ee4dae7f",
       "disposition": {
         "kind": "published",
         "entry_id": "venus-vacation-prism-dead-or-alive-xtreme"
       }
     },
     {
-      "source_key": "main:0632",
-      "row_fingerprint": "4fe3daaf260ec9ca48f70e0d20ccb5f533e46c2e0d53a4ad49211e4aafeb74d6",
+      "source_key": "main:0634",
+      "row_fingerprint": "0dad8283101510523d92af6bb3757936d9fa31464c0847129e415caaa9bc288e",
       "disposition": {
         "kind": "published",
         "entry_id": "vindictus-defying-fate"
@@ -8258,16 +8292,16 @@
       ]
     },
     {
-      "source_key": "main:0633",
-      "row_fingerprint": "4d4b601fd99f9417974c93df0d7755fdf06156aac94bebbaa3a47b613366b9ae",
+      "source_key": "main:0635",
+      "row_fingerprint": "73979dae4d2356a7c91e152a30c5bb4c5a8925e9aefe58d4fb9e6da63707f966",
       "disposition": {
         "kind": "published",
         "entry_id": "virtua-fighter-5-revo-world-stage"
       }
     },
     {
-      "source_key": "main:0634",
-      "row_fingerprint": "1bcc4b57a7a73d4b644cf077e621a23fa7077708b623a811cd7f92317b5eff46",
+      "source_key": "main:0636",
+      "row_fingerprint": "dd1565cd2af5c6617cc876480b07a6b078594e70f7757897c176c5b48e1ff735",
       "disposition": {
         "kind": "published",
         "entry_id": "visions-of-mana"
@@ -8283,24 +8317,24 @@
       ]
     },
     {
-      "source_key": "main:0635",
-      "row_fingerprint": "53bd48c246618901aeabb7a0ccdee22aebb4b25b2d5d81f47c23ccd619a7059e",
+      "source_key": "main:0637",
+      "row_fingerprint": "a6d1b74a5a6e39a815c412b901337f7509ef0fd7dbd32ff6105ac78ae17a35b0",
       "disposition": {
         "kind": "published",
         "entry_id": "vladik-brutal"
       }
     },
     {
-      "source_key": "main:0636",
-      "row_fingerprint": "1b70ba3288d9665dc282aa8a7674c6424d9bffc5d8c2fb06d74a96d99e98cff0",
+      "source_key": "main:0638",
+      "row_fingerprint": "43fbe5e7882e91d4be19a6ee60171ff75d405214b2a317797da6b1dc5d97527b",
       "disposition": {
         "kind": "published",
         "entry_id": "void-breaker"
       }
     },
     {
-      "source_key": "main:0637",
-      "row_fingerprint": "4bdcfb3173c92440f510b6d993d106a856e8d6f04892df5f411dba590b282068",
+      "source_key": "main:0639",
+      "row_fingerprint": "0259411bb66163611037dde4273d1713f984c77624753ad303af44c51e7076a9",
       "disposition": {
         "kind": "published",
         "entry_id": "voidtrain"
@@ -8316,8 +8350,8 @@
       ]
     },
     {
-      "source_key": "main:0638",
-      "row_fingerprint": "48e3a26633060fe572be05feaedbed8108f897ec33120d994e4c7c3f3b5854ab",
+      "source_key": "main:0640",
+      "row_fingerprint": "8014149a50f6c4e2c7dae9da4f8008c26436cab2691c61e516b2f50ca7ae60d1",
       "disposition": {
         "kind": "published",
         "entry_id": "voin"
@@ -8333,8 +8367,8 @@
       ]
     },
     {
-      "source_key": "main:0639",
-      "row_fingerprint": "eed9e139e040613da643f98f4775c0145be2bae7c4016032bc1d5d76ed1c6474",
+      "source_key": "main:0641",
+      "row_fingerprint": "dcb1381ec498037315d96ae21fade2f91b5674ea524e738085285249f7875682",
       "disposition": {
         "kind": "published",
         "entry_id": "voodoo-fishin"
@@ -8350,32 +8384,49 @@
       ]
     },
     {
-      "source_key": "main:0640",
-      "row_fingerprint": "65768373566e0b4d36ae6ea4054455a73f1b8ffb872a5ff7acd79da246126681",
+      "source_key": "main:0642",
+      "row_fingerprint": "7f3517b2e9e4b2bbb2d56aafe6bb2c1679b37af8d102b1c3de6bb572331e1f17",
       "disposition": {
         "kind": "published",
         "entry_id": "voyagers-of-nera"
       }
     },
     {
-      "source_key": "main:0641",
-      "row_fingerprint": "1842c464cd53195a8d14f7fb4efc94a5b9c588e32b0d968550b1a17e12220c6e",
+      "source_key": "main:0643",
+      "row_fingerprint": "f184289e97cc4f1f15b8bc6a0db957351d0830ede508ca2a0d90eaae41c8944e",
       "disposition": {
         "kind": "published",
         "entry_id": "wanted-dead"
       }
     },
     {
-      "source_key": "main:0642",
-      "row_fingerprint": "005eca05ac9737198b99b1dae919ea88535966faa3862fc151a1ebd29e49e603",
+      "source_key": "main:0644",
+      "row_fingerprint": "705cbcb2a2071c7408ddec2adc88aa4c13fe80ca6677bc8117582f0f89732122",
       "disposition": {
         "kind": "published",
         "entry_id": "warhammer-40000-darktide"
       }
     },
     {
-      "source_key": "main:0643",
-      "row_fingerprint": "612c0047f25d9bfa40964203d8e0f6491e5b1d84036b0478c04a17d36ef0aacb",
+      "source_key": "main:0645",
+      "row_fingerprint": "7e11b2dfc4c4b71cd04cbd9a356990cf7f1ac402f2eecae38b9cb5a67f990fd5",
+      "disposition": {
+        "kind": "published",
+        "entry_id": "warhammer-40-000-dawn-of-war-iv"
+      },
+      "notes": [
+        {
+          "fingerprint": "e80e8059080b631f495ca85ab48de2ffcf34ed0674e9444a0f224d0fc79474f1",
+          "disposition": {
+            "kind": "guidance",
+            "message_ids": ["optiscaler-warhammer-40-000-dawn-of-war-iv-dlss-spoofing"]
+          }
+        }
+      ]
+    },
+    {
+      "source_key": "main:0646",
+      "row_fingerprint": "25f5fdf7121433146ef365877a2680293ff09240b0811e996cf75fd4b9833fec",
       "disposition": {
         "kind": "published",
         "entry_id": "warhammer-40-000-space-marine-2"
@@ -8391,16 +8442,16 @@
       ]
     },
     {
-      "source_key": "main:0644",
-      "row_fingerprint": "e9fffd2e77e022d24e0fc1e98b647b1aceff4b49dfc7b0cb41d02af586468aab",
+      "source_key": "main:0647",
+      "row_fingerprint": "a61b627f38a567484572d31d35cd16fcb8b88b9bbd180b271c43324bf06f9e87",
       "disposition": {
         "kind": "published",
         "entry_id": "watch-dogs-legion"
       }
     },
     {
-      "source_key": "main:0645",
-      "row_fingerprint": "270e24f4fc6615ce389a24c5f045b29bdf11a2d00cd8554cdd216b3d8cfcb734",
+      "source_key": "main:0648",
+      "row_fingerprint": "e578b834f84a4a59a6e63827920a245a05e7e4f33402e8b780c7c3ee4cc60122",
       "disposition": {
         "kind": "published",
         "entry_id": "way-of-the-hunter"
@@ -8416,24 +8467,24 @@
       ]
     },
     {
-      "source_key": "main:0646",
-      "row_fingerprint": "9378a36b9b98aec64c60fe34af547f3c1acc517bc4fdc7275242c8afb6c8834a",
+      "source_key": "main:0649",
+      "row_fingerprint": "e95e66336dc9df41e94af396d69a5c64885c398eb130073233f15bae32c53ec9",
       "disposition": {
         "kind": "published",
         "entry_id": "wayfinder"
       }
     },
     {
-      "source_key": "main:0647",
-      "row_fingerprint": "306a132d427ed51f0f829d20266b14bfb07f6e0335fa6c23ca7046a9bb193b09",
+      "source_key": "main:0650",
+      "row_fingerprint": "5266c000a1fa000c2b2d8cbde1920f43fef20fb3e35ee7e0bab57792bf9a0698",
       "disposition": {
         "kind": "published",
         "entry_id": "welcome-to-paradize"
       }
     },
     {
-      "source_key": "main:0648",
-      "row_fingerprint": "b51f45854ea34b7be05c1452780f53a8372832c1fdcb4e14a9d352405234b3fc",
+      "source_key": "main:0651",
+      "row_fingerprint": "d17936f98ef8a5c64722760d0fb528a5f7dd57a494822344c9f5ffbf6b4483a9",
       "disposition": {
         "kind": "published",
         "entry_id": "welcome-to-the-game-iii"
@@ -8449,8 +8500,8 @@
       ]
     },
     {
-      "source_key": "main:0649",
-      "row_fingerprint": "38a1df5ca026fc34edc57d83ffa187c50d19340c156982c537b917570b1e8b1b",
+      "source_key": "main:0652",
+      "row_fingerprint": "ef17c2ae24bd6dba07ed17fccc4e5a2c8a33eec492c303872ffeb7edd003df03",
       "disposition": {
         "kind": "published",
         "entry_id": "werewolf-the-inner-beast"
@@ -8466,8 +8517,8 @@
       ]
     },
     {
-      "source_key": "main:0650",
-      "row_fingerprint": "5948355e54d058e994b712e09d32daf9c567c7c3b0b57f08fa3bec093261bf3b",
+      "source_key": "main:0653",
+      "row_fingerprint": "5963962efefdf656352b26807adbf53b70835a856b11122f1be243712e5ee701",
       "disposition": {
         "kind": "published",
         "entry_id": "we-were-here-tomorrow-demo"
@@ -8483,33 +8534,33 @@
       ]
     },
     {
-      "source_key": "main:0651",
-      "row_fingerprint": "45c58a5a2161c2175aabedc6d9d56f86690fe6583136fefda0d448fe07ae5c8e",
+      "source_key": "main:0654",
+      "row_fingerprint": "500ab3b84fdcb1bfc708644a302532bbd59f5a4e5be11e96a6dc6f6ff62f5ea8",
       "disposition": {
         "kind": "published",
         "entry_id": "where-winds-meet"
       },
       "notes": [
         {
-          "fingerprint": "47fca16456f394213ab2f1569ba95b12918512ae915ed3e92eb3974b0c697af3",
+          "fingerprint": "d6d91dc367ac1aace6cc0bd9a7ef996a5c03e19d9674fe9f29059e3ebcac37ee",
           "disposition": {
-            "kind": "typed_policy",
-            "reason": "The exact dxgi.dll installation directive is represented by the default proxy policy; the generic online-risk and spoofing caveats provide no additional bounded policy."
+            "kind": "omitted",
+            "reason": "Anti-cheat handling is centralized, and the spoofing caveat and missing compatibility subpage provide no additional bounded policy."
           }
         }
       ]
     },
     {
-      "source_key": "main:0652",
-      "row_fingerprint": "c255f6c2aca3f0d698ff0d6f39b6c0e918b039f16b7bbf5ff62db6f7a204998a",
+      "source_key": "main:0655",
+      "row_fingerprint": "786556d47e5c312800ac09a82681d9d41af4d403ae549a2c892611f766e80e67",
       "disposition": {
         "kind": "published",
         "entry_id": "whiskerwood"
       }
     },
     {
-      "source_key": "main:0653",
-      "row_fingerprint": "7708b26e28956efeb98376f67c4976bb68d59776a9002e25e07173ea3a65699d",
+      "source_key": "main:0656",
+      "row_fingerprint": "19f380b9a23b947cef02dac0211679e43dfdc99bf515b98173ea80ce4c86ff14",
       "disposition": {
         "kind": "published",
         "entry_id": "wicked-island"
@@ -8525,8 +8576,8 @@
       ]
     },
     {
-      "source_key": "main:0654",
-      "row_fingerprint": "7c82a2549be6e7e8d75435d31ae5a08eb46f6624e6d11cc999f709f647f20133",
+      "source_key": "main:0657",
+      "row_fingerprint": "ea10d6531d303f922b1d540efc88914b172537749cdb5d877d3708655c370282",
       "disposition": {
         "kind": "published",
         "entry_id": "wild-hearts"
@@ -8542,24 +8593,24 @@
       ]
     },
     {
-      "source_key": "main:0655",
-      "row_fingerprint": "e1cb4cf4c21c1c2e7fd24abc4f7e64301e8df1c9bdb7e264662b02c452acbb81",
+      "source_key": "main:0658",
+      "row_fingerprint": "58412b7d920dcc3de69302d71aef86ca291540e2bd3d076efc90d43027b09a6b",
       "disposition": {
         "kind": "published",
         "entry_id": "will-follow-the-light"
       }
     },
     {
-      "source_key": "main:0656",
-      "row_fingerprint": "8716a223e0f93cfc986ac77c831696de58aeba9591a64dd3723104696001d374",
+      "source_key": "main:0659",
+      "row_fingerprint": "b2941acce809dc3fb98b819e002cd44d9445f7362e47e98f7fa445b5d8c0ecd3",
       "disposition": {
         "kind": "published",
         "entry_id": "windrose"
       }
     },
     {
-      "source_key": "main:0657",
-      "row_fingerprint": "e7a1e1a4ac358b4eb0c48bf2fce3b852b23d80d4388ab0447286725118edabd7",
+      "source_key": "main:0660",
+      "row_fingerprint": "e51958f30392abb246a2015a08897684ec296a969165461ea3ce2d3673a490c6",
       "disposition": {
         "kind": "published",
         "entry_id": "winemaker-simulator"
@@ -8575,24 +8626,24 @@
       ]
     },
     {
-      "source_key": "main:0658",
-      "row_fingerprint": "4f7f7a740883c93c8d50217a78b5b79cdcab7b56afd89adb2efdabe6fcf7b3a9",
+      "source_key": "main:0661",
+      "row_fingerprint": "18edcd359e7bb12e37c5c1a6dae06192c367329ab4d9f2b2b010132dcc243c30",
       "disposition": {
         "kind": "published",
         "entry_id": "witchfire"
       }
     },
     {
-      "source_key": "main:0659",
-      "row_fingerprint": "b750a61982db2a3f35b9c0521a3a6a7af2599c53ae0cd1c0fc4edfc597673d12",
+      "source_key": "main:0662",
+      "row_fingerprint": "780daeeeda2c38bf46a30bd3582e7a384c1ea358a2b353264dd0019baeea23af",
       "disposition": {
         "kind": "published",
         "entry_id": "wo-long-fallen-dynasty"
       }
     },
     {
-      "source_key": "main:0660",
-      "row_fingerprint": "45d96c9d6f9a85be8ce94ecab026c0c3c6cca239cfe59c7049af7b10bf9383d6",
+      "source_key": "main:0663",
+      "row_fingerprint": "16b42f2ff6e9f9e8bedc643b9a81b01d1044a8d2db384833b33a3e3bb191a4d9",
       "disposition": {
         "kind": "published",
         "entry_id": "wolfenstein-youngblood"
@@ -8608,8 +8659,8 @@
       ]
     },
     {
-      "source_key": "main:0661",
-      "row_fingerprint": "ca019cfdbc2f05c437d38cf032ece220b4c108bf8829e018f1b4479355d2720a",
+      "source_key": "main:0664",
+      "row_fingerprint": "eb1b8091395f59857d4fbe7e0d09751b1906813e82a39643fbf6ce1eca04593a",
       "disposition": {
         "kind": "published",
         "entry_id": "wonder-ball"
@@ -8625,24 +8676,24 @@
       ]
     },
     {
-      "source_key": "main:0662",
-      "row_fingerprint": "77b7049717f784617bb221295d5521cc0391192144eda8953781e2d3ba978b5c",
+      "source_key": "main:0665",
+      "row_fingerprint": "7a8391f839533aa7df980726ec5f4e76d3500bafa2c4cb7da8094c58a7a06f74",
       "disposition": {
         "kind": "published",
         "entry_id": "world-war-z"
       }
     },
     {
-      "source_key": "main:0663",
-      "row_fingerprint": "dca9ab602123d930d93c8763d6e343dc6707b064570ea3f61e45ab7a0d8db8fb",
+      "source_key": "main:0666",
+      "row_fingerprint": "d935849ddea87ee6f85d3b56854062cb055d2000e7e8f658052f820744c53156",
       "disposition": {
         "kind": "published",
         "entry_id": "wrc-generations"
       }
     },
     {
-      "source_key": "main:0664",
-      "row_fingerprint": "2004bc13541956775541a9f518797c59344ad58cc6a577eb57192648c6b7791c",
+      "source_key": "main:0667",
+      "row_fingerprint": "896328ba5fdd77cd49dc9c550efc373d506931a46bed5741886d3143c937a6e4",
       "disposition": {
         "kind": "published",
         "entry_id": "wreckfest-2"
@@ -8658,24 +8709,24 @@
       ]
     },
     {
-      "source_key": "main:0665",
-      "row_fingerprint": "002d7586d30b726d0b25cebebd1d4e5fc5d5719e3d7117f71d69b156859d1481",
+      "source_key": "main:0668",
+      "row_fingerprint": "70939fc85589ca3a0c61b8eb64b0a36112f7005bed9219d56a1ae5244ddb5180",
       "disposition": {
         "kind": "published",
         "entry_id": "wrench"
       }
     },
     {
-      "source_key": "main:0666",
-      "row_fingerprint": "15621e787187803ee19a62a760a4450ae7fc67de1ba224b64106af64aae3a2ce",
+      "source_key": "main:0669",
+      "row_fingerprint": "54c72e5859d1bf0d63ffa5566efa1477f03a1147090cf1eb9a2e7041c530af28",
       "disposition": {
         "kind": "published",
         "entry_id": "wuchang-fallen-feathers"
       }
     },
     {
-      "source_key": "main:0667",
-      "row_fingerprint": "126213e47d2f3d18a63a602ab46c7b574aa40166a2b83b62b89e9adc44399da4",
+      "source_key": "main:0670",
+      "row_fingerprint": "c6bda25cc03b629cb0d5a62ed426afbc39ee7c5435a03604bc4518e844dc481b",
       "disposition": {
         "kind": "published",
         "entry_id": "wuthering-waves"
@@ -8691,8 +8742,8 @@
       ]
     },
     {
-      "source_key": "main:0668",
-      "row_fingerprint": "538ff30e575d207ecd7c5fdfe232715f3d344d7458a078b4019e3848fe9d4162",
+      "source_key": "main:0671",
+      "row_fingerprint": "04b4066430a0a87a664efeda7af9a8a62bc205e507636a67da4576c6adb015d4",
       "disposition": {
         "kind": "published",
         "entry_id": "xuan-yuan-sword-vii"
@@ -8708,8 +8759,8 @@
       ]
     },
     {
-      "source_key": "main:0669",
-      "row_fingerprint": "06d8a4a3079d72a31af6ffe6f4998bc2e8bd5d5cc5b6286b5c01a59d3f40c6b7",
+      "source_key": "main:0672",
+      "row_fingerprint": "891a4fccce8d84352b632761bd6c80e0d6dacc6154f21049e7c77a91b9579a1e",
       "disposition": {
         "kind": "published",
         "entry_id": "yet-another-zombie-survivors"
@@ -8725,8 +8776,8 @@
       ]
     },
     {
-      "source_key": "main:0670",
-      "row_fingerprint": "35a77669f44bce682314920810db00638eac053df93a5c680e8d05eb1f9b70d7",
+      "source_key": "main:0673",
+      "row_fingerprint": "4e0dcf2bf1f014323b33740953edbc73c7cc275c6ca86d4843f27ad88107d55d",
       "disposition": {
         "kind": "published",
         "entry_id": "yooka-replaylee"
@@ -8742,8 +8793,8 @@
       ]
     },
     {
-      "source_key": "main:0671",
-      "row_fingerprint": "683dabb12a1ae4c79e83752396c85d24d1bc6e22db66c2c57ea39f8b27dac951",
+      "source_key": "main:0674",
+      "row_fingerprint": "4140b2033d856c9c822f828aaad5826b1d5c4f2814a856707011abc1cc40f367",
       "disposition": {
         "kind": "published",
         "entry_id": "zenless-zone-zero"
@@ -8759,24 +8810,24 @@
       ]
     },
     {
-      "source_key": "main:0672",
-      "row_fingerprint": "8de8228c6b4465a7deb4113f0c20a4cabcddcf5dd81833668d872e10ab4f2f9c",
+      "source_key": "main:0675",
+      "row_fingerprint": "3d82d83bffec73da35bd514428a215dd9025cf76b72730b403bf9b2f83759822",
       "disposition": {
         "kind": "published",
         "entry_id": "zombieville-usa-3d"
       }
     },
     {
-      "source_key": "main:0673",
-      "row_fingerprint": "2ac9c05b827c7590a0cec02870f514955bc2604e2deca6e659eb769f1fa70350",
+      "source_key": "main:0676",
+      "row_fingerprint": "0092d83850257dc0448dff24f011005b1c95204c9bd2638ab03e953a824b284c",
       "disposition": {
         "kind": "published",
         "entry_id": "zoochosis"
       }
     },
     {
-      "source_key": "main:0674",
-      "row_fingerprint": "79d190e1014615fbe72c6d5d082cdf9c47fa514b473af0e6efeebdc1db575ccd",
+      "source_key": "main:0677",
+      "row_fingerprint": "d05ad32f26f7d09282e127a61ab22150d4bf32f06678eaceed17dba1b8bc48cc",
       "disposition": {
         "kind": "published",
         "entry_id": "zouhri-the-cursed-blood-demo"
