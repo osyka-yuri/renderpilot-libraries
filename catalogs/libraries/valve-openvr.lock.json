@@ -13030,6 +13030,113 @@
           "object_key": "libraries/legal/sha256/f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad.txt"
         }
       ]
+    },
+    {
+      "release_id": 477850019,
+      "tag": "v2.18.4",
+      "version": "2.18.4",
+      "label": null,
+      "published_at": "2026-12-11T08:02:10.000Z",
+      "tag_ref_sha": "89a78f2224fae83a99334ee87609be92daed17f1",
+      "commit_sha": "89a78f2224fae83a99334ee87609be92daed17f1",
+      "disposition": "imported",
+      "artifacts": [
+        {
+          "component": "openvr_api",
+          "architecture": "X86",
+          "repository_path": "bin/win32/openvr_api.dll",
+          "git_blob_sha1": "740d98cc13470553f53c6ef1dc328fe6b5227aa3",
+          "pe_version": "1.1.1",
+          "pe_named_exports": [
+            "LiquidVR",
+            "VRControlPanel",
+            "VRHeadsetView",
+            "VRPaths",
+            "VRVirtualDisplay",
+            "VR_GetGenericInterface",
+            "VR_GetInitToken",
+            "VR_GetRuntimePath",
+            "VR_GetStringForHmdError",
+            "VR_GetVRInitErrorAsEnglishDescription",
+            "VR_GetVRInitErrorAsSymbol",
+            "VR_InitInternal",
+            "VR_InitInternal2",
+            "VR_IsHmdPresent",
+            "VR_IsInterfaceVersionValid",
+            "VR_IsRuntimeInstalled",
+            "VR_RuntimePath",
+            "VR_ShutdownInternal"
+          ],
+          "dll_sha256": "47b4612f2a8ecc6c49286c098c36dcaaed5d418164bdb8edd6c04ddca25fc047",
+          "dll_size_bytes": 632472,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Valve Corp., O=Valve Corp., L=Bellevue, S=Washington, C=US",
+            "thumbprint": "ECFF2F423B725E9F2C3BAEAAB28A13BE6A2FBCBF",
+            "signed_at": "2026-11-18T01:13:35.000Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/aa699d2e6607708ce23a88be28b57e3d60b41f1602a836340851130011ebffaa.dll.zst",
+            "zst_sha256": "aa699d2e6607708ce23a88be28b57e3d60b41f1602a836340851130011ebffaa",
+            "zst_size_bytes": 296622,
+            "compression_level": 20
+          }
+        },
+        {
+          "component": "openvr_api",
+          "architecture": "X64",
+          "repository_path": "bin/win64/openvr_api.dll",
+          "git_blob_sha1": "315e82ef69899e33f0c6a0e23e9d85eb571b55fa",
+          "pe_version": "1.1.1",
+          "pe_named_exports": [
+            "LiquidVR",
+            "VRControlPanel",
+            "VRHeadsetView",
+            "VRPaths",
+            "VRVirtualDisplay",
+            "VR_GetGenericInterface",
+            "VR_GetInitToken",
+            "VR_GetRuntimePath",
+            "VR_GetStringForHmdError",
+            "VR_GetVRInitErrorAsEnglishDescription",
+            "VR_GetVRInitErrorAsSymbol",
+            "VR_InitInternal",
+            "VR_InitInternal2",
+            "VR_IsHmdPresent",
+            "VR_IsInterfaceVersionValid",
+            "VR_IsRuntimeInstalled",
+            "VR_RuntimePath",
+            "VR_ShutdownInternal"
+          ],
+          "dll_sha256": "5d2ab20db40a68d5042ae52b1caaeabe55e9df09ffe9445ae07e1a3969ef7135",
+          "dll_size_bytes": 837784,
+          "signature": {
+            "status": "signed",
+            "subject": "CN=Valve Corp., O=Valve Corp., L=Bellevue, S=Washington, C=US",
+            "thumbprint": "ECFF2F423B725E9F2C3BAEAAB28A13BE6A2FBCBF",
+            "signed_at": "2026-11-18T01:18:53.000Z"
+          },
+          "r2": {
+            "object_key": "libraries/blobs/sha256/c54cc0a6d58cb0319de9ac87902b215408d4a6624c046c4610eb8a83597fcbc1.dll.zst",
+            "zst_sha256": "c54cc0a6d58cb0319de9ac87902b215408d4a6624c046c4610eb8a83597fcbc1",
+            "zst_size_bytes": 343928,
+            "compression_level": 20
+          }
+        }
+      ],
+      "legal_documents": [
+        {
+          "kind": "license",
+          "title": "OpenVR SDK License",
+          "format": "text",
+          "file_name": "LICENSE.txt",
+          "repository_path": "LICENSE",
+          "git_blob_sha1": "ee83337d7fcb726d14cc10f7dd2fda6799d8a135",
+          "sha256": "f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad",
+          "size_bytes": 1488,
+          "object_key": "libraries/legal/sha256/f56ff606104d4ef18e617921a75c73ad73b5a1a1d70c69590c29de16919e04ad.txt"
+        }
+      ]
     }
   ]
 }
