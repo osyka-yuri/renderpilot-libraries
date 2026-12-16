@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T00:36:37.037Z",
+  "generated_at": "2026-12-11T08:02:10.000Z",
   "vendors": [
     {
       "vendor_id": "amd",
@@ -33,9 +33,9 @@
     {
       "vendor_id": "valve",
       "display_name": "Valve",
-      "snapshot_key": "libraries/v1/vendors/valve/48c05d5c9def15346e189e192295091f1e96663d60a5d0ed9c6309095447f77e.json",
-      "snapshot_sha256": "48c05d5c9def15346e189e192295091f1e96663d60a5d0ed9c6309095447f77e",
-      "snapshot_size_bytes": 461232
+      "snapshot_key": "libraries/v1/vendors/valve/8c3d6b114ce6a2091873035623ed6df469e764f3f0fc38de47c513cac42d1b80.json",
+      "snapshot_sha256": "8c3d6b114ce6a2091873035623ed6df469e764f3f0fc38de47c513cac42d1b80",
+      "snapshot_size_bytes": 464888
     },
     {
       "vendor_id": "xiph",
