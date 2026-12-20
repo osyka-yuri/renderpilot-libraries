@@ -1186,3 +1186,44 @@ test("reconcileRenodxWiki preserves every active note in messages across duplica
   assert.deepEqual(secondPass.overlay, firstPass.overlay);
   assert.deepEqual(secondPass.stats, firstPass.stats);
 });
+
+test("parseRenodxWikiRows splits two concatenated rows separated by a single pipe", () => {
+  const rows = parseRenodxWikiRows(`
+# Unreal Engine Extended
+
+| Name | Status | Notes |
+| --- | --- | --- |
+| Transient | :white_check_mark: | Native HDR | Until Dawn | :white_check_mark: | Native HDR |
+| Trailing Cells Game | :white_check_mark: | Note | | | |
+`);
+
+  assert.equal(rows.length, 3);
+  assert.deepEqual(
+    rows.map((r) => ({
+      name: r.name,
+      section: r.section,
+      status: r.status,
+      notes: r.notes,
+    })),
+    [
+      {
+        name: "Transient",
+        section: "ue-extended",
+        status: "working",
+        notes: "Native HDR",
+      },
+      {
+        name: "Until Dawn",
+        section: "ue-extended",
+        status: "working",
+        notes: "Native HDR",
+      },
+      {
+        name: "Trailing Cells Game",
+        section: "ue-extended",
+        status: "working",
+        notes: "Note",
+      },
+    ],
+  );
+});

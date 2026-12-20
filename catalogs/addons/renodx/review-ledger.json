@@ -2,9 +2,9 @@
   "policy_version": "renodx-guidance-v2-2026-09-14",
   "source": {
     "wiki": "https://raw.githubusercontent.com/wiki/clshortfuse/renodx/Mods.md",
-    "wiki_content_sha256": "a8fc1d3199dc6deb0964cacd26f55a5b80dc6d9257fc9ed28104b6c5488ac64b",
+    "wiki_content_sha256": "59def05f113818055f98f49172661b2c922c58593467a9a8c39c413f88b1ce45",
     "ignored_sections": ["Deprecated", "Related Mods"],
-    "active_message_fingerprint": "04e229c393400f941d17241e0e6431c34d5324630ba2997c255489d040c3d3c6",
+    "active_message_fingerprint": "a6adf310a0887bba7d29eda5eb329f9e998701e251ed0db990ef4be6c98de816",
     "page_reviews": [
       {
         "id": "installation.reshade-addon",
@@ -109,6 +109,16 @@
       "reason": null
     },
     {
+      "source_key": "main:black-mesa",
+      "game_id": "black-mesa",
+      "title": "Black Mesa",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
+    },
+    {
       "source_key": "main:borderlands-2-the-pre-sequel",
       "game_id": "borderlands-2-the-pre-sequel",
       "title": "Borderlands 2 & The Pre-Sequel",
@@ -119,14 +129,34 @@
       "reason": "The upstream note only redirects to another page and contains no actionable instruction."
     },
     {
-      "source_key": "main:call-of-duty-black-ops",
-      "game_id": "call-of-duty-black-ops",
-      "title": "Call of Duty®: Black Ops",
+      "source_key": "main:call-of-duty-black-ops-cold-war",
+      "game_id": "call-of-duty-black-ops-cold-war",
+      "title": "Call of Duty®: Black Ops Cold War",
       "section": "main",
-      "profile_source": "CODBLOPS",
-      "note_sha256": "8fa5ff0e01c44fd1f3a5c63125343e2836f5fca480546c45defd639f6e34adbf",
-      "disposition": "pending",
-      "reason": "Upstream third-party instructions and multiplayer advisories pending manual review."
+      "profile_source": "CODColdWar",
+      "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "main:call-of-duty-black-ops-ii",
+      "game_id": "call-of-duty-black-ops-ii",
+      "title": "Call of Duty®: Black Ops II",
+      "section": "main",
+      "profile_source": "CODBLOPS2",
+      "note_sha256": "3419cd12592331272f47f55a7491658e412bf0c2c4899b45adb129d2355b2084",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "main:call-of-duty-ghosts",
+      "game_id": "call-of-duty-ghosts",
+      "title": "Call of Duty®: Ghosts",
+      "section": "main",
+      "profile_source": "CODGHOSTS",
+      "note_sha256": "3419cd12592331272f47f55a7491658e412bf0c2c4899b45adb129d2355b2084",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "main:call-of-duty-modern-warfare-3-2011",
@@ -139,32 +169,12 @@
       "reason": "Upstream third-party instructions and multiplayer advisories pending manual review."
     },
     {
-      "source_key": "main:call-of-duty-black-ops-ii",
-      "game_id": "call-of-duty-black-ops-ii",
-      "title": "Call of Duty®: Black Ops II",
+      "source_key": "main:call-of-duty-wwii",
+      "game_id": "call-of-duty-wwii",
+      "title": "Call of Duty®: WWII",
       "section": "main",
-      "profile_source": "CODBLOPS2",
-      "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "main:call-of-duty-ghosts",
-      "game_id": "call-of-duty-ghosts",
-      "title": "Call of Duty®: Ghosts",
-      "section": "main",
-      "profile_source": "CODGHOSTS",
-      "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "main:call-of-duty-black-ops-cold-war",
-      "game_id": "call-of-duty-black-ops-cold-war",
-      "title": "Call of Duty®: Black Ops Cold War",
-      "section": "main",
-      "profile_source": "CODColdWar",
-      "note_sha256": "5ee0915860f8537f63ad3e27bc242bd86b14e4e0ae49fa9c4b46a405ad42f128",
+      "profile_source": "CODWW2",
+      "note_sha256": "3419cd12592331272f47f55a7491658e412bf0c2c4899b45adb129d2355b2084",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -189,6 +199,16 @@
       "reason": null
     },
     {
+      "source_key": "main:counter-strike-source",
+      "game_id": "counter-strike-source",
+      "title": "Counter Strike: Source",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "4ebd47e361f0ceed424eb9a0ce4ae4454591472d95391041809fda54284b57c2",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "main:crimson-desert-enhanced",
       "game_id": "crimson-desert-enhanced",
       "title": "Crimson Desert Enhanced",
@@ -197,6 +217,16 @@
       "note_sha256": "b4c80cf46554fd0ecc63b0a39faf145d6a5e71776729378c506b54867c189bfd",
       "disposition": "curated_manual",
       "reason": null
+    },
+    {
+      "source_key": "main:day-of-defeat-source",
+      "game_id": "day-of-defeat-source",
+      "title": "Day of Defeat: Source",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "25de446bd5103a01b28c24ebd0400c8c3e6aa517916ca6242814ab47b81ec1ec",
+      "disposition": "omitted",
+      "reason": "The 64-bit requirement is represented by the manifest architecture."
     },
     {
       "source_key": "main:days-gone",
@@ -229,6 +259,26 @@
       "reason": null
     },
     {
+      "source_key": "main:entropy-zero",
+      "game_id": "entropy-zero",
+      "title": "Entropy: Zero",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
+    },
+    {
+      "source_key": "main:entropy-zero-2",
+      "game_id": "entropy-zero-2",
+      "title": "Entropy: Zero 2",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
+    },
+    {
       "source_key": "main:forza-horizon-6",
       "game_id": "forza-horizon-6",
       "title": "Forza Horizon 6",
@@ -237,6 +287,26 @@
       "note_sha256": "c7df95e7d1adb3a0ef01ff8886f6c3495c68d89be8af713b58884deead23876f",
       "disposition": "curated_manual",
       "reason": null
+    },
+    {
+      "source_key": "main:garry-s-mod",
+      "game_id": "garry-s-mod",
+      "title": "Garry's Mod",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "d7da24d1a127074e5138b69b3d965f652e50ca3708179d4d65028ae4d70074c6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "main:half-life-2",
+      "game_id": "half-life-2",
+      "title": "Half Life 2",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
     },
     {
       "source_key": "main:journey",
@@ -249,6 +319,26 @@
       "reason": "The upstream note only redirects to another page and contains no actionable instruction."
     },
     {
+      "source_key": "main:left-4-dead",
+      "game_id": "left-4-dead",
+      "title": "Left 4 Dead",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "8d38ee8b3ac5a4d47202c50a399169d8a793a483cbe3426aae8c3c9d3e35557e",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "main:left-4-dead-2",
+      "game_id": "left-4-dead-2",
+      "title": "Left 4 Dead 2",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
+    },
+    {
       "source_key": "main:need-for-speedtm-most-wanted-2005",
       "game_id": "need-for-speedtm-most-wanted-2005",
       "title": "Need for Speed™ Most Wanted (2005)",
@@ -257,16 +347,6 @@
       "note_sha256": "056a8994a92aea2b6c8998ef8d529ded7ec82ae8841faffa77e053844e02e9f3",
       "disposition": "pending",
       "reason": "Upstream DXVK proxy and ReShade instructions pending manual review."
-    },
-    {
-      "source_key": "main:ninja-gaiden-4",
-      "game_id": "ninja-gaiden-4",
-      "title": "Ninja Gaiden 4",
-      "section": "main",
-      "profile_source": "ninjagaiden4",
-      "note_sha256": "47b550a08d444dae6ef353394a93c1c7b17b11fb06c8eeda12968ed672670182",
-      "disposition": "curated_manual",
-      "reason": null
     },
     {
       "source_key": "main:ninja-gaiden",
@@ -289,12 +369,62 @@
       "reason": null
     },
     {
+      "source_key": "main:ninja-gaiden-4",
+      "game_id": "ninja-gaiden-4",
+      "title": "Ninja Gaiden 4",
+      "section": "main",
+      "profile_source": "ninjagaiden4",
+      "note_sha256": "47b550a08d444dae6ef353394a93c1c7b17b11fb06c8eeda12968ed672670182",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "main:no-more-room-in-hell",
+      "game_id": "no-more-room-in-hell",
+      "title": "No More Room in Hell",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "25de446bd5103a01b28c24ebd0400c8c3e6aa517916ca6242814ab47b81ec1ec",
+      "disposition": "omitted",
+      "reason": "The 64-bit requirement is represented by the manifest architecture."
+    },
+    {
       "source_key": "main:opus-echo-of-starsong-full-bloom-edition",
       "game_id": "opus-echo-of-starsong-full-bloom-edition",
       "title": "OPUS: Echo of Starsong - Full Bloom Edition",
       "section": "main",
       "profile_source": "opus-eos",
       "note_sha256": "55df525d4cd29904094cb1333cb47c127451a782c42273d77d76e8813e438184",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "main:portal",
+      "game_id": "portal",
+      "title": "Portal",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
+    },
+    {
+      "source_key": "main:portal-2",
+      "game_id": "portal-2",
+      "title": "Portal 2",
+      "section": "main",
+      "profile_source": "game",
+      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
+      "disposition": "omitted",
+      "reason": "The 32-bit requirement is represented by the manifest architecture."
+    },
+    {
+      "source_key": "main:raidou-remastered-the-mystery-of-the-soulless-army",
+      "game_id": "raidou-remastered-the-mystery-of-the-soulless-army",
+      "title": "RAIDOU Remastered: The Mystery of the Soulless Army",
+      "section": "main",
+      "profile_source": "raidou",
+      "note_sha256": "d7d3b030df189a44c847262cae0ff23feadc5af8ec9a26c9e0437e7b6273b2b5",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -309,12 +439,12 @@
       "reason": "The upstream note only redirects to another page and contains no actionable instruction."
     },
     {
-      "source_key": "main:raidou-remastered-the-mystery-of-the-soulless-army",
-      "game_id": "raidou-remastered-the-mystery-of-the-soulless-army",
-      "title": "RAIDOU Remastered: The Mystery of the Soulless Army",
+      "source_key": "main:s-t-a-l-k-e-r-2-heart-of-chornobyl",
+      "game_id": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
       "section": "main",
-      "profile_source": "raidou",
-      "note_sha256": "d7d3b030df189a44c847262cae0ff23feadc5af8ec9a26c9e0437e7b6273b2b5",
+      "profile_source": "ue-extended",
+      "note_sha256": "8913bcb04758920458ee7f328faae677b82a03d0019cd5f60ccd8fbfe3edead6",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -339,16 +469,6 @@
       "reason": "The upstream note only redirects to another page and contains no actionable instruction."
     },
     {
-      "source_key": "main:s-t-a-l-k-e-r-2-heart-of-chornobyl",
-      "game_id": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "section": "main",
-      "profile_source": "ue-extended",
-      "note_sha256": "8913bcb04758920458ee7f328faae677b82a03d0019cd5f60ccd8fbfe3edead6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
       "source_key": "main:steelrising",
       "game_id": "steelrising",
       "title": "Steelrising",
@@ -359,14 +479,14 @@
       "reason": null
     },
     {
-      "source_key": "main:the-evil-within-2",
-      "game_id": "the-evil-within-2",
-      "title": "The Evil Within 2",
+      "source_key": "main:team-fortress-2",
+      "game_id": "team-fortress-2",
+      "title": "Team Fortress 2",
       "section": "main",
-      "profile_source": "tew2",
-      "note_sha256": "8e2f1ce07b7e0b480e4b03b872f5714002e7a271eaa8839daf4c038f5c0def8b",
-      "disposition": "curated_manual",
-      "reason": null
+      "profile_source": "game",
+      "note_sha256": "25de446bd5103a01b28c24ebd0400c8c3e6aa517916ca6242814ab47b81ec1ec",
+      "disposition": "omitted",
+      "reason": "The 64-bit requirement is represented by the manifest architecture."
     },
     {
       "source_key": "main:the-elder-scrolls-v-skyrim-special-edition",
@@ -377,6 +497,16 @@
       "note_sha256": "cf8efbc74a19780b25e712d8b1deba3b4b1854a2dea70548b53efbbb309bbdcd",
       "disposition": "omitted",
       "reason": "Generic installation instructions refer to manual host placement; RenderPilot manages add-on installation directly."
+    },
+    {
+      "source_key": "main:the-evil-within-2",
+      "game_id": "the-evil-within-2",
+      "title": "The Evil Within 2",
+      "section": "main",
+      "profile_source": "tew2",
+      "note_sha256": "8e2f1ce07b7e0b480e4b03b872f5714002e7a271eaa8839daf4c038f5c0def8b",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "main:the-saboteur",
@@ -592,6 +722,16 @@
       "source_key": "ue-extended:conan-exiles-enhanced",
       "game_id": "conan-exiles-enhanced",
       "title": "Conan Exiles Enhanced",
+      "section": "ue-extended",
+      "profile_source": "ue-extended",
+      "note_sha256": "7818c8ca27d1eeb7b243664ea856ffa2dc06805a03177fa7c51e845424247f04",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "ue-extended:conarium",
+      "game_id": "conarium",
+      "title": "Conarium",
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "7818c8ca27d1eeb7b243664ea856ffa2dc06805a03177fa7c51e845424247f04",
@@ -1189,6 +1329,16 @@
       "reason": null
     },
     {
+      "source_key": "ue-extended:s-t-a-l-k-e-r-2-heart-of-chornobyl",
+      "game_id": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
+      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
+      "section": "ue-extended",
+      "profile_source": "ue-extended",
+      "note_sha256": "f5f610194cb21836415081596734639c5a9e055450bd8ede527ae7a4311c423d",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "ue-extended:satisfactory",
       "game_id": "satisfactory",
       "title": "Satisfactory",
@@ -1255,16 +1405,6 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "c1dbafe60a70c3b89da026d9b167eeeebca8931c4c8c0733c302cc5404f30eee",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "ue-extended:s-t-a-l-k-e-r-2-heart-of-chornobyl",
-      "game_id": "s-t-a-l-k-e-r-2-heart-of-chornobyl",
-      "title": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-      "section": "ue-extended",
-      "profile_source": "ue-extended",
-      "note_sha256": "f5f610194cb21836415081596734639c5a9e055450bd8ede527ae7a4311c423d",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -1379,6 +1519,16 @@
       "reason": null
     },
     {
+      "source_key": "ue-extended:the-bridge-curse-road-to-salvation",
+      "game_id": "the-bridge-curse-road-to-salvation",
+      "title": "The Bridge Curse: Road to Salvation",
+      "section": "ue-extended",
+      "profile_source": "ue-extended",
+      "note_sha256": "7818c8ca27d1eeb7b243664ea856ffa2dc06805a03177fa7c51e845424247f04",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "ue-extended:the-chant",
       "game_id": "the-chant",
       "title": "The Chant",
@@ -1479,6 +1629,16 @@
       "reason": null
     },
     {
+      "source_key": "ue-extended:transient",
+      "game_id": "transient",
+      "title": "Transient",
+      "section": "ue-extended",
+      "profile_source": "ue-extended",
+      "note_sha256": "f5f610194cb21836415081596734639c5a9e055450bd8ede527ae7a4311c423d",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "ue-extended:until-dawn",
       "game_id": "until-dawn",
       "title": "Until Dawn",
@@ -1505,1546 +1665,6 @@
       "section": "ue-extended",
       "profile_source": "ue-extended",
       "note_sha256": "725853f4c911c66b217825772f02a2e44dc81cc928f821a54be3a476a26441d4",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:abiotic-factor",
-      "game_id": "abiotic-factor",
-      "title": "Abiotic Factor",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "2a59e923c05ccd966cb0e419f3199bee4f67cf908152241e020501e6daefb28d",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:abzu",
-      "game_id": "abzu",
-      "title": "ABZÛ",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "189cdf5a85c13919d41cf3fed0a8140871cae3178e37a126c4abdd0e5cc2e696",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:age-of-darkness-final-stand",
-      "game_id": "age-of-darkness-final-stand",
-      "title": "Age of Darkness: Final Stand",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3c5cfcd154c712253e2f1340dcc4327a1cb48bf0672d6901068901508a673cca",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:aliens-dark-descent",
-      "game_id": "aliens-dark-descent",
-      "title": "Aliens: Dark Descent",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f01a94951ddc20ea4082412b05305c123adfcc690c4f1e4fab2f00924deb7a7f",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:aphelion",
-      "game_id": "aphelion",
-      "title": "Aphelion",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "2ee09e98ecaeacf21e086dad0ae63ce24093328e2dd8297eca14ba7dcab138cb",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-ascent",
-      "game_id": "the-ascent",
-      "title": "The Ascent",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-alters",
-      "game_id": "the-alters",
-      "title": "The Alters",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "9de2577bc26959c5d587878db1c6ed74218831d3f3c9de6f0c283259b9000607",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:ashen",
-      "game_id": "ashen",
-      "title": "Ashen",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "502e1eab9a3e75dc9c7f0e0fa9fbe4c71181480457de70f9e63823d1a89fe174",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:asterigos-curse-of-the-stars",
-      "game_id": "asterigos-curse-of-the-stars",
-      "title": "Asterigos: Curse of the Stars",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:astroneer",
-      "game_id": "astroneer",
-      "title": "Astroneer",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "b4623cb81b2557515b2caafdcf59d32601de0165ed8a5cb57497ed155bc623ef",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:atomic-heart",
-      "game_id": "atomic-heart",
-      "title": "Atomic Heart",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1f55bc357789fd1637646033b1bd387e6be98be17f8b34f4354a474527edf49a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-awesome-adventures-of-captain-spirit",
-      "game_id": "the-awesome-adventures-of-captain-spirit",
-      "title": "The Awesome Adventures of Captain Spirit",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:banishers-ghosts-of-new-eden",
-      "game_id": "banishers-ghosts-of-new-eden",
-      "title": "Banishers: Ghosts of New Eden",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "2ee09e98ecaeacf21e086dad0ae63ce24093328e2dd8297eca14ba7dcab138cb",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:bloodstained-ritual-of-the-night",
-      "game_id": "bloodstained-ritual-of-the-night",
-      "title": "Bloodstained: Ritual of the Night",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:borderlands-3",
-      "game_id": "borderlands-3",
-      "title": "Borderlands 3",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "138e5589f5d90921097edc15a3f73276b798f0c8425876ff64528dc771040fd7",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:bramble-the-mountain-king",
-      "game_id": "bramble-the-mountain-king",
-      "title": "Bramble: The Mountain King",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:bright-memory-infinite",
-      "game_id": "bright-memory-infinite",
-      "title": "Bright Memory: Infinite",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "740a143a22ce4f01f9de8aaffa4ccd422077abc1c55d3a81d5b2687d89e9d94a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-cabin-factory",
-      "game_id": "the-cabin-factory",
-      "title": "The Cabin Factory",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ac88b34861d4e694af3722f9b58a6f9a0d5dff34c5913fd4497b445971ac3839",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:call-of-the-sea",
-      "game_id": "call-of-the-sea",
-      "title": "Call of the Sea",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:cepheus-protocol",
-      "game_id": "cepheus-protocol",
-      "title": "Cepheus Protocol",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "0d5b421cff8a01dc92d093ff94b2223184240eb4372a2931c799ed29dd7f07bf",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:chernobylite",
-      "game_id": "chernobylite",
-      "title": "Chernobylite",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "d75839632cd8f9251b5a504da164c3cc41bf7143aa8625c49efc2e6b7ce1199b",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:choo-choo-charles",
-      "game_id": "choo-choo-charles",
-      "title": "Choo-Choo Charles",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3311ecdbb7cc7bbe4845a2321b0df20f59ff849f07492ccfd81de49ac0a0f3af",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:chorus",
-      "game_id": "chorus",
-      "title": "Chorus",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:clash-artifacts-of-chaos",
-      "game_id": "clash-artifacts-of-chaos",
-      "title": "Clash: Artifacts of Chaos",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:colony-ship-a-post-earth-role-playing-game",
-      "game_id": "colony-ship-a-post-earth-role-playing-game",
-      "title": "Colony Ship: A Post-Earth Role Playing Game",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "6edeae0e664d622007cf0bab94fb84c1fe800bdf3046bab4bcb113f427f3785e",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:crisis-core-ff7-reunion",
-      "game_id": "crisis-core-ff7-reunion",
-      "title": "Crisis Core: FF7 Reunion",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "947066e67af8df8389f00a8e9387d52a6bfc69c5578a95ebe82d54a5c1104654",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:cronos-the-new-dawn",
-      "game_id": "cronos-the-new-dawn",
-      "title": "Cronos: The New Dawn",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "041b58597709216a6feffd87bf6cd75e1999b3e7423873562cced22593248fe7",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:daemon-x-machina",
-      "game_id": "daemon-x-machina",
-      "title": "DAEMON X MACHINA",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:dahlia-view",
-      "game_id": "dahlia-view",
-      "title": "Dahlia View",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "d5a727b0fe273d0ca34dbcfa3c1664edcee533a3069ddebdeb10c056e09af5d1",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:darksiders-3",
-      "game_id": "darksiders-3",
-      "title": "Darksiders 3",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "41ccf573b93deccf4b0c02fbcdc7eaa978a1ea9d46fc2f67d36e104513c337d3",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:darksiders-genesis",
-      "game_id": "darksiders-genesis",
-      "title": "Darksiders Genesis",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ab70880cc90b9a104ec47d0ecc81ccda46d70fef102d16ab9f00d29d2aa0eae8",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:daymare-1994-sandcastle",
-      "game_id": "daymare-1994-sandcastle",
-      "title": "Daymare: 1994 Sandcastle",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:dead-as-disco",
-      "game_id": "dead-as-disco",
-      "title": "Dead as Disco",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ade2fa085c61c4709e730f30a747fc8da8b7abc0cb5f06c0148161b794fd4fb1",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:deadlink",
-      "game_id": "deadlink",
-      "title": "Deadlink",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "0780a435d889b70f93ace7998f0f792bf3bfd605bd9f6ccc19a3153d5f5882c9",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:deep-rock-galactic",
-      "game_id": "deep-rock-galactic",
-      "title": "Deep Rock Galactic",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "80b7a6a04ccaa23d6cd596b645d0307fafaf5272f59decb85316755451c3bfda",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:demon-slayer-kny-hinokami-chronicles",
-      "game_id": "demon-slayer-kny-hinokami-chronicles",
-      "title": "Demon Slayer: KNY - Hinokami Chronicles",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:dnf-duel",
-      "game_id": "dnf-duel",
-      "title": "DNF Duel",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:dragon-ball-z-kakarot",
-      "game_id": "dragon-ball-z-kakarot",
-      "title": "Dragon Ball Z: Kakarot",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "8dc6fe49536bdf40e8b37f3efc51fcb24eacbeab80426d5ffb28fc30fdf01b2d",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:dragon-quest-iii-hd-2d-remake",
-      "game_id": "dragon-quest-iii-hd-2d-remake",
-      "title": "Dragon Quest III HD-2D Remake",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:echo-point-nova",
-      "game_id": "echo-point-nova",
-      "title": "Echo Point Nova",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:en-garde",
-      "game_id": "en-garde",
-      "title": "En Garde!",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "60bd13ce5c13f49424f7b796addfe86a3f8d436ab71df15f1b6cf130a6abb09c",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:enotria-the-last-song",
-      "game_id": "enotria-the-last-song",
-      "title": "Enotria: The Last Song",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1b1c91ccb7520734dc38267fb112171c1d4498088c13ffbdfe7b91efbb7363e3",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:escape-from-ever-after",
-      "game_id": "escape-from-ever-after",
-      "title": "Escape from Ever After",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:everspace",
-      "game_id": "everspace",
-      "title": "EVERSPACE",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "8f6b49b10aa4eab95755e46859dcba2827b35a6fc2d252ee8ee68732ae937f4e",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:everspace-2",
-      "game_id": "everspace-2",
-      "title": "EVERSPACE 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "8d7fe55dcbec3ccb42b13b7d5a66a62aeeea9b128d7ee32a512ef2657745dbf2",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:evil-west",
-      "game_id": "evil-west",
-      "title": "Evil West",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:flyknight",
-      "game_id": "flyknight",
-      "title": "FlyKnight",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:forgive-me-father",
-      "game_id": "forgive-me-father",
-      "title": "Forgive Me Father",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1112dc1fb2c03f93c7b50de0627a6f8cdec6c14f751a24c7486956dcdc463963",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-forgotten-city",
-      "game_id": "the-forgotten-city",
-      "title": "The Forgotten City",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:fort-solis",
-      "game_id": "fort-solis",
-      "title": "Fort Solis",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:ghostrunner",
-      "game_id": "ghostrunner",
-      "title": "Ghostrunner",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "95682fc3a4280d9f48a545433bcaa38e94c583ac164e2f6cc8397790b645e386",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:ghostrunner-2",
-      "game_id": "ghostrunner-2",
-      "title": "Ghostrunner 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1a3f8ff4308e71e5fa2ffe456c56384e6e7aa48999bfc73d5b7e38a96197b767",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:gothic-1-remake",
-      "game_id": "gothic-1-remake",
-      "title": "Gothic 1 Remake",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:granblue-fantasy-versus",
-      "game_id": "granblue-fantasy-versus",
-      "title": "Granblue Fantasy: Versus",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "bc67426cd1efe1279f884384ce6d1f795e1f6f1564ec60c78777ed5c14d2cfe6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:grounded",
-      "game_id": "grounded",
-      "title": "Grounded",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1f55bc357789fd1637646033b1bd387e6be98be17f8b34f4354a474527edf49a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:guilty-gear-strive",
-      "game_id": "guilty-gear-strive",
-      "title": "Guilty Gear Strive",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "fccd3ec6693f10bb9d2bd9e5bb5d393cd912b87d6edd1a34131426678493b03a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:hell-is-us",
-      "game_id": "hell-is-us",
-      "title": "Hell is Us",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "a4613806a700df99d86981ccba029db2a9e19c0f7f979afc7be261389a72b916",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:hogwarts-legacy",
-      "game_id": "hogwarts-legacy",
-      "title": "Hogwarts Legacy",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "9752f2394300f684aa2ce604d80fc81c4e0c3e51f600ea748cad20e1a059e5b9",
-      "disposition": "omitted",
-      "reason": "The upstream note only redirects to the RenoDX Discord channel for the generic Unreal Engine build that RenderPilot already provides automatically."
-    },
-    {
-      "source_key": "unreal:hyper-light-breaker",
-      "game_id": "hyper-light-breaker",
-      "title": "Hyper Light Breaker",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:indika",
-      "game_id": "indika",
-      "title": "Indika",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:industria",
-      "game_id": "industria",
-      "title": "INDUSTRIA",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "a6bea25ce4695919920ccfcdb523d4b1ab34ee8f1098b9cdc5ac713542bb4a08",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:infinity-nikki",
-      "game_id": "infinity-nikki",
-      "title": "Infinity Nikki",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:inzoi",
-      "game_id": "inzoi",
-      "title": "InZOI",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-invincible",
-      "game_id": "the-invincible",
-      "title": "The Invincible",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:islands-of-insight",
-      "game_id": "islands-of-insight",
-      "title": "Islands of Insight",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "9fbd75bda7db7adc616c6fdfc82a197777928000c1f8c94e61f7f9224acc5abf",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:it-takes-two",
-      "game_id": "it-takes-two",
-      "title": "It Takes Two",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "71feebb1418e1ba0d48a77c6d729f056bdb024a157f0495f25257de2b1e6f764",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:jdm-japanese-drift-master",
-      "game_id": "jdm-japanese-drift-master",
-      "title": "JDM: Japanese Drift Master",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "5fde85c4b235c98b581e23a97db3de89f08ae68d03f4e93f23f3b84c0dab8ba2",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:journey-to-the-savage-planet",
-      "game_id": "journey-to-the-savage-planet",
-      "title": "Journey to the Savage Planet",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:jusant",
-      "game_id": "jusant",
-      "title": "Jusant",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:just-die-already",
-      "game_id": "just-die-already",
-      "title": "Just Die Already",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:kena-bridge-of-spirits",
-      "game_id": "kena-bridge-of-spirits",
-      "title": "Kena: Bridge of Spirits",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f94c1f901db27408c22c54f5447be6ffe99ce44b383cb2b3a4920e379a7fed27",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:kingdom-hearts-iii",
-      "game_id": "kingdom-hearts-iii",
-      "title": "Kingdom Hearts III",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "713e53b98d39c3094cb56117594784eb2bf410b4e84560ea07d17a540f20a45d",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:kitten-burst",
-      "game_id": "kitten-burst",
-      "title": "Kitten Burst",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:lay-of-the-land",
-      "game_id": "lay-of-the-land",
-      "title": "Lay of the Land",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3af2c331bd95bb9c47f3828b09a80bc599533339c8e53afa860812aaf86983d7",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:lego-2k-drive",
-      "game_id": "lego-2k-drive",
-      "title": "LEGO 2K Drive",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1a73c3fdea131669310c903ef82036197f553dee61cc9858e12cc40aeaf25b04",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:lies-of-p",
-      "game_id": "lies-of-p",
-      "title": "Lies of P",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ff03a9bc1b3d45d8a3e3cdc4c9b876ee86f019a96c3dd03bcf60706bea3e59d6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:life-is-strange-true-colors",
-      "game_id": "life-is-strange-true-colors",
-      "title": "Life is Strange: True Colors",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:lightyear-frontier",
-      "game_id": "lightyear-frontier",
-      "title": "Lightyear Frontier",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "b1b17720b4c02799221f68090e1952a84cc960b23b174de7da498fe700d0a743",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:little-nightmares",
-      "game_id": "little-nightmares",
-      "title": "Little Nightmares",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "69b24a8376f2bcb502f7b82e07392bbe0ba8156e9e644928f02eddbdbc0ba161",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:little-nightmares-enhanced-edition",
-      "game_id": "little-nightmares-enhanced-edition",
-      "title": "Little Nightmares (Enhanced Edition)",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "69b24a8376f2bcb502f7b82e07392bbe0ba8156e9e644928f02eddbdbc0ba161",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:little-nightmares-ii",
-      "game_id": "little-nightmares-ii",
-      "title": "Little Nightmares II",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "50c85c558963241aa83dc4ade95b93ab478d350d363cabe176153be688d1edd5",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:little-nightmares-iii",
-      "game_id": "little-nightmares-iii",
-      "title": "Little Nightmares III",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f7e2c9eb7cf2f90a19285248121d4175add4930e65e0a134608a19c9fb1ab506",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:lords-of-the-fallen-2023",
-      "game_id": "lords-of-the-fallen-2023",
-      "title": "Lords of the Fallen (2023)",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "148cc041ba5b5c88e4516e71b3fe0d44a8bfbbc724e75ac5189ff04597bcbd14",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:lost-soul-aside",
-      "game_id": "lost-soul-aside",
-      "title": "Lost Soul Aside",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ff03a9bc1b3d45d8a3e3cdc4c9b876ee86f019a96c3dd03bcf60706bea3e59d6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:mafia-the-old-country",
-      "game_id": "mafia-the-old-country",
-      "title": "Mafia: The Old Country",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "80b7a6a04ccaa23d6cd596b645d0307fafaf5272f59decb85316755451c3bfda",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:marvel-s-midnight-suns",
-      "game_id": "marvel-s-midnight-suns",
-      "title": "Marvel's Midnight Suns",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "80b7a6a04ccaa23d6cd596b645d0307fafaf5272f59decb85316755451c3bfda",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:master-detective-archives-rain-code-plus",
-      "game_id": "master-detective-archives-rain-code-plus",
-      "title": "Master Detective Archives: RAIN CODE Plus",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "12ebbce0f206191652a998de4446394ac9158633f342eed39f5297e250933f62",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-medium",
-      "game_id": "the-medium",
-      "title": "The Medium",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "9b15116fe21ce61493374a5b4497fea0777333839bc2f5bd0ef3b0dfaf37e2d8",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:metal-eden",
-      "game_id": "metal-eden",
-      "title": "METAL EDEN",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "2693081c9a2b55f882bebddaeda54aaa1daa7660a95e4f195ba1243bf2ca428e",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:metro-gravity",
-      "game_id": "metro-gravity",
-      "title": "Metro Gravity",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f490f64ff26aba99758d82578597a30681f306ae9d5651d33f31b1ddfdab5b82",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:miasma-chronicles",
-      "game_id": "miasma-chronicles",
-      "title": "Miasma Chronicles",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "9476e3bc01597703e445eded6afdbf2892a68f9a05b051cb87d22d7a9d3c13ff",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-midnight-walk",
-      "game_id": "the-midnight-walk",
-      "title": "The Midnight Walk",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:motorslice",
-      "game_id": "motorslice",
-      "title": "MotorSlice",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:murky-divers",
-      "game_id": "murky-divers",
-      "title": "Murky Divers",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "e515e8cc7a111a95431c9685c0333ab2bdcf0ded07e57b6c7de6fefea7f90f14",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:necromunda-hired-gun",
-      "game_id": "necromunda-hired-gun",
-      "title": "Necromunda: Hired Gun",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:neverness-to-everness",
-      "game_id": "neverness-to-everness",
-      "title": "Neverness to Everness",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad101f57c9c94308091bd9cc04f97d2b5a84a44645d7326c9511a16c6c29969",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:ninja-gaiden-2-black",
-      "game_id": "ninja-gaiden-2-black",
-      "title": "NINJA GAIDEN 2 Black",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "a3d92449e518468aae94b99c497063a1bdd59a5984c2b446af6012683b4b593b",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:nobody-wants-to-die",
-      "game_id": "nobody-wants-to-die",
-      "title": "Nobody Wants to Die",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f04e2acaff3e3dc66324a31a51a537a51acfcfd0b95697f724579445a03596e7",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-occupation",
-      "game_id": "the-occupation",
-      "title": "The Occupation",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:octopath-traveler",
-      "game_id": "octopath-traveler",
-      "title": "Octopath Traveler",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:octopath-traveler-ii",
-      "game_id": "octopath-traveler-ii",
-      "title": "Octopath Traveler II",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:outriders",
-      "game_id": "outriders",
-      "title": "Outriders",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "4975dd1899d56c467a262ea95e6876a0a99eb5da070bb6cfe37f59a39e20f3bd",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-outer-worlds",
-      "game_id": "the-outer-worlds",
-      "title": "The Outer Worlds",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f01a94951ddc20ea4082412b05305c123adfcc690c4f1e4fab2f00924deb7a7f",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-outer-worlds-spacer-s-choice-edition",
-      "game_id": "the-outer-worlds-spacer-s-choice-edition",
-      "title": "The Outer Worlds: Spacer's Choice Edition",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "70cc94709f1c5391655027e3b56615ce832c40fbbe7b5af2451abc2fc0c153ba",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-outer-worlds-2",
-      "game_id": "the-outer-worlds-2",
-      "title": "The Outer Worlds 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3050d1f57039e1b566fbbb7e8617fc6b69f8a5d1eacf0c2d9fa936d310c96a23",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-outlast-trials",
-      "game_id": "the-outlast-trials",
-      "title": "The Outlast Trials",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "9476e3bc01597703e445eded6afdbf2892a68f9a05b051cb87d22d7a9d3c13ff",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:pacific-drive",
-      "game_id": "pacific-drive",
-      "title": "Pacific Drive",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:palworld",
-      "game_id": "palworld",
-      "title": "Palworld",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "86851080ad01be0a5d23dd36ce77d25485b7e6a6eaba4ddf185b9f4eae81fce1",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:persona-3-reload",
-      "game_id": "persona-3-reload",
-      "title": "Persona 3 Reload",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "7527eaf7a06b19ca40f1e9367afba549935fcff826cac6d1c70d971b5e100f7f",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:police-simulator-patrol-officer",
-      "game_id": "police-simulator-patrol-officer",
-      "title": "Police Simulator: Patrol Officer",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ff03a9bc1b3d45d8a3e3cdc4c9b876ee86f019a96c3dd03bcf60706bea3e59d6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:psychonauts-2",
-      "game_id": "psychonauts-2",
-      "title": "Psychonauts 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ccd515a2cf36fac490db5b09b7ea02d1b69875f18f90cf9791e29ab72427d7da",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:ready-or-not",
-      "game_id": "ready-or-not",
-      "title": "Ready or Not",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "1d6ba16b3117328bb3e2cfe22b02eb93c67e881f3fa0781573c29921b99e2df4",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:reanimal",
-      "game_id": "reanimal",
-      "title": "REANIMAL",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "0dd14cd1c727ecb7656ad0b563b141b189037de67be51212bb740d00336caeb7",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:redout-2",
-      "game_id": "redout-2",
-      "title": "Redout 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "94287b8ce39015ee01b5a7704db0c1618261bfab479d0e2ab60ab68424a44cae",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:remnant-2",
-      "game_id": "remnant-2",
-      "title": "Remnant 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:returnal",
-      "game_id": "returnal",
-      "title": "Returnal",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "b1d0a803dadc20d4b9d35253246abc38690747f454d8b862d3c99d0848862341",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:runescape-dragonwilds",
-      "game_id": "runescape-dragonwilds",
-      "title": "RuneScape: Dragonwilds",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "c18f7fdeeac21ce6e239d2e3b9a47718ada4fb640a35b4618ed2f00f9268f593",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:rv-there-yet",
-      "game_id": "rv-there-yet",
-      "title": "RV There Yet?",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:sackboy-a-big-adventure",
-      "game_id": "sackboy-a-big-adventure",
-      "title": "Sackboy: A Big Adventure",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "ba01d75752c0e4b2c84bee4a124d8542087a3eb7533e5c6a63c65f39bf807887",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:satisfactory",
-      "game_id": "satisfactory",
-      "title": "Satisfactory",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "d26e5631095982ef37036adbcca266d68331f8430184f3524e60c687f07b9bf5",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:scarlet-nexus",
-      "game_id": "scarlet-nexus",
-      "title": "Scarlet Nexus",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "a523730474cc5f2630e67b793f386dbb805124c9b7e9fea8987f7dddd6826835",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:scorn",
-      "game_id": "scorn",
-      "title": "Scorn",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "34f0a0440e5d1a1bc2364b811c8118f1c8a3f263478c75da564f34db84743bcd",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:severed-steel",
-      "game_id": "severed-steel",
-      "title": "Severed Steel",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:sifu",
-      "game_id": "sifu",
-      "title": "Sifu",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "62ce6091c700178ad147c7a1f222493e8571959be54c98d0d3b3432eb745e827",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:six-days-in-fallujah",
-      "game_id": "six-days-in-fallujah",
-      "title": "Six Days in Fallujah",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "afbdff159afa876b2cb0a92c36e2ce4becfda7909d6a24f54080d27e72d11bfd",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-smurfs-dreams",
-      "game_id": "the-smurfs-dreams",
-      "title": "The Smurfs - Dreams",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "25a8fa7d9b1eae907cf824b5821ebec66f4d0ec2391f89a46748205ecb9bf649",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:solar-ash",
-      "game_id": "solar-ash",
-      "title": "Solar Ash",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:sonic-racing-crossworlds",
-      "game_id": "sonic-racing-crossworlds",
-      "title": "Sonic Racing: CrossWorlds",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "010f9ac56120b9fd9d2c22901e333f7a6bbad04752c0ca728c13db214b39442b",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:soulstice",
-      "game_id": "soulstice",
-      "title": "Soulstice",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:south-of-midnight",
-      "game_id": "south-of-midnight",
-      "title": "South of Midnight",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3f428e4b069bc51edcc7c52839ad86abbcedc7237c7bdddfbfb942850e5e3743",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:split-fiction",
-      "game_id": "split-fiction",
-      "title": "Split Fiction",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "7fbd5087842082dca1e7941051020b076d513ece42bef0a88ef4e80d5a739972",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
-      "game_id": "spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
-      "title": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:squirrel-with-a-gun",
-      "game_id": "squirrel-with-a-gun",
-      "title": "Squirrel with a Gun",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "d83cb88a9030db3fb11112c163762ec75067b3e519ad651f32666af27ebb6201",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:stellar-blade",
-      "game_id": "stellar-blade",
-      "title": "Stellar Blade",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "5344000053a23e59f518d61e238614bebb1fbf990161b93552a73e9ee613fa02",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:stray",
-      "game_id": "stray",
-      "title": "Stray",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:styx-shards-of-darkness",
-      "game_id": "styx-shards-of-darkness",
-      "title": "Styx: Shards of Darkness",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:sword-and-fairy-7",
-      "game_id": "sword-and-fairy-7",
-      "title": "Sword and Fairy 7",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:system-shock-remake",
-      "game_id": "system-shock-remake",
-      "title": "System Shock Remake",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:tales-of-arise",
-      "game_id": "tales-of-arise",
-      "title": "Tales of Arise",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "a5139fedfb2fbd41b1df55bf88d1b3fb25703150889899996fd864ff3263906c",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:tales-of-kenzera-zau",
-      "game_id": "tales-of-kenzera-zau",
-      "title": "Tales of Kenzera: ZAU",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "cb1293636eba583ef6b46dfd83742a6cf3ae18e0f52a0ec739fdee96f2932ce6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:tekken-7",
-      "game_id": "tekken-7",
-      "title": "Tekken 7",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3e2a5649e3b744c679f1fc4ee6d66f5c89333a16bac46ce71e9971074069286f",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:terminator-resistance",
-      "game_id": "terminator-resistance",
-      "title": "Terminator: Resistance",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:the-thaumaturge",
-      "game_id": "the-thaumaturge",
-      "title": "The Thaumaturge",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "602da1c4d21c77eaeb6d12def86b769cc6966d2bd0d1e12bdb552ee7f601ada6",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:threshold",
-      "game_id": "threshold",
-      "title": "THRESHOLD",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "f01a94951ddc20ea4082412b05305c123adfcc690c4f1e4fab2f00924deb7a7f",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:thymesia",
-      "game_id": "thymesia",
-      "title": "Thymesia",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:tiny-tina-s-wonderlands",
-      "game_id": "tiny-tina-s-wonderlands",
-      "title": "Tiny Tina's Wonderlands",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "6a6b2a6222b488a8ce31907927d4569fbbf5bdee6087d083c43fb9296eb782cb",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:tokyo-xtreme-racer",
-      "game_id": "tokyo-xtreme-racer",
-      "title": "Tokyo Xtreme Racer",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "05dcb1c4561ee971481ad0f1b5e745d7b3af011ba5c9a28a91cfc1c40bdeaea2",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:trek-to-yomi",
-      "game_id": "trek-to-yomi",
-      "title": "Trek to Yomi",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:vampire-the-masquerade-bloodlines-2",
-      "game_id": "vampire-the-masquerade-bloodlines-2",
-      "title": "Vampire: The Masquerade - Bloodlines 2",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "b70eba5fb50927b57ba37e28cb7498d9308a529d47c8c910cfc9017c6ed282ee",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:vampyr",
-      "game_id": "vampyr",
-      "title": "Vampyr",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:warhammer-40-000-boltgun",
-      "game_id": "warhammer-40-000-boltgun",
-      "title": "Warhammer 40,000: Boltgun",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:we-happy-few",
-      "game_id": "we-happy-few",
-      "title": "We Happy Few",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:weird-west",
-      "game_id": "weird-west",
-      "title": "Weird West",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unreal:witchfire",
-      "game_id": "witchfire",
-      "title": "Witchfire",
-      "section": "unreal",
-      "profile_source": "unrealengine",
-      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5029,6 +3649,16 @@
       "reason": null
     },
     {
+      "source_key": "unity:r-e-p-o",
+      "game_id": "r-e-p-o",
+      "title": "R.E.P.O.",
+      "section": "unity",
+      "profile_source": "unityengine",
+      "note_sha256": "f2bfa4aedeb3206063bb4c7a3a5a6e11c3f94a13d99bde93ff3ca355b18a1ff8",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "unity:rain-world",
       "game_id": "rain-world",
       "title": "Rain World",
@@ -5045,16 +3675,6 @@
       "section": "unity",
       "profile_source": "unityengine",
       "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unity:r-e-p-o",
-      "game_id": "r-e-p-o",
-      "title": "R.E.P.O.",
-      "section": "unity",
-      "profile_source": "unityengine",
-      "note_sha256": "f2bfa4aedeb3206063bb4c7a3a5a6e11c3f94a13d99bde93ff3ca355b18a1ff8",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5509,9 +4129,9 @@
       "reason": null
     },
     {
-      "source_key": "unity:the-room-two",
-      "game_id": "the-room-two",
-      "title": "The Room Two",
+      "source_key": "unity:the-room-three",
+      "game_id": "the-room-three",
+      "title": "The Room Three",
       "section": "unity",
       "profile_source": "unityengine",
       "note_sha256": "2b4a244e5f28357b45b7723db206f2b18139d65818b9f5ada24889ceff3a5e69",
@@ -5519,9 +4139,9 @@
       "reason": null
     },
     {
-      "source_key": "unity:the-room-three",
-      "game_id": "the-room-three",
-      "title": "The Room Three",
+      "source_key": "unity:the-room-two",
+      "game_id": "the-room-two",
+      "title": "The Room Two",
       "section": "unity",
       "profile_source": "unityengine",
       "note_sha256": "2b4a244e5f28357b45b7723db206f2b18139d65818b9f5ada24889ceff3a5e69",
@@ -5565,36 +4185,6 @@
       "section": "unity",
       "profile_source": "unityengine",
       "note_sha256": "67d87253b4738cda769e729737e8acfbc6a1f7ae8d012a962ba9ccf425c2599a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unity:ultimate-chicken-horse",
-      "game_id": "ultimate-chicken-horse",
-      "title": "Ultimate Chicken Horse",
-      "section": "unity",
-      "profile_source": "unityengine",
-      "note_sha256": "4dc5aa1811aa84e90b6edbfe87c03c270b5d0bccaed3767942d8e8696151714a",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unity:untitled-goose-game",
-      "game_id": "untitled-goose-game",
-      "title": "Untitled Goose Game",
-      "section": "unity",
-      "profile_source": "unityengine",
-      "note_sha256": "45ca282d6b7f84ec329f6cd11977ccfbe6c773b2f026e815e993aae6dc0a6b0e",
-      "disposition": "curated_manual",
-      "reason": null
-    },
-    {
-      "source_key": "unity:vampire-survivors",
-      "game_id": "vampire-survivors",
-      "title": "Vampire Survivors",
-      "section": "unity",
-      "profile_source": "unityengine",
-      "note_sha256": "275e81fb40f8f02dae74bf853c25b0369b1b8eac5dddb2527854dd229d045258",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5659,6 +4249,16 @@
       "reason": null
     },
     {
+      "source_key": "unity:ultimate-chicken-horse",
+      "game_id": "ultimate-chicken-horse",
+      "title": "Ultimate Chicken Horse",
+      "section": "unity",
+      "profile_source": "unityengine",
+      "note_sha256": "4dc5aa1811aa84e90b6edbfe87c03c270b5d0bccaed3767942d8e8696151714a",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "unity:ultrakill",
       "game_id": "ultrakill",
       "title": "ULTRAKILL",
@@ -5699,6 +4299,16 @@
       "reason": null
     },
     {
+      "source_key": "unity:untitled-goose-game",
+      "game_id": "untitled-goose-game",
+      "title": "Untitled Goose Game",
+      "section": "unity",
+      "profile_source": "unityengine",
+      "note_sha256": "45ca282d6b7f84ec329f6cd11977ccfbe6c773b2f026e815e993aae6dc0a6b0e",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "unity:v-rising",
       "game_id": "v-rising",
       "title": "V Rising",
@@ -5715,6 +4325,16 @@
       "section": "unity",
       "profile_source": "unityengine",
       "note_sha256": "9b22c84a450baf71416f45a69977618f6ff56549cd70dd31e85410d496c2129c",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unity:vampire-survivors",
+      "game_id": "vampire-survivors",
+      "title": "Vampire Survivors",
+      "section": "unity",
+      "profile_source": "unityengine",
+      "note_sha256": "275e81fb40f8f02dae74bf853c25b0369b1b8eac5dddb2527854dd229d045258",
       "disposition": "curated_manual",
       "reason": null
     },
@@ -5859,134 +4479,1544 @@
       "reason": null
     },
     {
-      "source_key": "main:black-mesa",
-      "game_id": "black-mesa",
-      "title": "Black Mesa",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
-    },
-    {
-      "source_key": "main:counter-strike-source",
-      "game_id": "counter-strike-source",
-      "title": "Counter Strike: Source",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "4ebd47e361f0ceed424eb9a0ce4ae4454591472d95391041809fda54284b57c2",
+      "source_key": "unreal:abiotic-factor",
+      "game_id": "abiotic-factor",
+      "title": "Abiotic Factor",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "2a59e923c05ccd966cb0e419f3199bee4f67cf908152241e020501e6daefb28d",
       "disposition": "curated_manual",
       "reason": null
     },
     {
-      "source_key": "main:day-of-defeat-source",
-      "game_id": "day-of-defeat-source",
-      "title": "Day of Defeat: Source",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "25de446bd5103a01b28c24ebd0400c8c3e6aa517916ca6242814ab47b81ec1ec",
-      "disposition": "omitted",
-      "reason": "The 64-bit requirement is represented by the manifest architecture."
-    },
-    {
-      "source_key": "main:entropy-zero",
-      "game_id": "entropy-zero",
-      "title": "Entropy: Zero",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
-    },
-    {
-      "source_key": "main:entropy-zero-2",
-      "game_id": "entropy-zero-2",
-      "title": "Entropy: Zero 2",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
-    },
-    {
-      "source_key": "main:garry-s-mod",
-      "game_id": "garry-s-mod",
-      "title": "Garry's Mod",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "d7da24d1a127074e5138b69b3d965f652e50ca3708179d4d65028ae4d70074c6",
+      "source_key": "unreal:abzu",
+      "game_id": "abzu",
+      "title": "ABZÛ",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "189cdf5a85c13919d41cf3fed0a8140871cae3178e37a126c4abdd0e5cc2e696",
       "disposition": "curated_manual",
       "reason": null
     },
     {
-      "source_key": "main:half-life-2",
-      "game_id": "half-life-2",
-      "title": "Half Life 2",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
-    },
-    {
-      "source_key": "main:left-4-dead",
-      "game_id": "left-4-dead",
-      "title": "Left 4 Dead",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "8d38ee8b3ac5a4d47202c50a399169d8a793a483cbe3426aae8c3c9d3e35557e",
+      "source_key": "unreal:age-of-darkness-final-stand",
+      "game_id": "age-of-darkness-final-stand",
+      "title": "Age of Darkness: Final Stand",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3c5cfcd154c712253e2f1340dcc4327a1cb48bf0672d6901068901508a673cca",
       "disposition": "curated_manual",
       "reason": null
     },
     {
-      "source_key": "main:left-4-dead-2",
-      "game_id": "left-4-dead-2",
-      "title": "Left 4 Dead 2",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
+      "source_key": "unreal:aliens-dark-descent",
+      "game_id": "aliens-dark-descent",
+      "title": "Aliens: Dark Descent",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f01a94951ddc20ea4082412b05305c123adfcc690c4f1e4fab2f00924deb7a7f",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
-      "source_key": "main:no-more-room-in-hell",
-      "game_id": "no-more-room-in-hell",
-      "title": "No More Room in Hell",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "25de446bd5103a01b28c24ebd0400c8c3e6aa517916ca6242814ab47b81ec1ec",
-      "disposition": "omitted",
-      "reason": "The 64-bit requirement is represented by the manifest architecture."
+      "source_key": "unreal:aphelion",
+      "game_id": "aphelion",
+      "title": "Aphelion",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "2ee09e98ecaeacf21e086dad0ae63ce24093328e2dd8297eca14ba7dcab138cb",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
-      "source_key": "main:portal",
-      "game_id": "portal",
-      "title": "Portal",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
+      "source_key": "unreal:ashen",
+      "game_id": "ashen",
+      "title": "Ashen",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "502e1eab9a3e75dc9c7f0e0fa9fbe4c71181480457de70f9e63823d1a89fe174",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
-      "source_key": "main:portal-2",
-      "game_id": "portal-2",
-      "title": "Portal 2",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "7c3c6701af6d2a3ef414ed1d95742aafa7a8b51b40af1c8d1779dbff6b9b7e2a",
-      "disposition": "omitted",
-      "reason": "The 32-bit requirement is represented by the manifest architecture."
+      "source_key": "unreal:asterigos-curse-of-the-stars",
+      "game_id": "asterigos-curse-of-the-stars",
+      "title": "Asterigos: Curse of the Stars",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
-      "source_key": "main:team-fortress-2",
-      "game_id": "team-fortress-2",
-      "title": "Team Fortress 2",
-      "section": "main",
-      "profile_source": "game",
-      "note_sha256": "25de446bd5103a01b28c24ebd0400c8c3e6aa517916ca6242814ab47b81ec1ec",
+      "source_key": "unreal:astroneer",
+      "game_id": "astroneer",
+      "title": "Astroneer",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "b4623cb81b2557515b2caafdcf59d32601de0165ed8a5cb57497ed155bc623ef",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:atomic-heart",
+      "game_id": "atomic-heart",
+      "title": "Atomic Heart",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1f55bc357789fd1637646033b1bd387e6be98be17f8b34f4354a474527edf49a",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:banishers-ghosts-of-new-eden",
+      "game_id": "banishers-ghosts-of-new-eden",
+      "title": "Banishers: Ghosts of New Eden",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "2ee09e98ecaeacf21e086dad0ae63ce24093328e2dd8297eca14ba7dcab138cb",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:bloodstained-ritual-of-the-night",
+      "game_id": "bloodstained-ritual-of-the-night",
+      "title": "Bloodstained: Ritual of the Night",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:borderlands-3",
+      "game_id": "borderlands-3",
+      "title": "Borderlands 3",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "138e5589f5d90921097edc15a3f73276b798f0c8425876ff64528dc771040fd7",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:bramble-the-mountain-king",
+      "game_id": "bramble-the-mountain-king",
+      "title": "Bramble: The Mountain King",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:bright-memory-infinite",
+      "game_id": "bright-memory-infinite",
+      "title": "Bright Memory: Infinite",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "740a143a22ce4f01f9de8aaffa4ccd422077abc1c55d3a81d5b2687d89e9d94a",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:call-of-the-sea",
+      "game_id": "call-of-the-sea",
+      "title": "Call of the Sea",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:cepheus-protocol",
+      "game_id": "cepheus-protocol",
+      "title": "Cepheus Protocol",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "0d5b421cff8a01dc92d093ff94b2223184240eb4372a2931c799ed29dd7f07bf",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:chernobylite",
+      "game_id": "chernobylite",
+      "title": "Chernobylite",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "d75839632cd8f9251b5a504da164c3cc41bf7143aa8625c49efc2e6b7ce1199b",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:choo-choo-charles",
+      "game_id": "choo-choo-charles",
+      "title": "Choo-Choo Charles",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3311ecdbb7cc7bbe4845a2321b0df20f59ff849f07492ccfd81de49ac0a0f3af",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:chorus",
+      "game_id": "chorus",
+      "title": "Chorus",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:clash-artifacts-of-chaos",
+      "game_id": "clash-artifacts-of-chaos",
+      "title": "Clash: Artifacts of Chaos",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:colony-ship-a-post-earth-role-playing-game",
+      "game_id": "colony-ship-a-post-earth-role-playing-game",
+      "title": "Colony Ship: A Post-Earth Role Playing Game",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "6edeae0e664d622007cf0bab94fb84c1fe800bdf3046bab4bcb113f427f3785e",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:crisis-core-ff7-reunion",
+      "game_id": "crisis-core-ff7-reunion",
+      "title": "Crisis Core: FF7 Reunion",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "947066e67af8df8389f00a8e9387d52a6bfc69c5578a95ebe82d54a5c1104654",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:cronos-the-new-dawn",
+      "game_id": "cronos-the-new-dawn",
+      "title": "Cronos: The New Dawn",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "041b58597709216a6feffd87bf6cd75e1999b3e7423873562cced22593248fe7",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:daemon-x-machina",
+      "game_id": "daemon-x-machina",
+      "title": "DAEMON X MACHINA",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:dahlia-view",
+      "game_id": "dahlia-view",
+      "title": "Dahlia View",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "d5a727b0fe273d0ca34dbcfa3c1664edcee533a3069ddebdeb10c056e09af5d1",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:darksiders-3",
+      "game_id": "darksiders-3",
+      "title": "Darksiders 3",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "41ccf573b93deccf4b0c02fbcdc7eaa978a1ea9d46fc2f67d36e104513c337d3",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:darksiders-genesis",
+      "game_id": "darksiders-genesis",
+      "title": "Darksiders Genesis",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ab70880cc90b9a104ec47d0ecc81ccda46d70fef102d16ab9f00d29d2aa0eae8",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:daymare-1994-sandcastle",
+      "game_id": "daymare-1994-sandcastle",
+      "title": "Daymare: 1994 Sandcastle",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:dead-as-disco",
+      "game_id": "dead-as-disco",
+      "title": "Dead as Disco",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ade2fa085c61c4709e730f30a747fc8da8b7abc0cb5f06c0148161b794fd4fb1",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:deadlink",
+      "game_id": "deadlink",
+      "title": "Deadlink",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "0780a435d889b70f93ace7998f0f792bf3bfd605bd9f6ccc19a3153d5f5882c9",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:deep-rock-galactic",
+      "game_id": "deep-rock-galactic",
+      "title": "Deep Rock Galactic",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "80b7a6a04ccaa23d6cd596b645d0307fafaf5272f59decb85316755451c3bfda",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:demon-slayer-kny-hinokami-chronicles",
+      "game_id": "demon-slayer-kny-hinokami-chronicles",
+      "title": "Demon Slayer: KNY - Hinokami Chronicles",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:dnf-duel",
+      "game_id": "dnf-duel",
+      "title": "DNF Duel",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:dragon-ball-z-kakarot",
+      "game_id": "dragon-ball-z-kakarot",
+      "title": "Dragon Ball Z: Kakarot",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "8dc6fe49536bdf40e8b37f3efc51fcb24eacbeab80426d5ffb28fc30fdf01b2d",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:dragon-quest-iii-hd-2d-remake",
+      "game_id": "dragon-quest-iii-hd-2d-remake",
+      "title": "Dragon Quest III HD-2D Remake",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:echo-point-nova",
+      "game_id": "echo-point-nova",
+      "title": "Echo Point Nova",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:en-garde",
+      "game_id": "en-garde",
+      "title": "En Garde!",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "60bd13ce5c13f49424f7b796addfe86a3f8d436ab71df15f1b6cf130a6abb09c",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:enotria-the-last-song",
+      "game_id": "enotria-the-last-song",
+      "title": "Enotria: The Last Song",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1b1c91ccb7520734dc38267fb112171c1d4498088c13ffbdfe7b91efbb7363e3",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:escape-from-ever-after",
+      "game_id": "escape-from-ever-after",
+      "title": "Escape from Ever After",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:everspace",
+      "game_id": "everspace",
+      "title": "EVERSPACE",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "8f6b49b10aa4eab95755e46859dcba2827b35a6fc2d252ee8ee68732ae937f4e",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:everspace-2",
+      "game_id": "everspace-2",
+      "title": "EVERSPACE 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "8d7fe55dcbec3ccb42b13b7d5a66a62aeeea9b128d7ee32a512ef2657745dbf2",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:evil-west",
+      "game_id": "evil-west",
+      "title": "Evil West",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:flyknight",
+      "game_id": "flyknight",
+      "title": "FlyKnight",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:forgive-me-father",
+      "game_id": "forgive-me-father",
+      "title": "Forgive Me Father",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1112dc1fb2c03f93c7b50de0627a6f8cdec6c14f751a24c7486956dcdc463963",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:fort-solis",
+      "game_id": "fort-solis",
+      "title": "Fort Solis",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:ghostrunner",
+      "game_id": "ghostrunner",
+      "title": "Ghostrunner",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "95682fc3a4280d9f48a545433bcaa38e94c583ac164e2f6cc8397790b645e386",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:ghostrunner-2",
+      "game_id": "ghostrunner-2",
+      "title": "Ghostrunner 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1a3f8ff4308e71e5fa2ffe456c56384e6e7aa48999bfc73d5b7e38a96197b767",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:gothic-1-remake",
+      "game_id": "gothic-1-remake",
+      "title": "Gothic 1 Remake",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:granblue-fantasy-versus",
+      "game_id": "granblue-fantasy-versus",
+      "title": "Granblue Fantasy: Versus",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "bc67426cd1efe1279f884384ce6d1f795e1f6f1564ec60c78777ed5c14d2cfe6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:grounded",
+      "game_id": "grounded",
+      "title": "Grounded",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1f55bc357789fd1637646033b1bd387e6be98be17f8b34f4354a474527edf49a",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:guilty-gear-strive",
+      "game_id": "guilty-gear-strive",
+      "title": "Guilty Gear Strive",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "fccd3ec6693f10bb9d2bd9e5bb5d393cd912b87d6edd1a34131426678493b03a",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:hell-is-us",
+      "game_id": "hell-is-us",
+      "title": "Hell is Us",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "a4613806a700df99d86981ccba029db2a9e19c0f7f979afc7be261389a72b916",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:hogwarts-legacy",
+      "game_id": "hogwarts-legacy",
+      "title": "Hogwarts Legacy",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "9752f2394300f684aa2ce604d80fc81c4e0c3e51f600ea748cad20e1a059e5b9",
       "disposition": "omitted",
-      "reason": "The 64-bit requirement is represented by the manifest architecture."
+      "reason": "The upstream note only redirects to the RenoDX Discord channel for the generic Unreal Engine build that RenderPilot already provides automatically."
+    },
+    {
+      "source_key": "unreal:hyper-light-breaker",
+      "game_id": "hyper-light-breaker",
+      "title": "Hyper Light Breaker",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:indika",
+      "game_id": "indika",
+      "title": "Indika",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:industria",
+      "game_id": "industria",
+      "title": "INDUSTRIA",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "a6bea25ce4695919920ccfcdb523d4b1ab34ee8f1098b9cdc5ac713542bb4a08",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:infinity-nikki",
+      "game_id": "infinity-nikki",
+      "title": "Infinity Nikki",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:inzoi",
+      "game_id": "inzoi",
+      "title": "InZOI",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:islands-of-insight",
+      "game_id": "islands-of-insight",
+      "title": "Islands of Insight",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "9fbd75bda7db7adc616c6fdfc82a197777928000c1f8c94e61f7f9224acc5abf",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:it-takes-two",
+      "game_id": "it-takes-two",
+      "title": "It Takes Two",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "71feebb1418e1ba0d48a77c6d729f056bdb024a157f0495f25257de2b1e6f764",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:jdm-japanese-drift-master",
+      "game_id": "jdm-japanese-drift-master",
+      "title": "JDM: Japanese Drift Master",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "5fde85c4b235c98b581e23a97db3de89f08ae68d03f4e93f23f3b84c0dab8ba2",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:journey-to-the-savage-planet",
+      "game_id": "journey-to-the-savage-planet",
+      "title": "Journey to the Savage Planet",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:jusant",
+      "game_id": "jusant",
+      "title": "Jusant",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:just-die-already",
+      "game_id": "just-die-already",
+      "title": "Just Die Already",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:kena-bridge-of-spirits",
+      "game_id": "kena-bridge-of-spirits",
+      "title": "Kena: Bridge of Spirits",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f94c1f901db27408c22c54f5447be6ffe99ce44b383cb2b3a4920e379a7fed27",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:kingdom-hearts-iii",
+      "game_id": "kingdom-hearts-iii",
+      "title": "Kingdom Hearts III",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "713e53b98d39c3094cb56117594784eb2bf410b4e84560ea07d17a540f20a45d",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:kitten-burst",
+      "game_id": "kitten-burst",
+      "title": "Kitten Burst",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:lay-of-the-land",
+      "game_id": "lay-of-the-land",
+      "title": "Lay of the Land",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3af2c331bd95bb9c47f3828b09a80bc599533339c8e53afa860812aaf86983d7",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:lego-2k-drive",
+      "game_id": "lego-2k-drive",
+      "title": "LEGO 2K Drive",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1a73c3fdea131669310c903ef82036197f553dee61cc9858e12cc40aeaf25b04",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:lies-of-p",
+      "game_id": "lies-of-p",
+      "title": "Lies of P",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ff03a9bc1b3d45d8a3e3cdc4c9b876ee86f019a96c3dd03bcf60706bea3e59d6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:life-is-strange-true-colors",
+      "game_id": "life-is-strange-true-colors",
+      "title": "Life is Strange: True Colors",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:lightyear-frontier",
+      "game_id": "lightyear-frontier",
+      "title": "Lightyear Frontier",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "b1b17720b4c02799221f68090e1952a84cc960b23b174de7da498fe700d0a743",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:little-nightmares",
+      "game_id": "little-nightmares",
+      "title": "Little Nightmares",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "69b24a8376f2bcb502f7b82e07392bbe0ba8156e9e644928f02eddbdbc0ba161",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:little-nightmares-enhanced-edition",
+      "game_id": "little-nightmares-enhanced-edition",
+      "title": "Little Nightmares (Enhanced Edition)",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "69b24a8376f2bcb502f7b82e07392bbe0ba8156e9e644928f02eddbdbc0ba161",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:little-nightmares-ii",
+      "game_id": "little-nightmares-ii",
+      "title": "Little Nightmares II",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "50c85c558963241aa83dc4ade95b93ab478d350d363cabe176153be688d1edd5",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:little-nightmares-iii",
+      "game_id": "little-nightmares-iii",
+      "title": "Little Nightmares III",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f7e2c9eb7cf2f90a19285248121d4175add4930e65e0a134608a19c9fb1ab506",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:lords-of-the-fallen-2023",
+      "game_id": "lords-of-the-fallen-2023",
+      "title": "Lords of the Fallen (2023)",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "148cc041ba5b5c88e4516e71b3fe0d44a8bfbbc724e75ac5189ff04597bcbd14",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:lost-soul-aside",
+      "game_id": "lost-soul-aside",
+      "title": "Lost Soul Aside",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ff03a9bc1b3d45d8a3e3cdc4c9b876ee86f019a96c3dd03bcf60706bea3e59d6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:mafia-the-old-country",
+      "game_id": "mafia-the-old-country",
+      "title": "Mafia: The Old Country",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "80b7a6a04ccaa23d6cd596b645d0307fafaf5272f59decb85316755451c3bfda",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:marvel-s-midnight-suns",
+      "game_id": "marvel-s-midnight-suns",
+      "title": "Marvel's Midnight Suns",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "80b7a6a04ccaa23d6cd596b645d0307fafaf5272f59decb85316755451c3bfda",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:master-detective-archives-rain-code-plus",
+      "game_id": "master-detective-archives-rain-code-plus",
+      "title": "Master Detective Archives: RAIN CODE Plus",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "12ebbce0f206191652a998de4446394ac9158633f342eed39f5297e250933f62",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:metal-eden",
+      "game_id": "metal-eden",
+      "title": "METAL EDEN",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "2693081c9a2b55f882bebddaeda54aaa1daa7660a95e4f195ba1243bf2ca428e",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:metro-gravity",
+      "game_id": "metro-gravity",
+      "title": "Metro Gravity",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f490f64ff26aba99758d82578597a30681f306ae9d5651d33f31b1ddfdab5b82",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:miasma-chronicles",
+      "game_id": "miasma-chronicles",
+      "title": "Miasma Chronicles",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "9476e3bc01597703e445eded6afdbf2892a68f9a05b051cb87d22d7a9d3c13ff",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:motorslice",
+      "game_id": "motorslice",
+      "title": "MotorSlice",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:murky-divers",
+      "game_id": "murky-divers",
+      "title": "Murky Divers",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "e515e8cc7a111a95431c9685c0333ab2bdcf0ded07e57b6c7de6fefea7f90f14",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:necromunda-hired-gun",
+      "game_id": "necromunda-hired-gun",
+      "title": "Necromunda: Hired Gun",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:neverness-to-everness",
+      "game_id": "neverness-to-everness",
+      "title": "Neverness to Everness",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad101f57c9c94308091bd9cc04f97d2b5a84a44645d7326c9511a16c6c29969",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:ninja-gaiden-2-black",
+      "game_id": "ninja-gaiden-2-black",
+      "title": "NINJA GAIDEN 2 Black",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "a3d92449e518468aae94b99c497063a1bdd59a5984c2b446af6012683b4b593b",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:nobody-wants-to-die",
+      "game_id": "nobody-wants-to-die",
+      "title": "Nobody Wants to Die",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f04e2acaff3e3dc66324a31a51a537a51acfcfd0b95697f724579445a03596e7",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:octopath-traveler",
+      "game_id": "octopath-traveler",
+      "title": "Octopath Traveler",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:octopath-traveler-ii",
+      "game_id": "octopath-traveler-ii",
+      "title": "Octopath Traveler II",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:outriders",
+      "game_id": "outriders",
+      "title": "Outriders",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "4975dd1899d56c467a262ea95e6876a0a99eb5da070bb6cfe37f59a39e20f3bd",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:pacific-drive",
+      "game_id": "pacific-drive",
+      "title": "Pacific Drive",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:palworld",
+      "game_id": "palworld",
+      "title": "Palworld",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "86851080ad01be0a5d23dd36ce77d25485b7e6a6eaba4ddf185b9f4eae81fce1",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:persona-3-reload",
+      "game_id": "persona-3-reload",
+      "title": "Persona 3 Reload",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "7527eaf7a06b19ca40f1e9367afba549935fcff826cac6d1c70d971b5e100f7f",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:police-simulator-patrol-officer",
+      "game_id": "police-simulator-patrol-officer",
+      "title": "Police Simulator: Patrol Officer",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ff03a9bc1b3d45d8a3e3cdc4c9b876ee86f019a96c3dd03bcf60706bea3e59d6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:psychonauts-2",
+      "game_id": "psychonauts-2",
+      "title": "Psychonauts 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ccd515a2cf36fac490db5b09b7ea02d1b69875f18f90cf9791e29ab72427d7da",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:ready-or-not",
+      "game_id": "ready-or-not",
+      "title": "Ready or Not",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "1d6ba16b3117328bb3e2cfe22b02eb93c67e881f3fa0781573c29921b99e2df4",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:reanimal",
+      "game_id": "reanimal",
+      "title": "REANIMAL",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "0dd14cd1c727ecb7656ad0b563b141b189037de67be51212bb740d00336caeb7",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:redout-2",
+      "game_id": "redout-2",
+      "title": "Redout 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "94287b8ce39015ee01b5a7704db0c1618261bfab479d0e2ab60ab68424a44cae",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:remnant-2",
+      "game_id": "remnant-2",
+      "title": "Remnant 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:returnal",
+      "game_id": "returnal",
+      "title": "Returnal",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "b1d0a803dadc20d4b9d35253246abc38690747f454d8b862d3c99d0848862341",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:runescape-dragonwilds",
+      "game_id": "runescape-dragonwilds",
+      "title": "RuneScape: Dragonwilds",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "c18f7fdeeac21ce6e239d2e3b9a47718ada4fb640a35b4618ed2f00f9268f593",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:rv-there-yet",
+      "game_id": "rv-there-yet",
+      "title": "RV There Yet?",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:sackboy-a-big-adventure",
+      "game_id": "sackboy-a-big-adventure",
+      "title": "Sackboy: A Big Adventure",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ba01d75752c0e4b2c84bee4a124d8542087a3eb7533e5c6a63c65f39bf807887",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:satisfactory",
+      "game_id": "satisfactory",
+      "title": "Satisfactory",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "d26e5631095982ef37036adbcca266d68331f8430184f3524e60c687f07b9bf5",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:scarlet-nexus",
+      "game_id": "scarlet-nexus",
+      "title": "Scarlet Nexus",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "a523730474cc5f2630e67b793f386dbb805124c9b7e9fea8987f7dddd6826835",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:scorn",
+      "game_id": "scorn",
+      "title": "Scorn",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "34f0a0440e5d1a1bc2364b811c8118f1c8a3f263478c75da564f34db84743bcd",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:severed-steel",
+      "game_id": "severed-steel",
+      "title": "Severed Steel",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:sifu",
+      "game_id": "sifu",
+      "title": "Sifu",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "62ce6091c700178ad147c7a1f222493e8571959be54c98d0d3b3432eb745e827",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:six-days-in-fallujah",
+      "game_id": "six-days-in-fallujah",
+      "title": "Six Days in Fallujah",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "afbdff159afa876b2cb0a92c36e2ce4becfda7909d6a24f54080d27e72d11bfd",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:solar-ash",
+      "game_id": "solar-ash",
+      "title": "Solar Ash",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:sonic-racing-crossworlds",
+      "game_id": "sonic-racing-crossworlds",
+      "title": "Sonic Racing: CrossWorlds",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "010f9ac56120b9fd9d2c22901e333f7a6bbad04752c0ca728c13db214b39442b",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:soulstice",
+      "game_id": "soulstice",
+      "title": "Soulstice",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:south-of-midnight",
+      "game_id": "south-of-midnight",
+      "title": "South of Midnight",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3f428e4b069bc51edcc7c52839ad86abbcedc7237c7bdddfbfb942850e5e3743",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:split-fiction",
+      "game_id": "split-fiction",
+      "title": "Split Fiction",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "7fbd5087842082dca1e7941051020b076d513ece42bef0a88ef4e80d5a739972",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+      "game_id": "spongebob-squarepants-battle-for-bikini-bottom-rehydrated",
+      "title": "SpongeBob SquarePants: Battle for Bikini Bottom - Rehydrated",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:squirrel-with-a-gun",
+      "game_id": "squirrel-with-a-gun",
+      "title": "Squirrel with a Gun",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "d83cb88a9030db3fb11112c163762ec75067b3e519ad651f32666af27ebb6201",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:stellar-blade",
+      "game_id": "stellar-blade",
+      "title": "Stellar Blade",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "5344000053a23e59f518d61e238614bebb1fbf990161b93552a73e9ee613fa02",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:stray",
+      "game_id": "stray",
+      "title": "Stray",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:styx-shards-of-darkness",
+      "game_id": "styx-shards-of-darkness",
+      "title": "Styx: Shards of Darkness",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:sword-and-fairy-7",
+      "game_id": "sword-and-fairy-7",
+      "title": "Sword and Fairy 7",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:system-shock-remake",
+      "game_id": "system-shock-remake",
+      "title": "System Shock Remake",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:tales-of-arise",
+      "game_id": "tales-of-arise",
+      "title": "Tales of Arise",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "a5139fedfb2fbd41b1df55bf88d1b3fb25703150889899996fd864ff3263906c",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:tales-of-kenzera-zau",
+      "game_id": "tales-of-kenzera-zau",
+      "title": "Tales of Kenzera: ZAU",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "cb1293636eba583ef6b46dfd83742a6cf3ae18e0f52a0ec739fdee96f2932ce6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:tekken-7",
+      "game_id": "tekken-7",
+      "title": "Tekken 7",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3e2a5649e3b744c679f1fc4ee6d66f5c89333a16bac46ce71e9971074069286f",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:terminator-resistance",
+      "game_id": "terminator-resistance",
+      "title": "Terminator: Resistance",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-alters",
+      "game_id": "the-alters",
+      "title": "The Alters",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "9de2577bc26959c5d587878db1c6ed74218831d3f3c9de6f0c283259b9000607",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-ascent",
+      "game_id": "the-ascent",
+      "title": "The Ascent",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-awesome-adventures-of-captain-spirit",
+      "game_id": "the-awesome-adventures-of-captain-spirit",
+      "title": "The Awesome Adventures of Captain Spirit",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-cabin-factory",
+      "game_id": "the-cabin-factory",
+      "title": "The Cabin Factory",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "ac88b34861d4e694af3722f9b58a6f9a0d5dff34c5913fd4497b445971ac3839",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-forgotten-city",
+      "game_id": "the-forgotten-city",
+      "title": "The Forgotten City",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-invincible",
+      "game_id": "the-invincible",
+      "title": "The Invincible",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-medium",
+      "game_id": "the-medium",
+      "title": "The Medium",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "9b15116fe21ce61493374a5b4497fea0777333839bc2f5bd0ef3b0dfaf37e2d8",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-midnight-walk",
+      "game_id": "the-midnight-walk",
+      "title": "The Midnight Walk",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-occupation",
+      "game_id": "the-occupation",
+      "title": "The Occupation",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-outer-worlds",
+      "game_id": "the-outer-worlds",
+      "title": "The Outer Worlds",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f01a94951ddc20ea4082412b05305c123adfcc690c4f1e4fab2f00924deb7a7f",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-outer-worlds-2",
+      "game_id": "the-outer-worlds-2",
+      "title": "The Outer Worlds 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3050d1f57039e1b566fbbb7e8617fc6b69f8a5d1eacf0c2d9fa936d310c96a23",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-outer-worlds-spacer-s-choice-edition",
+      "game_id": "the-outer-worlds-spacer-s-choice-edition",
+      "title": "The Outer Worlds: Spacer's Choice Edition",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "70cc94709f1c5391655027e3b56615ce832c40fbbe7b5af2451abc2fc0c153ba",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-outlast-trials",
+      "game_id": "the-outlast-trials",
+      "title": "The Outlast Trials",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "9476e3bc01597703e445eded6afdbf2892a68f9a05b051cb87d22d7a9d3c13ff",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-smurfs-dreams",
+      "game_id": "the-smurfs-dreams",
+      "title": "The Smurfs - Dreams",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "25a8fa7d9b1eae907cf824b5821ebec66f4d0ec2391f89a46748205ecb9bf649",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:the-thaumaturge",
+      "game_id": "the-thaumaturge",
+      "title": "The Thaumaturge",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "602da1c4d21c77eaeb6d12def86b769cc6966d2bd0d1e12bdb552ee7f601ada6",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:threshold",
+      "game_id": "threshold",
+      "title": "THRESHOLD",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "f01a94951ddc20ea4082412b05305c123adfcc690c4f1e4fab2f00924deb7a7f",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:thymesia",
+      "game_id": "thymesia",
+      "title": "Thymesia",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:tiny-tina-s-wonderlands",
+      "game_id": "tiny-tina-s-wonderlands",
+      "title": "Tiny Tina's Wonderlands",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "6a6b2a6222b488a8ce31907927d4569fbbf5bdee6087d083c43fb9296eb782cb",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:tokyo-xtreme-racer",
+      "game_id": "tokyo-xtreme-racer",
+      "title": "Tokyo Xtreme Racer",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "05dcb1c4561ee971481ad0f1b5e745d7b3af011ba5c9a28a91cfc1c40bdeaea2",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:trek-to-yomi",
+      "game_id": "trek-to-yomi",
+      "title": "Trek to Yomi",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:vampire-the-masquerade-bloodlines-2",
+      "game_id": "vampire-the-masquerade-bloodlines-2",
+      "title": "Vampire: The Masquerade - Bloodlines 2",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "b70eba5fb50927b57ba37e28cb7498d9308a529d47c8c910cfc9017c6ed282ee",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:vampyr",
+      "game_id": "vampyr",
+      "title": "Vampyr",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:warhammer-40-000-boltgun",
+      "game_id": "warhammer-40-000-boltgun",
+      "title": "Warhammer 40,000: Boltgun",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:we-happy-few",
+      "game_id": "we-happy-few",
+      "title": "We Happy Few",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:weird-west",
+      "game_id": "weird-west",
+      "title": "Weird West",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "719b83c2b21db2140fd0fbb4e37462318f28cfce5cd37817e013655e606e3a85",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
+      "source_key": "unreal:witchfire",
+      "game_id": "witchfire",
+      "title": "Witchfire",
+      "section": "unreal",
+      "profile_source": "unrealengine",
+      "note_sha256": "3ad4c99e734b6f8db8e17bd6c80ab9ab03456feb820316b96ce0cb7de6b189f6",
+      "disposition": "curated_manual",
+      "reason": null
     }
   ]
 }

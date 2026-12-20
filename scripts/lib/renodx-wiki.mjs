@@ -99,6 +99,31 @@ export function slugify(name) {
     .replace(/^-|-$/g, "");
 }
 
+function splitConcatenatedModsRows(cells, headerCount, columnsMapping) {
+  if (
+    headerCount < 3 ||
+    cells.length < headerCount * 2 ||
+    cells.length % headerCount !== 0
+  ) {
+    return [cells];
+  }
+  const splitRows = [];
+  for (let offset = 0; offset < cells.length; offset += headerCount) {
+    const chunk = cells.slice(offset, offset + headerCount);
+    const name = extractMarkdownLinkLabel(getCellValue(chunk, columnsMapping.nameIndex));
+    if (!name) return [cells];
+    if (
+      offset > 0 &&
+      columnsMapping.statusIndex >= 0 &&
+      parseStatus(getCellValue(chunk, columnsMapping.statusIndex)) === "unknown"
+    ) {
+      return [cells];
+    }
+    splitRows.push(chunk);
+  }
+  return splitRows;
+}
+
 export function parseRenodxWikiRows(markdown) {
   const rows = [];
   let sawModsTable = false;
@@ -112,19 +137,26 @@ export function parseRenodxWikiRows(markdown) {
     if (!columnsMapping) continue;
 
     sawModsTable = true;
-    for (const cells of table.rows) {
-      const row = parseWikiRow(
-        cells,
+    for (const rawCells of table.rows) {
+      for (const cells of splitConcatenatedModsRows(
+        rawCells,
+        table.headers.length,
         columnsMapping,
-        table.engineContext,
-        table.engineContext ?? "main",
-      );
-      if (row) {
-        const baseSourceKey = `${row.section}:${slugify(row.name)}`;
-        const occurrence = (sourceKeyCounts.get(baseSourceKey) ?? 0) + 1;
-        sourceKeyCounts.set(baseSourceKey, occurrence);
-        row.sourceKey = occurrence === 1 ? baseSourceKey : `${baseSourceKey}:${occurrence}`;
-        rows.push(row);
+      )) {
+        const row = parseWikiRow(
+          cells,
+          columnsMapping,
+          table.engineContext,
+          table.engineContext ?? "main",
+        );
+        if (row) {
+          const baseSourceKey = `${row.section}:${slugify(row.name)}`;
+          const occurrence = (sourceKeyCounts.get(baseSourceKey) ?? 0) + 1;
+          sourceKeyCounts.set(baseSourceKey, occurrence);
+          row.sourceKey =
+            occurrence === 1 ? baseSourceKey : `${baseSourceKey}:${occurrence}`;
+          rows.push(row);
+        }
       }
     }
   }

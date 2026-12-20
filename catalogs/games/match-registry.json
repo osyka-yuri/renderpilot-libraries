@@ -3758,6 +3758,20 @@
       ]
     },
     {
+      "id": "call-of-duty-wwii",
+      "rules": [
+        {
+          "id": "steam-476600",
+          "kind": "steam_appid",
+          "value": "476600",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#call-of-duty-wwii"
+          }
+        }
+      ]
+    },
+    {
       "id": "call-of-juarez",
       "rules": [
         {
@@ -6264,6 +6278,20 @@
       ]
     },
     {
+      "id": "detroit-become-human",
+      "rules": [
+        {
+          "id": "steam-1222140",
+          "kind": "steam_appid",
+          "value": "1222140",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#detroit-become-human"
+          }
+        }
+      ]
+    },
+    {
       "id": "deus-ex-human-revolution",
       "rules": [
         {
@@ -6675,6 +6703,34 @@
           "provenance": {
             "source": "optiscaler-reviewed-match",
             "locator": "main:0159"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doom-2016",
+      "rules": [
+        {
+          "id": "steam-379720",
+          "kind": "steam_appid",
+          "value": "379720",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#doom-2016"
+          }
+        }
+      ]
+    },
+    {
+      "id": "doom-3-dhewm3",
+      "rules": [
+        {
+          "id": "steam-9050",
+          "kind": "steam_appid",
+          "value": "9050",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#doom-3-dhewm3"
           }
         }
       ]
@@ -9298,6 +9354,20 @@
       ]
     },
     {
+      "id": "gears-5",
+      "rules": [
+        {
+          "id": "steam-1097840",
+          "kind": "steam_appid",
+          "value": "1097840",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#gears-5"
+          }
+        }
+      ]
+    },
+    {
       "id": "gears-of-war-e-day",
       "rules": [
         {
@@ -9321,6 +9391,20 @@
           "provenance": {
             "source": "optiscaler-reviewed-match",
             "locator": "main:0235"
+          }
+        }
+      ]
+    },
+    {
+      "id": "gears-tactics",
+      "rules": [
+        {
+          "id": "steam-1184050",
+          "kind": "steam_appid",
+          "value": "1184050",
+          "provenance": {
+            "source": "renodx-match-overlay",
+            "locator": "catalogs/addons/renodx/match_overlay.json#gears-tactics"
           }
         }
       ]

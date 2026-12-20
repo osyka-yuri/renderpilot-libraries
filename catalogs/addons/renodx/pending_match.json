@@ -12,6 +12,12 @@
     "arch": "X64"
   },
   {
+    "id": "gears-of-war-redux",
+    "name": "Gears of War: Redux",
+    "slug": "gearsofwarredux",
+    "arch": "X64"
+  },
+  {
     "id": "gears-of-war-4",
     "name": "Gears of War 4",
     "slug": "gears-of-war-4",

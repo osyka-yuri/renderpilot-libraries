@@ -245,7 +245,7 @@ assign(keyList("main", "s-t-a-l-k-e-r-2-heart-of-chornobyl"), [
 assign(
   keyList(
     "ue-extended",
-    "assetto-corsa-rally avowed borderlands-4 dead-as-disco deep-rock-galactic far-far-west ghostwire-tokyo halo-campaign-evolved jusant lost-soul-aside mafia-the-old-country s-t-a-l-k-e-r-2-heart-of-chornobyl silent-hill-townfall star-wars-galactic-racertm star-wars-zero-companytm tokyo-xtreme-racer until-dawn",
+    "assetto-corsa-rally avowed borderlands-4 dead-as-disco deep-rock-galactic far-far-west ghostwire-tokyo halo-campaign-evolved jusant lost-soul-aside mafia-the-old-country s-t-a-l-k-e-r-2-heart-of-chornobyl silent-hill-townfall star-wars-galactic-racertm star-wars-zero-companytm tokyo-xtreme-racer transient until-dawn",
   ),
   [gameSetting("Native HDR", "On", "Enable the game's native HDR.")],
 );
@@ -318,7 +318,7 @@ omit(
 assign(
   keyList(
     "ue-extended",
-    "bodycam broken-pieces choo-choo-charles chromatic-conundrum code-vein-ii conan-exiles-enhanced crab-champions cthulu-the-cosmin-abyss destroy-all-humans-2-reprobed directive-8020 everwind garfield-escape-from-monday grounded-2 half-sword inzoi marsupilami-2-salsa-palombia meccha-chameleon mortal-shell-ii nikoderiko-the-magical-world nobody-wants-to-die quarantine-zone-the-last-check rv-there-yet satisfactory solarpunk song-of-nunu-a-league-of-legends-story subnautica-2 system-shock-remake the-blood-of-dawnwalker the-enjenir-the-engineering-physics-building-simulator the-midnight-walk the-suicide-of-rachel-foster",
+    "bodycam broken-pieces choo-choo-charles chromatic-conundrum code-vein-ii conan-exiles-enhanced conarium crab-champions cthulu-the-cosmin-abyss destroy-all-humans-2-reprobed directive-8020 everwind garfield-escape-from-monday grounded-2 half-sword inzoi marsupilami-2-salsa-palombia meccha-chameleon mortal-shell-ii nikoderiko-the-magical-world nobody-wants-to-die quarantine-zone-the-last-check rv-there-yet satisfactory solarpunk song-of-nunu-a-league-of-legends-story subnautica-2 system-shock-remake the-blood-of-dawnwalker the-bridge-curse-road-to-salvation the-enjenir-the-engineering-physics-building-simulator the-midnight-walk the-suicide-of-rachel-foster",
   ),
   [
     ini(
@@ -2588,13 +2588,13 @@ omit(
   "Generic installation instructions refer to manual host placement; RenderPilot manages add-on installation directly.",
 );
 pending(
-  keyList("main", "call-of-duty-black-ops call-of-duty-modern-warfare-3-2011"),
+  keyList("main", "call-of-duty-modern-warfare-3-2011"),
   "Upstream third-party instructions and multiplayer advisories pending manual review.",
 );
 assign(
   keyList(
     "main",
-    "call-of-duty-black-ops-ii call-of-duty-ghosts call-of-duty-black-ops-cold-war",
+    "call-of-duty-black-ops-ii call-of-duty-ghosts call-of-duty-black-ops-cold-war call-of-duty-wwii",
   ),
   [warn("Avoid multiplayer while using this mod due to a potential account ban.")],
 );

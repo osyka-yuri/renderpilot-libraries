@@ -184,14 +184,14 @@
     "game_target_ids": ["assassin-s-creed-iii-remastered"]
   },
   "assassin-s-creed-liberation-remastered": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-AssassinsCreedLiberation.addon64"
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-AssassinsCreedLiberation.addon64"
   },
   "assassin-s-creed-revelations": {
     "download_url": "https://github.com/hartapfel/renodx/releases/download/asscreedeziotrilogy-snapshot/renodx-asscreedeziotrilogy.addon32",
     "game_target_ids": ["assassins-creed-revelations"]
   },
   "assassin-s-creed-rogue": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-AssassinsCreedRogue.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-AssassinsCreedRogue.addon64",
     "game_target_ids": ["assassin-s-creed-rogue"]
   },
   "assassin-s-creed-syndicate": {
@@ -414,6 +414,13 @@
   "beyond-galaxyland": {
     "game_target_ids": ["beyond-galaxyland"]
   },
+  "beyond-good-and-evil-20th-anniversary-edition": {
+    "external": {
+      "url": "https://www.nexusmods.com/beyondgoodandevil20thanniversaryedition/mods/1",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["beyond-good-and-evil-20th-anniversary-edition"]
+  },
   "big-walk": {
     "game_target_ids": ["big-walk"]
   },
@@ -523,7 +530,7 @@
     "game_target_ids": ["cakey-s-twisted-bakery"]
   },
   "call-of-duty-black-ops": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODBLOPS.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS.addon32",
     "game_target_ids": ["call-of-duty-black-ops"]
   },
   "call-of-duty-black-ops-4": {
@@ -533,24 +540,28 @@
     }
   },
   "call-of-duty-black-ops-cold-war": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODColdWar.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODColdWar.addon64",
     "game_target_ids": ["call-of-duty-black-ops-cold-war"]
   },
   "call-of-duty-black-ops-ii": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODBLOPS2.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS2.addon32",
     "game_target_ids": ["call-of-duty-black-ops-ii"]
   },
   "call-of-duty-ghosts": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODGHOSTS.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODGHOSTS.addon64",
     "game_target_ids": ["call-of-duty-ghosts"]
   },
   "call-of-duty-modern-warfare-3-2011": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODMW3.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODMW3.addon64",
     "game_target_ids": ["call-of-duty-modern-warfare-3-2011"]
   },
   "call-of-duty-world-at-war": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODWAW.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWAW.addon32",
     "game_target_ids": ["call-of-duty-world-at-war"]
+  },
+  "call-of-duty-wwii": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWW2.addon64",
+    "game_target_ids": ["call-of-duty-wwii"]
   },
   "call-of-juarez": {
     "game_target_ids": ["call-of-juarez"]
@@ -637,6 +648,9 @@
   },
   "conan-exiles-enhanced": {
     "game_target_ids": ["conan-exiles-enhanced"]
+  },
+  "conarium": {
+    "game_target_ids": ["conarium"]
   },
   "constance": {
     "game_target_ids": ["constance"]
@@ -768,6 +782,13 @@
   "dead-letter-dept": {
     "game_target_ids": ["dead-letter-dept"]
   },
+  "dead-rising": {
+    "external": {
+      "url": "https://www.nexusmods.com/deadrising/mods/37",
+      "label_key": "renodx.external.nexus"
+    },
+    "game_target_ids": ["dead-rising"]
+  },
   "dead-space": {
     "game_target_ids": ["dead-space-2023"]
   },
@@ -822,6 +843,13 @@
   "destroy-all-humans-2-reprobed": {
     "game_target_ids": ["destroy-all-humans-2-reprobed"]
   },
+  "detroit-become-human": {
+    "game_target_ids": ["detroit-become-human"],
+    "external": {
+      "url": "https://discord.com/invite/renodx",
+      "label_key": "renodx.external.discord"
+    }
+  },
   "deus-ex-mankind-divided": {
     "game_target_ids": ["deus-ex-mankind-divided"]
   },
@@ -868,6 +896,20 @@
   },
   "dnf-duel": {
     "game_target_ids": ["dnf-duel"]
+  },
+  "doom-2016": {
+    "game_target_ids": ["doom-2016"],
+    "external": {
+      "url": "https://discord.com/invite/renodx",
+      "label_key": "renodx.external.discord"
+    }
+  },
+  "doom-3-dhewm3": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-doom3.addon32",
+    "game_target_ids": ["doom-3-dhewm3"]
+  },
+  "doom-eternal": {
+    "game_target_ids": ["doom-eternal"]
   },
   "doom-the-dark-ages": {
     "game_target_ids": ["doom-the-dark-ages"]
@@ -1210,6 +1252,10 @@
   "gatekeeper": {
     "game_target_ids": ["gatekeeper"]
   },
+  "gears-5": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gears5.addon64",
+    "game_target_ids": ["gears-5"]
+  },
   "gears-of-war-4": {
     "external": {
       "url": "https://www.nexusmods.com/gearsofwar4/mods/1",
@@ -1218,6 +1264,19 @@
   },
   "gears-of-war-e-day": {
     "game_target_ids": ["gears-of-war-e-day"]
+  },
+  "gears-of-war-redux": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearsofwarredux.addon64"
+  },
+  "gears-of-war-reloaded": {
+    "slug": "gearsreloaded",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearsreloaded.addon64",
+    "game_target_ids": ["gears-of-war-reloaded"]
+  },
+  "gears-tactics": {
+    "slug": "gearstactics",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearstactics.addon64",
+    "game_target_ids": ["gears-tactics"]
   },
   "gedonia": {
     "game_target_ids": ["gedonia"]
@@ -2228,6 +2287,24 @@
   "prince-of-persia-the-lost-crown": {
     "game_target_ids": ["prince-of-persia-the-lost-crown"]
   },
+  "prince-of-persia-the-sands-of-time": {
+    "external": {
+      "url": "https://www.nexusmods.com/princeofpersiathesandsoftime/mods/33",
+      "label_key": "renodx.external.nexus"
+    }
+  },
+  "prince-of-persia-the-two-thrones": {
+    "external": {
+      "url": "https://www.nexusmods.com/princeofpersiathetwothrones/mods/37",
+      "label_key": "renodx.external.nexus"
+    }
+  },
+  "prince-of-persia-warrior-within": {
+    "external": {
+      "url": "https://www.nexusmods.com/princeofpersiawarriorwithin/mods/66",
+      "label_key": "renodx.external.nexus"
+    }
+  },
   "psychonauts-2": {
     "game_target_ids": ["psychonauts-2"]
   },
@@ -2236,6 +2313,9 @@
   },
   "quarantine-zone-the-last-check": {
     "game_target_ids": ["quarantine-zone-the-last-check"]
+  },
+  "queen-s-domain": {
+    "game_target_ids": ["queen-s-domain"]
   },
   "quern-undying-thoughts": {
     "game_target_ids": ["quern-undying-thoughts"]
@@ -2308,7 +2388,7 @@
     "game_target_ids": ["resident-evil-4-remake"]
   },
   "resident-evil-6": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-residentevil6.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-residentevil6.addon32",
     "game_target_ids": ["resident-evil-6"]
   },
   "resident-evil-7": {
@@ -2835,6 +2915,9 @@
   "the-blood-of-dawnwalker": {
     "game_target_ids": ["the-blood-of-dawnwalker"]
   },
+  "the-bridge-curse-road-to-salvation": {
+    "game_target_ids": ["the-bridge-curse-road-to-salvation"]
+  },
   "the-cabin-factory": {
     "game_target_ids": ["the-cabin-factory"]
   },
@@ -2851,7 +2934,7 @@
     "game_target_ids": ["the-elder-scrolls-iv-oblivion-remastered"]
   },
   "the-elder-scrolls-v-skyrim-special-edition": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-skyrimse.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-skyrimse.addon64",
     "game_target_ids": ["the-elder-scrolls-v-skyrim-special-edition"]
   },
   "the-enjenir": {
@@ -3037,6 +3120,9 @@
   "the-smurfs-dreams": {
     "game_target_ids": ["the-smurfs-dreams"]
   },
+  "the-suicide-of-rachel-foster": {
+    "game_target_ids": ["the-suicide-of-rachel-foster"]
+  },
   "the-surge": {
     "game_target_ids": ["the-surge"]
   },
@@ -3149,6 +3235,10 @@
   "towaga-among-shadows": {
     "game_target_ids": ["towaga-among-shadows"]
   },
+  "toy-story-3-complete-edition": {
+    "download_url": "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-toystory3ce.addon64",
+    "game_target_ids": ["toy-story-3-complete-edition"]
+  },
   "trackmania": {
     "game_target_ids": ["trackmania"]
   },
@@ -3158,6 +3248,9 @@
   "trails-in-the-sky-1st-chapter": {
     "download_url": "https://danaforever.github.io/renodx/renodx-falcomengine.addon64",
     "game_target_ids": ["trails-in-the-sky-1st-chapter"]
+  },
+  "transient": {
+    "game_target_ids": ["transient"]
   },
   "trek-to-yomi": {
     "game_target_ids": ["trek-to-yomi"]
@@ -3385,47 +3478,5 @@
   "zenless-zone-zero": {
     "download_url": "https://github.com/skyline330/renodx/releases/download/snapshot/renodx-zenless-zone-zero.addon64",
     "game_target_ids": ["zenless-zone-zero"]
-  },
-  "beyond-good-and-evil-20th-anniversary-edition": {
-    "external": {
-      "url": "https://www.nexusmods.com/beyondgoodandevil20thanniversaryedition/mods/1",
-      "label_key": "renodx.external.nexus"
-    },
-    "game_target_ids": ["beyond-good-and-evil-20th-anniversary-edition"]
-  },
-  "dead-rising": {
-    "external": {
-      "url": "https://www.nexusmods.com/deadrising/mods/37",
-      "label_key": "renodx.external.nexus"
-    },
-    "game_target_ids": ["dead-rising"]
-  },
-  "prince-of-persia-the-sands-of-time": {
-    "external": {
-      "url": "https://www.nexusmods.com/princeofpersiathesandsoftime/mods/33",
-      "label_key": "renodx.external.nexus"
-    }
-  },
-  "prince-of-persia-warrior-within": {
-    "external": {
-      "url": "https://www.nexusmods.com/princeofpersiawarriorwithin/mods/66",
-      "label_key": "renodx.external.nexus"
-    }
-  },
-  "prince-of-persia-the-two-thrones": {
-    "external": {
-      "url": "https://www.nexusmods.com/princeofpersiathetwothrones/mods/37",
-      "label_key": "renodx.external.nexus"
-    }
-  },
-  "toy-story-3-complete-edition": {
-    "download_url": "https://github.com/steve161803/renodx/releases/download/snapshot/renodx-toystory3ce.addon64",
-    "game_target_ids": ["toy-story-3-complete-edition"]
-  },
-  "queen-s-domain": {
-    "game_target_ids": ["queen-s-domain"]
-  },
-  "the-suicide-of-rachel-foster": {
-    "game_target_ids": ["the-suicide-of-rachel-foster"]
   }
 }

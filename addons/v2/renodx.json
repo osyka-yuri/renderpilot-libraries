@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T00:00:00Z",
+  "generated_at": "2026-12-20T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -436,7 +436,7 @@
       ],
       "addon": {
         "slug": "AssassinsCreedRogue",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-AssassinsCreedRogue.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-AssassinsCreedRogue.addon64"
       }
     },
     {
@@ -1118,7 +1118,7 @@
       ],
       "addon": {
         "slug": "CODWAW",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODWAW.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWAW.addon32"
       }
     },
     {
@@ -1135,7 +1135,7 @@
       ],
       "addon": {
         "slug": "CODBLOPS",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODBLOPS.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS.addon32"
       }
     },
     {
@@ -1152,7 +1152,7 @@
       ],
       "addon": {
         "slug": "CODMW3",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODMW3.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODMW3.addon64"
       }
     },
     {
@@ -1169,7 +1169,7 @@
       ],
       "addon": {
         "slug": "CODBLOPS2",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODBLOPS2.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS2.addon32"
       },
       "guidance": [
         {
@@ -1194,12 +1194,37 @@
       ],
       "addon": {
         "slug": "CODGHOSTS",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODGHOSTS.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODGHOSTS.addon64"
       },
       "guidance": [
         {
           "id": "renodx.main.call.of.duty.ghosts.1",
           "message_id": "renodx.main.call.of.duty.ghosts.1",
+          "kind": "warning",
+          "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban."
+        }
+      ]
+    },
+    {
+      "id": "call-of-duty-wwii",
+      "name": "Call of Duty®: WWII",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "476600",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "CODWW2",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWW2.addon64"
+      },
+      "guidance": [
+        {
+          "id": "renodx.main.call.of.duty.wwii.1",
+          "message_id": "renodx.main.call.of.duty.wwii.1",
           "kind": "warning",
           "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban."
         }
@@ -1219,7 +1244,7 @@
       ],
       "addon": {
         "slug": "CODColdWar",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-CODColdWar.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODColdWar.addon64"
       },
       "guidance": [
         {
@@ -1738,6 +1763,30 @@
       }
     },
     {
+      "id": "detroit-become-human",
+      "name": "Detroit: Become Human",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1222140",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "detroit-become-human"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://discord.com/invite/renodx",
+        "message": {
+          "id": "renodx.external.discord",
+          "fallback_text": "Get the add-on from Discord, then install the downloaded file."
+        }
+      }
+    },
+    {
       "id": "deus-ex-mankind-divided",
       "name": "Deus Ex: Mankind Divided™",
       "architecture": "X64",
@@ -1869,6 +1918,63 @@
       ],
       "addon": {
         "slug": "dishonored"
+      }
+    },
+    {
+      "id": "doom-3-dhewm3",
+      "name": "Doom 3 (Dhewm3)",
+      "architecture": "X86",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "9050",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "doom3",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-doom3.addon32"
+      }
+    },
+    {
+      "id": "doom-2016",
+      "name": "DOOM (2016)",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "379720",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "doom-2016"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://discord.com/invite/renodx",
+        "message": {
+          "id": "renodx.external.discord",
+          "fallback_text": "Get the add-on from Discord, then install the downloaded file."
+        }
+      }
+    },
+    {
+      "id": "doom-eternal",
+      "name": "DOOM Eternal",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "782330",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "doom-eternal"
       }
     },
     {
@@ -2467,6 +2573,57 @@
           "fallback_text": "The game's native HDR already works well; this mod offers an alternative presentation rather than an HDR fix."
         }
       ]
+    },
+    {
+      "id": "gears-5",
+      "name": "Gears 5",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1097840",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "gears5",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gears5.addon64"
+      }
+    },
+    {
+      "id": "gears-tactics",
+      "name": "Gears Tactics",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1184050",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "gearstactics",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearstactics.addon64"
+      }
+    },
+    {
+      "id": "gears-of-war-reloaded",
+      "name": "Gears of War: Reloaded",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2523720",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "gearsreloaded",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearsreloaded.addon64"
+      }
     },
     {
       "id": "girls-frontline-2-exilium",
@@ -4257,7 +4414,7 @@
       ],
       "addon": {
         "slug": "residentevil6",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-residentevil6.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-residentevil6.addon32"
       }
     },
     {
@@ -5374,7 +5531,7 @@
       ],
       "addon": {
         "slug": "skyrimse",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/nightly-20260503/renodx-skyrimse.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-skyrimse.addon64"
       }
     },
     {
@@ -7001,6 +7158,64 @@
         {
           "id": "renodx.ue.extended.conan.exiles.enhanced.1",
           "message_id": "renodx.ue.extended.conan.exiles.enhanced.1",
+          "kind": "engine_ini",
+          "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.AllowHDR",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.EnableHDROutput",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.Display.OutputDevice",
+                    "value": "3"
+                  },
+                  {
+                    "key": "r.HDR.Display.ColorGamut",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.HDR.UI.CompositeMode",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[SystemSettings]\nr.AllowHDR=1\nr.HDR.EnableHDROutput=1\nr.HDR.Display.OutputDevice=3\nr.HDR.Display.ColorGamut=2\nr.HDR.UI.CompositeMode=1"
+        }
+      ],
+      "profile_id": "ue_extended"
+    },
+    {
+      "id": "conarium",
+      "name": "Conarium",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "313780",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "ue-extended",
+        "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
+      },
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.conarium.1",
+          "message_id": "renodx.ue.extended.conarium.1",
           "kind": "engine_ini",
           "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
           "engine_ini": {
@@ -10832,6 +11047,64 @@
       "profile_id": "ue_extended"
     },
     {
+      "id": "the-bridge-curse-road-to-salvation",
+      "name": "The Bridge Curse: Road to Salvation",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1611430",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "ue-extended",
+        "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
+      },
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.the.bridge.curse.road.to.salvation.1",
+          "message_id": "renodx.ue.extended.the.bridge.curse.road.to.salvation.1",
+          "kind": "engine_ini",
+          "fallback_text": "Add these settings to Engine.ini for the UE Extended HDR path.",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.AllowHDR",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.EnableHDROutput",
+                    "value": "1"
+                  },
+                  {
+                    "key": "r.HDR.Display.OutputDevice",
+                    "value": "3"
+                  },
+                  {
+                    "key": "r.HDR.Display.ColorGamut",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.HDR.UI.CompositeMode",
+                    "value": "1"
+                  }
+                ]
+              }
+            ]
+          },
+          "code": "[SystemSettings]\nr.AllowHDR=1\nr.HDR.EnableHDROutput=1\nr.HDR.Display.OutputDevice=3\nr.HDR.Display.ColorGamut=2\nr.HDR.UI.CompositeMode=1"
+        }
+      ],
+      "profile_id": "ue_extended"
+    },
+    {
       "id": "the-chant",
       "name": "The Chant",
       "architecture": "X64",
@@ -11321,6 +11594,39 @@
       },
       "profile_id": "ue_extended",
       "processing_path": "upgrade"
+    },
+    {
+      "id": "transient",
+      "name": "Transient",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "962630",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "ue-extended",
+        "source": "https://marat569.github.io/renodx/renodx-ue-extended.addon64"
+      },
+      "guidance": [
+        {
+          "id": "renodx.ue.extended.transient.1",
+          "message_id": "renodx.ue.extended.transient.1",
+          "kind": "game_setting",
+          "fallback_text": "Enable the game's native HDR.",
+          "settings": [
+            {
+              "name": "Native HDR",
+              "value": "On"
+            }
+          ]
+        }
+      ],
+      "profile_id": "ue_extended",
+      "processing_path": "native"
     },
     {
       "id": "until-dawn",

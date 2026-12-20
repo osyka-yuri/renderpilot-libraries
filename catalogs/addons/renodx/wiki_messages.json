@@ -40,14 +40,6 @@
     "note": "Check the mod's thread Notes."
   },
   {
-    "source_key": "main:call-of-duty-black-ops",
-    "game_id": "call-of-duty-black-ops",
-    "title": "Call of Duty®: Black Ops",
-    "section": "main",
-    "profile_source": "CODBLOPS",
-    "note": "DXVK proxy required for increased stability! Please check the Nexus page for instructions"
-  },
-  {
     "source_key": "main:call-of-duty-modern-warfare-3-2011",
     "game_id": "call-of-duty-modern-warfare-3-2011",
     "title": "Call of Duty®: Modern Warfare® 3 (2011)",
@@ -61,7 +53,7 @@
     "title": "Call of Duty®: Black Ops II",
     "section": "main",
     "profile_source": "CODBLOPS2",
-    "note": "Avoiding multiplayer is recommended in case of a potential ban!"
+    "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
   },
   {
     "source_key": "main:call-of-duty-ghosts",
@@ -69,7 +61,15 @@
     "title": "Call of Duty®: Ghosts",
     "section": "main",
     "profile_source": "CODGHOSTS",
-    "note": "Avoiding multiplayer is recommended in case of a potential ban!"
+    "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
+  },
+  {
+    "source_key": "main:call-of-duty-wwii",
+    "game_id": "call-of-duty-wwii",
+    "title": "Call of Duty®: WWII",
+    "section": "main",
+    "profile_source": "CODWW2",
+    "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
   },
   {
     "source_key": "main:call-of-duty-black-ops-cold-war",
@@ -419,6 +419,14 @@
     "source_key": "ue-extended:conan-exiles-enhanced",
     "game_id": "conan-exiles-enhanced",
     "title": "Conan Exiles Enhanced",
+    "section": "ue-extended",
+    "profile_source": "ue-extended",
+    "note": "Engine.ini"
+  },
+  {
+    "source_key": "ue-extended:conarium",
+    "game_id": "conarium",
+    "title": "Conarium",
     "section": "ue-extended",
     "profile_source": "ue-extended",
     "note": "Engine.ini"
@@ -1048,6 +1056,14 @@
     "note": "Engine.ini"
   },
   {
+    "source_key": "ue-extended:the-bridge-curse-road-to-salvation",
+    "game_id": "the-bridge-curse-road-to-salvation",
+    "title": "The Bridge Curse: Road to Salvation",
+    "section": "ue-extended",
+    "profile_source": "ue-extended",
+    "note": "Engine.ini"
+  },
+  {
     "source_key": "ue-extended:the-chant",
     "game_id": "the-chant",
     "title": "The Chant",
@@ -1126,6 +1142,14 @@
     "section": "ue-extended",
     "profile_source": "ue-extended",
     "note": "SDR to HDR, `R10G10B10A2_UNORM` `Output Size`. Turn off in game HDR."
+  },
+  {
+    "source_key": "ue-extended:transient",
+    "game_id": "transient",
+    "title": "Transient",
+    "section": "ue-extended",
+    "profile_source": "ue-extended",
+    "note": "Native HDR"
   },
   {
     "source_key": "ue-extended:until-dawn",

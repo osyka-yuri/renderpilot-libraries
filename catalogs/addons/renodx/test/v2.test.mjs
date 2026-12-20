@@ -293,11 +293,11 @@ test("structured guidance rejects presentation-code drift", () => {
 test("the checked-in ledger covers every active note and excludes unrelated sections", () => {
   const result = verifyCurationLedger(messages, wikiSource);
   assert.equal(result.entries.length, messages.length);
-  assert.equal(messages.length, 592);
+  assert.equal(messages.length, 595);
   assert.deepEqual(result.source.ignored_sections, ["Deprecated", "Related Mods"]);
   assert.equal(
     result.entries.filter((entry) => entry.disposition === "pending").length,
-    12,
+    11,
   );
   assert.equal(result.source.page_reviews.length, 10);
   assert.equal(ledger.entries.length, messages.length);
@@ -380,8 +380,8 @@ test("generated Engine.ini guidance has exactly one manual exception", () => {
   const engineIni = allGuidance.filter((item) => item.kind === "engine_ini");
   const structured = engineIni.filter((item) => item.engine_ini);
   const manual = engineIni.filter((item) => !item.engine_ini);
-  assert.equal(engineIni.length, 68);
-  assert.equal(structured.length, 67);
+  assert.equal(engineIni.length, 70);
+  assert.equal(structured.length, 69);
   assert.deepEqual(
     manual.map((item) => item.id),
     ["renodx.black_myth_wukong.hdr"],
@@ -438,7 +438,7 @@ test("double-tonemapping advice is neutral compatibility guidance", () => {
 
 test("processing policy is the reviewed UE Extended matrix", () => {
   const ueExtended = manifest.games.filter((game) => game.profile_id === "ue_extended");
-  assert.equal(ueExtended.length, 96);
+  assert.equal(ueExtended.length, 99);
   const upgradeIds = [
     "a-way-out",
     "abzu",
@@ -512,6 +512,7 @@ test("processing policy is the reviewed UE Extended matrix", () => {
       "star-wars-zero-companytm",
       "still-wakes-the-deep",
       "tokyo-xtreme-racer",
+      "transient",
       "until-dawn",
     ].sort(),
   );
@@ -866,7 +867,6 @@ test("Batman: Arkham City GOTY exposes DX11 and manual DLAA/FSR helper guidance"
 test("review ledger leaves only genuinely incomplete or unverified notes pending", () => {
   const pendingEntries = ledger.entries.filter((e) => e.disposition === "pending");
   assert.deepEqual(pendingEntries.map((e) => e.source_key).sort(), [
-    "main:call-of-duty-black-ops",
     "main:call-of-duty-modern-warfare-3-2011",
     "main:need-for-speedtm-most-wanted-2005",
     "main:the-saboteur",

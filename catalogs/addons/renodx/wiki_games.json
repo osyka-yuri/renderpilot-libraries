@@ -364,9 +364,7 @@
     "slug": "CODBLOPS",
     "arch": "X86",
     "status": "working",
-    "id": "call-of-duty-black-ops",
-    "notes": "DXVK proxy required for increased stability! Please check the Nexus page for instructions",
-    "source_key": "main:call-of-duty-black-ops"
+    "id": "call-of-duty-black-ops"
   },
   {
     "name": "Call of Duty®: Modern Warfare® 3 (2011)",
@@ -383,7 +381,7 @@
     "arch": "X86",
     "status": "working",
     "id": "call-of-duty-black-ops-ii",
-    "notes": "Avoiding multiplayer is recommended in case of a potential ban!",
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
     "source_key": "main:call-of-duty-black-ops-ii"
   },
   {
@@ -392,8 +390,17 @@
     "arch": "X64",
     "status": "working",
     "id": "call-of-duty-ghosts",
-    "notes": "Avoiding multiplayer is recommended in case of a potential ban!",
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
     "source_key": "main:call-of-duty-ghosts"
+  },
+  {
+    "name": "Call of Duty®: WWII",
+    "slug": "CODWW2",
+    "arch": "X64",
+    "status": "working",
+    "id": "call-of-duty-wwii",
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
+    "source_key": "main:call-of-duty-wwii"
   },
   {
     "name": "Call of Duty®: Black Ops 4",
@@ -569,6 +576,13 @@
     "id": "death-stranding-2-on-the-beach"
   },
   {
+    "name": "Detroit: Become Human",
+    "slug": "detroit-become-human",
+    "arch": "X64",
+    "status": "construction",
+    "id": "detroit-become-human"
+  },
+  {
     "name": "Deus Ex: Mankind Divided™",
     "slug": "dxmd",
     "arch": "X64",
@@ -609,6 +623,27 @@
     "arch": "X86",
     "status": "working",
     "id": "dishonored"
+  },
+  {
+    "name": "Doom 3 (Dhewm3)",
+    "slug": "doom3",
+    "arch": "X86",
+    "status": "working",
+    "id": "doom-3-dhewm3"
+  },
+  {
+    "name": "DOOM (2016)",
+    "slug": "doom-2016",
+    "arch": "X64",
+    "status": "construction",
+    "id": "doom-2016"
+  },
+  {
+    "name": "DOOM Eternal",
+    "slug": "doom-eternal",
+    "arch": "X64",
+    "status": "construction",
+    "id": "doom-eternal"
   },
   {
     "name": "DOOM: The Dark Ages",
@@ -804,11 +839,39 @@
     "source_key": "main:forza-horizon-6"
   },
   {
+    "name": "Gears of War: Redux",
+    "slug": "gearsofwarredux",
+    "arch": "X64",
+    "status": "working",
+    "id": "gears-of-war-redux"
+  },
+  {
     "name": "Gears of War 4",
     "slug": "gears-of-war-4",
     "arch": "X64",
     "status": "working",
     "id": "gears-of-war-4"
+  },
+  {
+    "name": "Gears 5",
+    "slug": "gears5",
+    "arch": "X64",
+    "status": "working",
+    "id": "gears-5"
+  },
+  {
+    "name": "Gears Tactics",
+    "slug": "gearstactics",
+    "arch": "X64",
+    "status": "working",
+    "id": "gears-tactics"
+  },
+  {
+    "name": "Gears of War: Reloaded",
+    "slug": "gearsreloaded",
+    "arch": "X64",
+    "status": "working",
+    "id": "gears-of-war-reloaded"
   },
   {
     "name": "GIRLS' FRONTLINE 2: EXILIUM",
@@ -2330,6 +2393,16 @@
     "section": "ue-extended"
   },
   {
+    "name": "Conarium",
+    "slug": "ue-extended",
+    "arch": "X64",
+    "status": "working",
+    "id": "conarium",
+    "notes": "Engine.ini",
+    "source_key": "ue-extended:conarium",
+    "section": "ue-extended"
+  },
+  {
     "name": "Crab Champions",
     "slug": "ue-extended",
     "arch": "X64",
@@ -3080,6 +3153,16 @@
     "section": "ue-extended"
   },
   {
+    "name": "The Bridge Curse: Road to Salvation",
+    "slug": "ue-extended",
+    "arch": "X64",
+    "status": "working",
+    "id": "the-bridge-curse-road-to-salvation",
+    "notes": "Engine.ini",
+    "source_key": "ue-extended:the-bridge-curse-road-to-salvation",
+    "section": "ue-extended"
+  },
+  {
     "name": "The Chant",
     "slug": "ue-extended",
     "arch": "X64",
@@ -3167,6 +3250,16 @@
     "id": "tormented-souls-2",
     "notes": "SDR to HDR, `R10G10B10A2_UNORM` `Output Size`. Turn off in game HDR.",
     "source_key": "ue-extended:tormented-souls-2",
+    "section": "ue-extended"
+  },
+  {
+    "name": "Transient",
+    "slug": "ue-extended",
+    "arch": "X64",
+    "status": "working",
+    "id": "transient",
+    "notes": "Native HDR",
+    "source_key": "ue-extended:transient",
     "section": "ue-extended"
   },
   {
