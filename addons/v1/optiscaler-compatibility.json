@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-13.1",
+  "revision": "2026-12-14.1",
   "upstream": {
     "source": "optiscaler-wiki-compatibility-list",
-    "snapshot_revision": "2026-12-13",
-    "snapshot_sha256": "52844cef379faceebea7761d04e550f8f16f5b9cff979e3046e0143a88bde49b"
+    "snapshot_revision": "2026-12-14",
+    "snapshot_sha256": "2130d6ad91e70ef575d183858fd79fdecbc6c8a923708de84226319bac5e5e85"
   },
   "entries": [
     {

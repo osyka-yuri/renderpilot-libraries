@@ -15,9 +15,9 @@ import { createMatchRegistry } from "../../../../../scripts/lib/match-registry.m
 const ROOT = path.resolve(import.meta.dirname, "../../../../..");
 const EXPECTED_PUBLISHED_ENTRY_COUNT = 707;
 const CURRENT_WIKI_SNAPSHOT = {
-  revision: "2026-12-13",
-  sha256: "52844cef379faceebea7761d04e550f8f16f5b9cff979e3046e0143a88bde49b",
-  rows: 723,
+  revision: "2026-12-14",
+  sha256: "2130d6ad91e70ef575d183858fd79fdecbc6c8a923708de84226319bac5e5e85",
+  rows: 724,
 };
 const SHIFTED_MAIN_SOURCE_KEYS = [
   ...Array.from(
@@ -26,11 +26,11 @@ const SHIFTED_MAIN_SOURCE_KEYS = [
   ),
   ...Array.from(
     { length: 141 },
-    (_, index) => `main:${String(504 + index).padStart(4, "0")}`,
+    (_, index) => `main:${String(505 + index).padStart(4, "0")}`,
   ),
   ...Array.from(
     { length: 32 },
-    (_, index) => `main:${String(646 + index).padStart(4, "0")}`,
+    (_, index) => `main:${String(647 + index).padStart(4, "0")}`,
   ),
 ];
 const EXPECTED_REFRAMEWORK_FAMILY = [
@@ -153,12 +153,14 @@ const EXPECTED_PENDING_IDENTITY_REASONS = {
     "Store results are different products and do not establish an exact title binding.",
   "main:0473": "The upstream source deliberately provides no bindable identity.",
   "main:0489": "No exact verifiable store identity is available.",
-  "main:0552":
+  "main:0500":
+    "Silver Palace is not released on Steam; its Epic Games Store AppName and standalone executable identity are not yet verified.",
+  "main:0553":
     "An Epic candidate exists, but no verified exact Epic Games Store identity is available.",
-  "main:0594":
+  "main:0595":
     "The prior Steam AppID 3763780 is no longer a current app; other Rift results are distinct games.",
-  "main:0603": "No verified exact match target or executable observation is available.",
-  "main:0617": "No verified exact match target or executable observation is available.",
+  "main:0604": "No verified exact match target or executable observation is available.",
+  "main:0618": "No verified exact match target or executable observation is available.",
 };
 const EXPECTED_REAUDITED_BINDINGS = {
   "main:0030": {
@@ -191,27 +193,27 @@ const EXPECTED_REAUDITED_BINDINGS = {
     targetId: "protocol-terminate",
     identity: { kind: "steam_appid", value: "3710560" },
   },
-  "main:0538": {
+  "main:0539": {
     entryId: "stygian-outer-gods",
     targetId: "stygian-outer-gods",
     identity: { kind: "steam_appid", value: "2581410" },
   },
-  "main:0580": {
+  "main:0581": {
     entryId: "the-last-oricru",
     targetId: "the-last-oricru",
     identity: { kind: "steam_appid", value: "1663640" },
   },
-  "main:0589": {
+  "main:0590": {
     entryId: "the-other-side",
     targetId: "the-other-side",
     identity: { kind: "steam_appid", value: "2764750" },
   },
-  "main:0624": {
+  "main:0625": {
     entryId: "undertaker",
     targetId: "undertaker",
     identity: { kind: "steam_appid", value: "4030360" },
   },
-  "main:0664": {
+  "main:0665": {
     entryId: "wonder-ball",
     targetId: "wonder-ball",
     identity: { kind: "steam_appid", value: "2640030" },
@@ -983,12 +985,12 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
       `${sourceKey} must retain its exact post-rekey source binding`,
     );
   }
-  assert.equal(snapshotBySource.get("main:0677")?.title, "Zouhri: The Cursed Blood Demo");
+  assert.equal(snapshotBySource.get("main:0678")?.title, "Zouhri: The Cursed Blood Demo");
 
   const zero = entriesById.get("star-wars-zero-company");
   assert.deepEqual(zero, {
     id: "star-wars-zero-company",
-    source_ref: "main:0528",
+    source_ref: "main:0529",
     status: "working",
     declared_inputs: ["dlss2_plus", "fsr2_plus", "xess"],
     guidance: [
@@ -1008,11 +1010,11 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
     ],
     game_target_id: "star-wars-zero-company",
   });
-  assert.deepEqual(ledgerBySource.get("main:0528")?.disposition, {
+  assert.deepEqual(ledgerBySource.get("main:0529")?.disposition, {
     kind: "published",
     entry_id: "star-wars-zero-company",
   });
-  assert.deepEqual(ledgerBySource.get("main:0528")?.notes?.[0]?.disposition, {
+  assert.deepEqual(ledgerBySource.get("main:0529")?.notes?.[0]?.disposition, {
     kind: "guidance",
     message_ids: ["optiscaler-star-wars-zero-company-vendor-options"],
   });
@@ -1023,9 +1025,9 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
     "supported",
   );
   assert.equal(entriesById.get("rayman-legends-retold")?.source_ref, "main:0443");
-  assert.equal(entriesById.get("slitterhead")?.source_ref, "main:0503");
+  assert.equal(entriesById.get("slitterhead")?.source_ref, "main:0504");
   assert.equal(entriesById.get("slitterhead")?.variants?.[0]?.optipatcher, "recommended");
-  assert.equal(entriesById.get("warhammer-40-000-dawn-of-war-iv")?.source_ref, "main:0645");
+  assert.equal(entriesById.get("warhammer-40-000-dawn-of-war-iv")?.source_ref, "main:0646");
   assert.deepEqual(entriesById.get("warhammer-40-000-dawn-of-war-iv")?.guidance, [
     {
       kind: "compatibility",
@@ -1039,7 +1041,7 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
       message_id: "optiscaler-satisfactory-dx12",
     },
   ]);
-  assert.equal(entriesById.get("where-winds-meet")?.source_ref, "main:0654");
+  assert.equal(entriesById.get("where-winds-meet")?.source_ref, "main:0655");
   assert.deepEqual(entriesById.get("where-winds-meet")?.declared_inputs, [
     "dlss2_plus",
     "xess",
