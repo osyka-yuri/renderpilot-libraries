@@ -4260,19 +4260,19 @@
       "requirements": {
         "managed_dependency": {
           "kind": "dgvoodoo2",
-          "version": "2.87.3",
+          "version": "2.87.8",
           "accepted_detected_apis": ["D3D9"],
           "reshade_proxy_dll": "dxgi.dll",
           "source": {
-            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.3/dgVoodoo2_87_3.zip",
-            "sha256": "6fb954bed55bf70e948c5045a663a9df31ea206faf105e327bafe46c318f867f",
-            "size": 9082391
+            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.8/dgVoodoo2_87_8.zip",
+            "sha256": "8f711a0cadd8d9b74a5092c2cc2805a07c5ace9940d5acd5e2eaf8007c979b9f",
+            "size": 9492099
           },
           "install_map": [
             {
               "source": "MS/x86/D3D9.dll",
               "dest": "D3D9.dll",
-              "sha256": "c13e3c0969d2c70a1a63cf96b83c7cd3bc47f925f28ec92c07d5b72d6df4c240",
+              "sha256": "3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8",
               "size": 485888
             }
           ],
@@ -4328,19 +4328,19 @@
       "requirements": {
         "managed_dependency": {
           "kind": "dgvoodoo2",
-          "version": "2.87.3",
+          "version": "2.87.8",
           "accepted_detected_apis": ["D3D9"],
           "reshade_proxy_dll": "dxgi.dll",
           "source": {
-            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.3/dgVoodoo2_87_3.zip",
-            "sha256": "6fb954bed55bf70e948c5045a663a9df31ea206faf105e327bafe46c318f867f",
-            "size": 9082391
+            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.8/dgVoodoo2_87_8.zip",
+            "sha256": "8f711a0cadd8d9b74a5092c2cc2805a07c5ace9940d5acd5e2eaf8007c979b9f",
+            "size": 9492099
           },
           "install_map": [
             {
               "source": "MS/x86/D3D9.dll",
               "dest": "D3D9.dll",
-              "sha256": "c13e3c0969d2c70a1a63cf96b83c7cd3bc47f925f28ec92c07d5b72d6df4c240",
+              "sha256": "3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8",
               "size": 485888
             }
           ],
@@ -4578,19 +4578,19 @@
       "requirements": {
         "managed_dependency": {
           "kind": "dgvoodoo2",
-          "version": "2.87.3",
+          "version": "2.87.8",
           "accepted_detected_apis": ["D3D9"],
           "reshade_proxy_dll": "dxgi.dll",
           "source": {
-            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.3/dgVoodoo2_87_3.zip",
-            "sha256": "6fb954bed55bf70e948c5045a663a9df31ea206faf105e327bafe46c318f867f",
-            "size": 9082391
+            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.8/dgVoodoo2_87_8.zip",
+            "sha256": "8f711a0cadd8d9b74a5092c2cc2805a07c5ace9940d5acd5e2eaf8007c979b9f",
+            "size": 9492099
           },
           "install_map": [
             {
               "source": "MS/x86/D3D9.dll",
               "dest": "D3D9.dll",
-              "sha256": "c13e3c0969d2c70a1a63cf96b83c7cd3bc47f925f28ec92c07d5b72d6df4c240",
+              "sha256": "3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8",
               "size": 485888
             }
           ],
@@ -5744,19 +5744,19 @@
       "requirements": {
         "managed_dependency": {
           "kind": "dgvoodoo2",
-          "version": "2.87.3",
+          "version": "2.87.8",
           "accepted_detected_apis": ["D3D9"],
           "reshade_proxy_dll": "dxgi.dll",
           "source": {
-            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.3/dgVoodoo2_87_3.zip",
-            "sha256": "6fb954bed55bf70e948c5045a663a9df31ea206faf105e327bafe46c318f867f",
-            "size": 9082391
+            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.8/dgVoodoo2_87_8.zip",
+            "sha256": "8f711a0cadd8d9b74a5092c2cc2805a07c5ace9940d5acd5e2eaf8007c979b9f",
+            "size": 9492099
           },
           "install_map": [
             {
               "source": "MS/x86/D3D9.dll",
               "dest": "D3D9.dll",
-              "sha256": "c13e3c0969d2c70a1a63cf96b83c7cd3bc47f925f28ec92c07d5b72d6df4c240",
+              "sha256": "3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8",
               "size": 485888
             }
           ],
@@ -5812,19 +5812,19 @@
       "requirements": {
         "managed_dependency": {
           "kind": "dgvoodoo2",
-          "version": "2.87.3",
+          "version": "2.87.8",
           "accepted_detected_apis": ["D3D9"],
           "reshade_proxy_dll": "dxgi.dll",
           "source": {
-            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.3/dgVoodoo2_87_3.zip",
-            "sha256": "6fb954bed55bf70e948c5045a663a9df31ea206faf105e327bafe46c318f867f",
-            "size": 9082391
+            "url": "https://github.com/dege-diosg/dgVoodoo2/releases/download/v2.87.8/dgVoodoo2_87_8.zip",
+            "sha256": "8f711a0cadd8d9b74a5092c2cc2805a07c5ace9940d5acd5e2eaf8007c979b9f",
+            "size": 9492099
           },
           "install_map": [
             {
               "source": "MS/x86/D3D9.dll",
               "dest": "D3D9.dll",
-              "sha256": "c13e3c0969d2c70a1a63cf96b83c7cd3bc47f925f28ec92c07d5b72d6df4c240",
+              "sha256": "3e536f76b998388d5bdfc977b7fb7182bd8b8fa788baf52931986e18ea8402a8",
               "size": 485888
             }
           ],

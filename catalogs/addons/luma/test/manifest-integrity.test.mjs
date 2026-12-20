@@ -106,7 +106,7 @@ test("manifest integrity - committed Luma v1 document is well-formed and interna
   });
   const dependency = borderlands[0].requirements.managed_dependency;
   assert.equal(dependency.kind, "dgvoodoo2");
-  assert.equal(dependency.version, "2.87.3");
+  assert.equal(dependency.version, "2.87.8");
   assert.deepEqual(dependency.accepted_detected_apis, ["D3D9"]);
   assert.equal(dependency.reshade_proxy_dll, "dxgi.dll");
   assert.equal(typeof dependency.source.url, "string");
