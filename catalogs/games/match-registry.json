@@ -386,6 +386,20 @@
       ]
     },
     {
+      "id": "adrift",
+      "rules": [
+        {
+          "id": "steam-300060",
+          "kind": "steam_appid",
+          "value": "300060",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#adrift"
+          }
+        }
+      ]
+    },
+    {
       "id": "aer-memories-of-old",
       "rules": [
         {
@@ -4583,6 +4597,20 @@
       ]
     },
     {
+      "id": "conarium",
+      "rules": [
+        {
+          "id": "steam-313780",
+          "kind": "steam_appid",
+          "value": "313780",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#conarium"
+          }
+        }
+      ]
+    },
+    {
       "id": "constance",
       "rules": [
         {
@@ -4968,6 +4996,20 @@
           "provenance": {
             "source": "steam-appinfo",
             "locator": "steam-executable-observation:2101960"
+          }
+        }
+      ]
+    },
+    {
+      "id": "crymachina",
+      "rules": [
+        {
+          "id": "steam-2258500",
+          "kind": "steam_appid",
+          "value": "2258500",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#crymachina"
           }
         }
       ]
@@ -8600,6 +8642,20 @@
       ]
     },
     {
+      "id": "final-fantasy-resonance",
+      "rules": [
+        {
+          "id": "steam-3259780",
+          "kind": "steam_appid",
+          "value": "3259780",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#final-fantasy-resonance"
+          }
+        }
+      ]
+    },
+    {
       "id": "final-fantasy-vii-rebirth",
       "rules": [
         {
@@ -10299,6 +10355,20 @@
           "provenance": {
             "source": "steam-appinfo",
             "locator": "steam-executable-observation:1796470"
+          }
+        }
+      ]
+    },
+    {
+      "id": "hatred",
+      "rules": [
+        {
+          "id": "steam-341940",
+          "kind": "steam_appid",
+          "value": "341940",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#hatred"
           }
         }
       ]
@@ -14037,6 +14107,20 @@
           "provenance": {
             "source": "renodx-match-overlay",
             "locator": "catalogs/addons/renodx/match_overlay.json#mind-over-magic"
+          }
+        }
+      ]
+    },
+    {
+      "id": "mind-path-to-thalamus-enhanced-edition",
+      "rules": [
+        {
+          "id": "steam-296070",
+          "kind": "steam_appid",
+          "value": "296070",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#mind-path-to-thalamus-enhanced-edition"
           }
         }
       ]
@@ -19931,6 +20015,20 @@
       ]
     },
     {
+      "id": "sprawl-0",
+      "rules": [
+        {
+          "id": "steam-3748520",
+          "kind": "steam_appid",
+          "value": "3748520",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#sprawl-0"
+          }
+        }
+      ]
+    },
+    {
       "id": "spyro-reignited-trilogy",
       "rules": [
         {
@@ -20459,6 +20557,20 @@
           "provenance": {
             "source": "renodx-match-overlay",
             "locator": "catalogs/addons/renodx/match_overlay.json#streets-of-rogue"
+          }
+        }
+      ]
+    },
+    {
+      "id": "strider",
+      "rules": [
+        {
+          "id": "steam-235210",
+          "kind": "steam_appid",
+          "value": "235210",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#strider"
           }
         }
       ]
@@ -21554,6 +21666,20 @@
           "provenance": {
             "source": "renodx-match-overlay",
             "locator": "catalogs/addons/renodx/match_overlay.json#the-blood-of-dawnwalker"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-bridge-curse-road-to-salvation",
+      "rules": [
+        {
+          "id": "steam-1611430",
+          "kind": "steam_appid",
+          "value": "1611430",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#the-bridge-curse-road-to-salvation"
           }
         }
       ]
@@ -23671,6 +23797,20 @@
       ]
     },
     {
+      "id": "transient",
+      "rules": [
+        {
+          "id": "steam-962630",
+          "kind": "steam_appid",
+          "value": "962630",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#transient"
+          }
+        }
+      ]
+    },
+    {
       "id": "trek-to-yomi",
       "rules": [
         {
@@ -24386,6 +24526,20 @@
           "provenance": {
             "source": "optiscaler-reviewed-match",
             "locator": "main:0628"
+          }
+        }
+      ]
+    },
+    {
+      "id": "visage",
+      "rules": [
+        {
+          "id": "steam-594330",
+          "kind": "steam_appid",
+          "value": "594330",
+          "provenance": {
+            "source": "luma-curated-games",
+            "locator": "catalogs/addons/luma/curated_games.json#visage"
           }
         }
       ]

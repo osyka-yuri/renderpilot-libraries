@@ -204,7 +204,7 @@
         "fr": "Évitez le matchmaking public officiel lorsque Luma est installé. Cela pourrait entraîner un bannissement.",
         "ja": "Luma のインストール中は公式の公開マッチメイキングを利用しないでください。BAN される可能性があります。",
         "pt-BR": "Evite o pareamento público oficial enquanto o Luma estiver instalado. Isso pode causar um banimento.",
-        "ru": "Не используйте официальный публичный матчмейкинг, пока Luma установлена. Это может привести к бану.",
+        "ru": "Избегайте официальных открытых матчей, пока установлена Luma. Это может привести к бану.",
         "zh-Hans": "安装 Luma 期间请勿使用官方公开匹配，否则可能导致封禁。",
         "zh-Hant": "安裝 Luma 期間請勿使用官方公開配對，否則可能導致封鎖。"
       }
@@ -316,7 +316,7 @@
         "fr": "Luma fonctionne seul, mais plante lorsqu’il est combiné avec OptiScaler ou UUU.",
         "ja": "Luma は単体では動作しますが、OptiScaler または UUU と併用するとクラッシュします。",
         "pt-BR": "O Luma funciona sozinho, mas trava quando combinado com o OptiScaler ou o UUU.",
-        "ru": "Luma работает автономно, но вылетает при совместном использовании с OptiScaler или UUU.",
+        "ru": "Luma работает сама по себе, но вылетает при совместном использовании с OptiScaler или UUU.",
         "zh-Hans": "Luma 可单独运行，但与 OptiScaler 或 UUU 配合使用时会发生崩溃。",
         "zh-Hant": "Luma 可單獨運作，但與 OptiScaler 或 UUU 配合使用時會發生當機。"
       }
@@ -604,7 +604,7 @@
         "fr": "En cas de problème d’affichage, évitez le plein écran exclusif. Appuyez sur Alt+Entrée pour changer de mode.",
         "ja": "表示に問題が生じる場合は排他的フルスクリーンを避けてください。Alt+Enter で表示モードを切り替えられます。",
         "pt-BR": "Se ocorrerem problemas de exibição, evite o modo Exclusive Fullscreen. Pressione Alt+Enter para alternar os modos.",
-        "ru": "При проблемах с отображением избегайте эксклюзивного полноэкранного режима. Чтобы переключить режим, нажмите Alt+Enter.",
+        "ru": "При проблемах с отображением избегайте монопольного полноэкранного режима. Чтобы переключить режим, нажмите Alt+Enter.",
         "zh-Hans": "若出现显示异常，请避免使用独占全屏。按 Alt+Enter 可切换窗口模式。",
         "zh-Hant": "若出現顯示異常，請避免使用獨佔全螢幕。按 Alt+Enter 可切換視窗模式。"
       }
@@ -620,7 +620,7 @@
         "fr": "La prise en charge du format ultra-large peut ne fonctionner que sur Steam.",
         "ja": "ウルトラワイド対応は Steam でのみ動作する可能性があります。",
         "pt-BR": "O suporte a ultrawide pode funcionar somente na versão Steam.",
-        "ru": "Ультраширокий режим может работать только при запуске через Steam.",
+        "ru": "Поддержка ультрашироких экранов может работать только в версии для Steam.",
         "zh-Hans": "超宽屏支持可能仅在 Steam 上有效。",
         "zh-Hant": "超寬螢幕支援可能僅在 Steam 上有效。"
       }
@@ -659,18 +659,18 @@
     },
     {
       "id": "luma.it-takes-two.warning",
-      "fallback_text": "Only works during the title screen sequence.",
+      "fallback_text": "DLSS only works during the title screen sequence.",
       "kind": "warning",
       "context": "guidance.warning",
       "translations": {
-        "de": "Funktioniert nur während der Titelsequenz.",
-        "es": "Solo funciona durante la secuencia de la pantalla de título.",
-        "fr": "Fonctionne uniquement pendant la séquence de l’écran titre.",
-        "ja": "タイトル画面のシーケンス中のみ動作します。",
-        "pt-BR": "Funciona somente durante a sequência da tela de título.",
-        "ru": "Работает только во время вступительной заставки на титульном экране.",
-        "zh-Hans": "仅在标题画面过场期间有效。",
-        "zh-Hant": "僅在標題畫面過場期間有效。"
+        "de": "DLSS funktioniert nur während der Titelsequenz.",
+        "es": "DLSS solo funciona durante la secuencia de la pantalla de título.",
+        "fr": "Le DLSS fonctionne uniquement pendant la séquence de l’écran titre.",
+        "ja": "DLSS はタイトル画面のシーケンス中のみ動作します。",
+        "pt-BR": "O DLSS funciona somente durante a sequência da tela de título.",
+        "ru": "DLSS работает только в заставке стартового экрана.",
+        "zh-Hans": "DLSS 仅在标题画面过场期间有效。",
+        "zh-Hant": "DLSS 僅在標題畫面過場期間有效。"
       }
     },
     {
@@ -780,7 +780,7 @@
         "fr": "Dans les paramètres du jeu, utilisez : qualité d’AA « High » et curseur de résolution au maximum.",
         "ja": "ゲーム設定: AA 品質「High」および最大解像度スライダーを設定してください。",
         "pt-BR": "Nas configurações do jogo, use a qualidade de AA “High” e coloque a escala de resolução no máximo.",
-        "ru": "В настройках игры выберите качество AA «High» и установите ползунок разрешения на максимум.",
+        "ru": "В настройках игры выберите качество AA «High» и максимальный масштаб разрешения.",
         "zh-Hans": "在游戏设置中选择：AA 质量 “High” 并将分辨率滑块拉至最大。",
         "zh-Hant": "在遊戲設定中選擇：AA 品質 「High」 並將解析度滑桿拉至最大。"
       }
@@ -1276,7 +1276,7 @@
         "fr": "Compatible avec la version originale ; compatibilité non confirmée avec l’édition Remastered.",
         "ja": "オリジナル版と互換性があります。Remastered 版との互換性は未確認です。",
         "pt-BR": "Compatível com a versão original; a compatibilidade com a edição Remastered não foi confirmada.",
-        "ru": "Совместимо с оригинальным релизом; совместимость с изданием Remastered не подтверждена.",
+        "ru": "Совместимо с оригинальной версией; совместимость с изданием Remastered не подтверждена.",
         "zh-Hans": "兼容原版；重制版 (Remastered) 的兼容性尚未确认。",
         "zh-Hant": "相容原版；重製版 (Remastered) 的相容性尚未確認。"
       }
@@ -1356,41 +1356,9 @@
         "fr": "DLAA fonctionne sans modifications supplémentaires, mais le jeu peut ne pas se fermer complètement après l’avoir quitté. OptiScaler peut résoudre ce problème.",
         "ja": "DLAA は追加の変更なしで動作しますが、終了後にゲームが完全に閉じないことがあります。OptiScaler で解決できる場合があります。",
         "pt-BR": "O DLAA funciona sem alterações adicionais, mas o jogo pode não fechar completamente ao sair. O OptiScaler pode resolver isso.",
-        "ru": "DLAA работает без дополнительных изменений, но игра может не завершаться полностью после выхода. OptiScaler может устранить эту проблему.",
+        "ru": "DLAA работает без дополнительных изменений, но процесс игры может не закрываться полностью после выхода. OptiScaler может устранить эту проблему.",
         "zh-Hans": "DLAA 无需额外修改即可运行，但退出后游戏可能无法完全关闭。OptiScaler 可以解决此问题。",
         "zh-Hant": "DLAA 無需額外修改即可運作，但結束後遊戲可能無法完全關閉。OptiScaler 可以解決此問題。"
-      }
-    },
-    {
-      "id": "luma.what-remains-of-edith-finch.engine_ini",
-      "fallback_text": "Apply the following settings manually in Engine.ini.",
-      "kind": "engine_ini",
-      "context": "guidance.engine_ini",
-      "translations": {
-        "de": "Übernimm die folgenden Einstellungen manuell in Engine.ini.",
-        "es": "Aplica los siguientes ajustes manualmente en Engine.ini.",
-        "fr": "Appliquez manuellement les paramètres suivants dans Engine.ini.",
-        "ja": "次の設定を Engine.ini に手動で適用してください。",
-        "pt-BR": "Aplique manualmente as seguintes configurações no Engine.ini.",
-        "ru": "Вручную добавьте в Engine.ini следующие настройки.",
-        "zh-Hans": "请在 Engine.ini 中手动应用以下设置。",
-        "zh-Hant": "請在 Engine.ini 中手動套用以下設定。"
-      }
-    },
-    {
-      "id": "luma.what-remains-of-edith-finch.warning",
-      "fallback_text": "The game is unstable at 4K resolution. Set Effects to Low before applying manual Engine.ini settings.",
-      "kind": "warning",
-      "context": "guidance.warning",
-      "translations": {
-        "de": "Das Spiel läuft bei 4K-Auflösung instabil. Stelle Effects auf Low, bevor du manuelle Engine.ini-Einstellungen anwendest.",
-        "es": "El juego es inestable en resolución 4K. Ajusta Effects en Low antes de aplicar los cambios manuales en Engine.ini.",
-        "fr": "Le jeu est instable en résolution 4K. Réglez Effects sur Low avant d’appliquer les paramètres manuels dans Engine.ini.",
-        "ja": "ゲームは 4K 解像度で動作が不安定になります。手動で Engine.ini の設定を適用する前に Effects を Low に設定してください。",
-        "pt-BR": "O jogo fica instável em resolução 4K. Defina Effects como Low antes de aplicar manualmente as configurações no Engine.ini.",
-        "ru": "Игра работает нестабильно в разрешении 4K. Перед внесением настроек в Engine.ini установите Effects на Low.",
-        "zh-Hans": "该游戏在 4K 分辨率下运行不稳定。在手动应用 Engine.ini 设置前，请将 Effects 设为 Low。",
-        "zh-Hant": "該遊戲在 4K 解析度下運作不穩定。在手動套用 Engine.ini 設定前，請將 Effects 設為 Low。"
       }
     },
     {
@@ -1452,7 +1420,7 @@
         "fr": "Dans les paramètres du jeu, réglez Upscaling Method sur « TAAU, 100 % ».",
         "ja": "ゲーム設定の Upscaling Method を「TAAU, 100%」に設定してください。",
         "pt-BR": "Nas configurações do jogo, defina Upscaling Method como “TAAU, 100%”.",
-        "ru": "В настройках игры установите Upscaling Method: «TAAU, 100%».",
+        "ru": "В настройках игры выберите Upscaling Method «TAAU, 100%».",
         "zh-Hans": "在游戏设置中将 Upscaling Method 设为“TAAU, 100%”。",
         "zh-Hant": "在遊戲設定中將 Upscaling Method 設為「TAAU, 100%」。"
       }
@@ -1500,7 +1468,7 @@
         "fr": "Pour réduire le scintillement temporel, appliquez le paramètre suivant dans Engine.ini.",
         "ja": "時間的なちらつきを減らすには、次の設定を Engine.ini に適用してください。",
         "pt-BR": "Para reduzir a instabilidade temporal, aplique a seguinte configuração no Engine.ini.",
-        "ru": "Чтобы уменьшить временное дрожание изображения, добавьте в Engine.ini следующую настройку.",
+        "ru": "Чтобы уменьшить темпоральное дрожание изображения, добавьте в Engine.ini следующую настройку.",
         "zh-Hans": "为减少时间抖动，请在 Engine.ini 中应用以下设置。",
         "zh-Hant": "為減少時間抖動，請在 Engine.ini 中套用以下設定。"
       }
@@ -1532,7 +1500,7 @@
         "fr": "Ce profil prend en charge uniquement le DLAA (sans HDR) et nécessite un GPU NVIDIA RTX. Dans les paramètres du jeu, réglez l’anticrénelage sur Faible.",
         "ja": "このプロファイルは DLAA のみをサポートし（HDR 非対応）、NVIDIA RTX GPU が必要です。ゲーム内設定でアンチエイリアスを Low に設定してください。",
         "pt-BR": "Este perfil é compatível apenas com DLAA (sem HDR) e requer uma GPU NVIDIA RTX. Nas configurações do jogo, defina o suavizado (Anti-Aliasing) como Baixo.",
-        "ru": "Этот профиль поддерживает только DLAA (без HDR) и требует видеокарту NVIDIA RTX. В настройках игры установите сглаживание на Low.",
+        "ru": "Этот профиль поддерживает только DLAA (без HDR) и требует видеокарту NVIDIA RTX. В настройках игры выберите сглаживание Low.",
         "zh-Hans": "此配置文件仅支持 DLAA（不支持 HDR），且需要 NVIDIA RTX 显卡。在游戏设置中将抗锯齿设为 Low。",
         "zh-Hant": "此設定檔僅支援 DLAA（不支援 HDR），且需要 NVIDIA RTX 顯示卡。在遊戲設定中將消除鋸齒設為 Low。"
       }
@@ -1548,7 +1516,7 @@
         "fr": "Ce profil prend en charge uniquement la mise à l’échelle (FSR 4, FSR 3 ou DLSS) ; le HDR n’est pas pris en charge. Dans les paramètres du jeu, activez le Motion Blur et réglez le Post-Processing sur High ou supérieur.",
         "ja": "このプロファイルはアップスケーリング（FSR 4、FSR 3 または DLSS）のみをサポートしています（HDR 非対応）。ゲーム内設定でモーションブラーを有効にし、ポストプロセッシングを High 以上に設定してください。",
         "pt-BR": "Este perfil é compatível apenas com upscaling (FSR 4, FSR 3 ou DLSS); HDR não é compatível. Nas configurações do jogo, ative o Motion Blur e defina o Post-Processing como High ou superior.",
-        "ru": "Этот профиль поддерживает только масштабирование (FSR 4, FSR 3 или DLSS); HDR не поддерживается. В настройках игры включите Motion Blur и установите Post-Processing на High или выше.",
+        "ru": "Этот профиль поддерживает только масштабирование (FSR 4, FSR 3 или DLSS); HDR не поддерживается. В настройках игры включите Motion Blur и выберите Post-Processing High или выше.",
         "zh-Hans": "此配置文件仅支持画面缩放（FSR 4、FSR 3 或 DLSS），不支持 HDR。在游戏设置中开启动态模糊（Motion Blur），并将后处理（Post-Processing）设为 High 或更高。",
         "zh-Hant": "此設定檔僅支援影像縮放（FSR 4、FSR 3 或 DLSS），不支援 HDR。在遊戲設定中開啟動態模糊（Motion Blur），並將後製處理（Post-Processing）設為 High 或更高。"
       }
@@ -1580,7 +1548,7 @@
         "fr": "Cette extension n’est plus nécessaire après le patch du jeu de 2026.",
         "ja": "2026 年のゲームパッチ適用後は、このアドオンは不要です。",
         "pt-BR": "Este complemento não é necessário após o patch de 2026 do jogo.",
-        "ru": "После игрового патча 2026 года этот аддон больше не требуется.",
+        "ru": "После патча 2026 года этот аддон больше не требуется.",
         "zh-Hans": "安装 2026 年游戏补丁后不再需要此插件。",
         "zh-Hant": "安裝 2026 年遊戲修補程式後即不再需要此附加元件。"
       }
@@ -1644,7 +1612,7 @@
         "fr": "Dans les paramètres vidéo avancés, activez le SSAO pour utiliser XeGTAO.",
         "ja": "ビデオ（詳細）設定で SSAO を有効にすると XeGTAO が使用できます。",
         "pt-BR": "Nas configurações de Vídeo (Avançado), ative o SSAO para usar XeGTAO.",
-        "ru": "В разделе Video (Advanced) настроек видео включите SSAO для использования XeGTAO.",
+        "ru": "В разделе «Video (Advanced)» включите SSAO для использования XeGTAO.",
         "zh-Hans": "在视频（高级）设置中开启 SSAO 以使用 XeGTAO。",
         "zh-Hant": "在視訊（進階）設定中開啟 SSAO 以使用 XeGTAO。"
       }
@@ -1695,6 +1663,182 @@
         "ru": "Исправления частоты кадров работают только в версии игры для Steam.",
         "zh-Hans": "帧率修复功能仅适用于游戏的 Steam 版本。",
         "zh-Hant": "幀率修正功能僅適用於遊戲的 Steam 版本。"
+      }
+    },
+    {
+      "id": "luma.conarium.game_setting",
+      "fallback_text": "In the game settings, use: AA quality \"Very High\".",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Wähle in den Spieleinstellungen die AA-Qualität „Very High“ aus.",
+        "es": "En los ajustes del juego, selecciona calidad de AA «Very High».",
+        "fr": "Dans les paramètres du jeu, sélectionnez la qualité d’AA « Very High ».",
+        "ja": "ゲーム設定で AA 品質を「Very High」にしてください。",
+        "pt-BR": "Nas configurações do jogo, selecione a qualidade de AA “Very High”.",
+        "ru": "В настройках игры выберите качество AA «Very High».",
+        "zh-Hans": "在游戏设置中将 AA 质量设为 “Very High”。",
+        "zh-Hant": "在遊戲設定中將 AA 品質設為 「Very High」。"
+      }
+    },
+    {
+      "id": "luma.crymachina.game_setting",
+      "fallback_text": "In the game settings, set Anti-aliasing quality to \"Medium\".",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Stelle in den Spieleinstellungen die Antialiasing-Qualität auf „Medium“.",
+        "es": "En los ajustes del juego, establece la calidad de suavizado en «Medium».",
+        "fr": "Dans les paramètres du jeu, réglez la qualité d’anticrénelage sur « Medium ».",
+        "ja": "ゲーム内設定でアンチエイリアス品質を「Medium」に設定してください。",
+        "pt-BR": "Nas configurações do jogo, defina a qualidade de antisserrilhamento como “Medium”.",
+        "ru": "В настройках игры выберите качество сглаживания «Medium».",
+        "zh-Hans": "在游戏设置中将抗锯齿质量设为 “Medium”。",
+        "zh-Hant": "在遊戲設定中將反鋸齒品質設為 「Medium」。"
+      }
+    },
+    {
+      "id": "luma.heaven-burns-red.warning",
+      "fallback_text": "HDR is not supported.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "HDR wird nicht unterstützt.",
+        "es": "HDR no es compatible.",
+        "fr": "Le HDR n’est pas pris en charge.",
+        "ja": "HDR には対応していません。",
+        "pt-BR": "HDR não é compatível.",
+        "ru": "HDR не поддерживается.",
+        "zh-Hans": "不支持 HDR。",
+        "zh-Hant": "不支援 HDR。"
+      }
+    },
+    {
+      "id": "luma.need-for-speed.warning",
+      "fallback_text": "This profile supports DLSS, FSR, and XeSS only; HDR is not supported.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "Dieses Profil unterstützt nur DLSS, FSR und XeSS; HDR wird nicht unterstützt.",
+        "es": "Este perfil solo admite DLSS, FSR y XeSS; HDR no es compatible.",
+        "fr": "Ce profil prend en charge uniquement le DLSS, le FSR et le XeSS ; le HDR n’est pas pris en charge.",
+        "ja": "このプロファイルは DLSS、FSR、XeSS のみをサポートしており、HDR には対応していません。",
+        "pt-BR": "Este perfil é compatível apenas com DLSS, FSR e XeSS; HDR não é compatível.",
+        "ru": "Этот профиль поддерживает только DLSS, FSR и XeSS; HDR не поддерживается.",
+        "zh-Hans": "此配置文件仅支持 DLSS、FSR 和 XeSS，不支持 HDR。",
+        "zh-Hant": "此設定檔僅支援 DLSS、FSR 和 XeSS，不支援 HDR。"
+      }
+    },
+    {
+      "id": "luma.queen-s-domain.engine_ini",
+      "fallback_text": "Apply the following settings manually in Engine.ini.",
+      "kind": "engine_ini",
+      "context": "guidance.engine_ini",
+      "translations": {
+        "de": "Übernimm die folgenden Einstellungen manuell in Engine.ini.",
+        "es": "Aplica los siguientes ajustes manualmente en Engine.ini.",
+        "fr": "Appliquez manuellement les paramètres suivants dans Engine.ini.",
+        "ja": "次の設定を Engine.ini に手動で適用してください。",
+        "pt-BR": "Aplique manualmente as seguintes configurações no Engine.ini.",
+        "ru": "Вручную добавьте в Engine.ini следующие настройки.",
+        "zh-Hans": "请在 Engine.ini 中手动应用以下设置。",
+        "zh-Hant": "請在 Engine.ini 中手動套用以下設定。"
+      }
+    },
+    {
+      "id": "luma.the-bridge-curse-road-to-salvation.game_setting",
+      "fallback_text": "In the game settings, set FSR to \"Off\".",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Stelle in den Spieleinstellungen FSR auf „Off“.",
+        "es": "En los ajustes del juego, configura FSR en «Off».",
+        "fr": "Dans les paramètres du jeu, réglez FSR sur « Off ».",
+        "ja": "ゲーム内設定で FSR を「Off」に設定してください。",
+        "pt-BR": "Nas configurações do jogo, defina o FSR como “Off”.",
+        "ru": "В настройках игры отключите FSR («Off»).",
+        "zh-Hans": "在游戏设置中将 FSR 设为 “Off”。",
+        "zh-Hant": "在遊戲設定中將 FSR 設為 「Off」。"
+      }
+    },
+    {
+      "id": "luma.the-evil-within-2.warning",
+      "fallback_text": "This profile supports DLSS only; HDR is not supported.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "Dieses Profil unterstützt nur DLSS; HDR wird nicht unterstützt.",
+        "es": "Este perfil solo admite DLSS; HDR no es compatible.",
+        "fr": "Ce profil prend en charge uniquement le DLSS ; le HDR n’est pas pris en charge.",
+        "ja": "このプロファイルは DLSS のみをサポートしており、HDR には対応していません。",
+        "pt-BR": "Este perfil é compatível apenas com DLSS; HDR não é compatível.",
+        "ru": "Этот профиль поддерживает только DLSS; HDR не поддерживается.",
+        "zh-Hans": "此配置文件仅支持 DLSS，不支持 HDR。",
+        "zh-Hant": "此設定檔僅支援 DLSS，不支援 HDR。"
+      }
+    },
+    {
+      "id": "luma.the-suicide-of-rachel-foster.game_setting",
+      "fallback_text": "In the game settings, set Quality to at least \"High\".",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Stelle in den Spieleinstellungen Quality mindestens auf „High“.",
+        "es": "En los ajustes del juego, configura Quality al menos en «High».",
+        "fr": "Dans les paramètres du jeu, réglez Quality au moins sur « High ».",
+        "ja": "ゲーム内設定で Quality を「High」以上に設定してください。",
+        "pt-BR": "Nas configurações do jogo, defina Quality como “High” ou superior.",
+        "ru": "В настройках игры выберите Quality не ниже «High».",
+        "zh-Hans": "在游戏设置中将 Quality 至少设为 “High”。",
+        "zh-Hant": "在遊戲設定中將 Quality 至少設為 「High」。"
+      }
+    },
+    {
+      "id": "luma.transient.game_setting",
+      "fallback_text": "In the game settings, use: AA \"Very High\".",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Wähle in den Spieleinstellungen: AA „Very High“.",
+        "es": "En los ajustes del juego, usa: AA «Very High».",
+        "fr": "Dans les paramètres du jeu, utilisez : AA « Very High ».",
+        "ja": "ゲーム設定: AA「Very High」を選択してください。",
+        "pt-BR": "Nas configurações do jogo, defina o AA como “Very High”.",
+        "ru": "В настройках игры выберите AA «Very High».",
+        "zh-Hans": "在游戏设置中选择：AA “Very High”。",
+        "zh-Hant": "在遊戲設定中選擇：AA 「Very High」。"
+      }
+    },
+    {
+      "id": "luma.visage.game_setting",
+      "fallback_text": "In the game settings, set AA to at least \"High\".",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Stelle in den Spieleinstellungen AA mindestens auf „High“.",
+        "es": "En los ajustes del juego, configura AA al menos en «High».",
+        "fr": "Dans les paramètres du jeu, réglez AA au moins sur « High ».",
+        "ja": "ゲーム内設定で AA を「High」以上に設定してください。",
+        "pt-BR": "Nas configurações do jogo, defina o AA como “High” ou superior.",
+        "ru": "В настройках игры выберите AA не ниже «High».",
+        "zh-Hans": "在游戏设置中将 AA 至少设为 “High”。",
+        "zh-Hant": "在遊戲設定中將 AA 至少設為 「High」。"
+      }
+    },
+    {
+      "id": "luma.watch-dogs-2.game_setting",
+      "fallback_text": "In the game settings, turn off MSAA and select SMAA T2x to use DLSS or FSR.",
+      "kind": "game_setting",
+      "context": "guidance.game_setting",
+      "translations": {
+        "de": "Deaktiviere in den Spieleinstellungen MSAA und wähle SMAA T2x, um DLSS oder FSR zu nutzen.",
+        "es": "En los ajustes del juego, desactiva MSAA y selecciona SMAA T2x para usar DLSS o FSR.",
+        "fr": "Dans les paramètres du jeu, désactivez MSAA et sélectionnez SMAA T2x pour utiliser le DLSS ou le FSR.",
+        "ja": "ゲーム内設定で、DLSS または FSR を使用するには MSAA をオフにして SMAA T2x を選択してください。",
+        "pt-BR": "Nas configurações do jogo, desative o MSAA e selecione SMAA T2x para usar DLSS ou FSR.",
+        "ru": "В настройках игры отключите MSAA и выберите SMAA T2x для работы DLSS или FSR.",
+        "zh-Hans": "在游戏设置中关闭 MSAA 并选择 SMAA T2x 以使用 DLSS 或 FSR。",
+        "zh-Hant": "在遊戲設定中關閉 MSAA 並選擇 SMAA T2x 以使用 DLSS 或 FSR。"
       }
     }
   ]

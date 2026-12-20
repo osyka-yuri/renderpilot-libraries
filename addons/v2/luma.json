@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-13T00:00:00Z",
+  "generated_at": "2026-12-20T00:00:00Z",
   "minimum_reshade_version": "6.7.0",
   "games": [
     {
@@ -131,7 +131,7 @@
       "id": "dishonored-2",
       "name": "Dishonored 2",
       "architecture": "X64",
-      "status": "construction",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -803,7 +803,7 @@
       "id": "watch-dogs-2",
       "name": "Watch Dogs 2",
       "architecture": "X64",
-      "status": "construction",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -820,7 +820,14 @@
         "release_asset": "Luma-Watch_Dogs_2.zip",
         "addon_file": "Luma-Watch Dogs 2.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.watch-dogs-2.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, turn off MSAA and select SMAA T2x to use DLSS or FSR."
+        }
+      ]
     },
     {
       "id": "quantum-break",
@@ -896,6 +903,49 @@
       ]
     },
     {
+      "id": "need-for-speed",
+      "name": "Need for Speed (2016)",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1262540",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Need_for_Speed_2016.zip",
+        "addon_file": "Luma-Need for Speed 2016.addon"
+      },
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.need-for-speed.warning",
+          "kind": "warning",
+          "fallback_text": "This profile supports DLSS, FSR, and XeSS only; HDR is not supported."
+        }
+      ]
+    },
+    {
+      "id": "strider",
+      "name": "Strider",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "235210",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Strider.zip",
+        "addon_file": "Luma-Strider.addon"
+      },
+      "profile": "game"
+    },
+    {
       "id": "abiotic-factor",
       "name": "Abiotic Factor",
       "architecture": "X64",
@@ -919,7 +969,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -976,7 +1026,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1036,7 +1086,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1063,7 +1113,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1117,7 +1167,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1144,7 +1194,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1226,7 +1276,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1253,7 +1303,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1292,7 +1342,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1319,7 +1369,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1374,7 +1424,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1408,7 +1458,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1435,7 +1485,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1498,7 +1548,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1532,7 +1582,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1566,7 +1616,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1621,7 +1671,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1655,7 +1705,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1689,7 +1739,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -1719,7 +1769,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1748,7 +1798,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1775,7 +1825,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -1807,7 +1857,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1841,7 +1891,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1901,7 +1951,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -1994,7 +2044,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2021,7 +2071,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2104,7 +2154,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2138,7 +2188,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2165,7 +2215,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2230,7 +2280,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -2289,7 +2339,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -2299,7 +2349,7 @@
       "id": "it-takes-two",
       "name": "It Takes Two",
       "architecture": "X64",
-      "status": "construction",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -2318,14 +2368,14 @@
       },
       "profile": "unreal",
       "features": {
-        "dlss_fsr": "experimental",
-        "hdr": "unknown"
+        "dlss_fsr": "unsupported",
+        "hdr": "supported"
       },
       "guidance": [
         {
           "id": "luma.it-takes-two.warning",
           "kind": "warning",
-          "fallback_text": "Only works during the title screen sequence."
+          "fallback_text": "DLSS only works during the title screen sequence."
         }
       ]
     },
@@ -2353,7 +2403,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2408,7 +2458,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2437,7 +2487,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2464,7 +2514,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2524,7 +2574,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2551,7 +2601,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2608,7 +2658,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2635,7 +2685,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2662,7 +2712,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2717,7 +2767,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2744,7 +2794,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2800,7 +2850,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -2894,7 +2944,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -2924,7 +2974,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -2951,7 +3001,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -2981,7 +3031,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -3011,7 +3061,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3038,7 +3088,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3093,7 +3143,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3188,7 +3238,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3237,7 +3287,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -3274,7 +3324,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3301,7 +3351,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3328,7 +3378,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3362,7 +3412,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3418,7 +3468,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3445,7 +3495,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3472,7 +3522,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3499,7 +3549,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3554,7 +3604,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3588,7 +3638,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3615,7 +3665,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3649,7 +3699,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3683,7 +3733,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3710,7 +3760,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-nod3d9ex"]
@@ -3772,7 +3822,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3799,7 +3849,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -3896,7 +3946,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3923,7 +3973,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -3953,7 +4003,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -3980,7 +4030,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -4011,7 +4061,7 @@
       },
       "profile": "unreal",
       "features": {
-        "dlss_fsr": "unknown",
+        "dlss_fsr": "supported",
         "hdr": "supported"
       },
       "guidance": [
@@ -4046,7 +4096,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -4073,7 +4123,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -4100,7 +4150,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -4182,7 +4232,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -4216,7 +4266,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -4271,7 +4321,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -4298,68 +4348,13 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
           "id": "luma.what-remains-of-edith-finch.compatibility",
           "kind": "compatibility",
           "fallback_text": "DLAA works without extra changes, but the game may not fully close after exit. OptiScaler can resolve the exit issue."
-        },
-        {
-          "id": "luma.what-remains-of-edith-finch.warning",
-          "kind": "warning",
-          "fallback_text": "The game is unstable at 4K resolution. Set Effects to Low before applying manual Engine.ini settings."
-        },
-        {
-          "id": "luma.what-remains-of-edith-finch.engine_ini",
-          "kind": "engine_ini",
-          "fallback_text": "Apply the following settings manually in Engine.ini.",
-          "code": "[SystemSettings]\nr.TranslucencyLightingVolumeDim=64\nr.RefractionQuality=2\nr.SSR.Quality=4\nr.SceneColorFormat=3\nr.DetailMode=2\nr.TranslucencyVolumeBlur=1\nr.MaterialQualityLevel=1\nr.SSR.Temporal=0",
-          "engine_ini": {
-            "schema_version": 1,
-            "revision": 1,
-            "sections": [
-              {
-                "name": "SystemSettings",
-                "entries": [
-                  {
-                    "key": "r.TranslucencyLightingVolumeDim",
-                    "value": "64"
-                  },
-                  {
-                    "key": "r.RefractionQuality",
-                    "value": "2"
-                  },
-                  {
-                    "key": "r.SSR.Quality",
-                    "value": "4"
-                  },
-                  {
-                    "key": "r.SceneColorFormat",
-                    "value": "3"
-                  },
-                  {
-                    "key": "r.DetailMode",
-                    "value": "2"
-                  },
-                  {
-                    "key": "r.TranslucencyVolumeBlur",
-                    "value": "1"
-                  },
-                  {
-                    "key": "r.MaterialQualityLevel",
-                    "value": "1"
-                  },
-                  {
-                    "key": "r.SSR.Temporal",
-                    "value": "0"
-                  }
-                ]
-              }
-            ],
-            "id": "luma.what-remains-of-edith-finch.engine_ini"
-          }
         }
       ]
     },
@@ -4387,7 +4382,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "requirements": {
         "launch_arguments": ["-dx11"]
@@ -4597,7 +4592,7 @@
       "id": "blue-reflection-second-light",
       "name": "Blue Reflection: Second Light",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "construction",
       "match": [
         {
           "kind": "steam_appid",
@@ -4882,7 +4877,7 @@
       "id": "heaven-burns-red",
       "name": "Heaven Burns Red",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "construction",
       "match": [
         {
           "kind": "steam_appid",
@@ -4899,7 +4894,14 @@
         "release_asset": "Luma-Heaven_Burns_Red.zip",
         "addon_file": "Luma-Heaven Burns Red.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.heaven-burns-red.warning",
+          "kind": "warning",
+          "fallback_text": "HDR is not supported."
+        }
+      ]
     },
     {
       "id": "kingdom-come-deliverance",
@@ -5113,7 +5115,7 @@
       "id": "monster-hunter-world",
       "name": "Monster Hunter: World",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "construction",
       "match": [
         {
           "kind": "steam_appid",
@@ -5136,7 +5138,7 @@
       "id": "mortal-kombat-11",
       "name": "Mortal Kombat 11",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "construction",
       "match": [
         {
           "kind": "steam_appid",
@@ -5283,7 +5285,7 @@
       "id": "the-evil-within-2",
       "name": "The Evil Within 2",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -5300,7 +5302,14 @@
         "release_asset": "Luma-The_Evil_Within_2.zip",
         "addon_file": "Luma-The Evil Within 2.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.the-evil-within-2.warning",
+          "kind": "warning",
+          "fallback_text": "This profile supports DLSS only; HDR is not supported."
+        }
+      ]
     },
     {
       "id": "titanfall-2",
@@ -5390,7 +5399,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -5477,7 +5486,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -5650,7 +5659,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -5769,7 +5778,7 @@
       "id": "kholat",
       "name": "Kholat",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -5784,7 +5793,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "unsupported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -5865,7 +5874,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6025,7 +6034,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6061,7 +6070,7 @@
       "id": "sifu",
       "name": "Sifu",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -6076,7 +6085,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "unknown",
-        "hdr": "unsupported"
+        "hdr": "supported"
       }
     },
     {
@@ -6112,7 +6121,7 @@
       "id": "thevanishingofethancarterredux",
       "name": "The Vanishing of Ethan Carter Redux",
       "architecture": "X64",
-      "status": "unknown",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -6127,7 +6136,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "unsupported",
-        "hdr": "unknown"
+        "hdr": "supported"
       }
     },
     {
@@ -6307,7 +6316,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6341,7 +6350,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6396,7 +6405,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6430,7 +6439,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6485,7 +6494,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6514,7 +6523,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "supported",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {
@@ -6542,6 +6551,421 @@
             ],
             "id": "luma.octopath-traveler.engine_ini"
           }
+        }
+      ]
+    },
+    {
+      "id": "adrift",
+      "name": "ADRIFT",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "300060",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "bulletstorm-full-clip-edition",
+      "name": "Bulletstorm: Full Clip Edition",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "501590",
+          "tier": 100
+        },
+        {
+          "kind": "exe_name",
+          "value": "StormGame-Win64-Shipping.exe",
+          "tier": 70
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unsupported",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "conarium",
+      "name": "Conarium",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "313780",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.conarium.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, use: AA quality \"Very High\"."
+        }
+      ]
+    },
+    {
+      "id": "crymachina",
+      "name": "Crymachina",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2258500",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.crymachina.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, set Anti-aliasing quality to \"Medium\"."
+        }
+      ]
+    },
+    {
+      "id": "evil-west",
+      "name": "Evil West",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1065310",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "final-fantasy-resonance",
+      "name": "Final Fantasy Resonance",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "3259780",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "hatred",
+      "name": "HATRED",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "341940",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "little-nightmares-2",
+      "name": "Little Nightmares 2",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "860510",
+          "tier": 100
+        },
+        {
+          "kind": "exe_name",
+          "value": "Little Nightmares II.exe",
+          "tier": 70
+        },
+        {
+          "kind": "exe_name",
+          "value": "Little_Nightmares_II_Enhanced.exe",
+          "tier": 70
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "mind-path-to-thalamus-enhanced-edition",
+      "name": "MIND: Path to Thalamus Enhanced Edition",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "296070",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "queen-s-domain",
+      "name": "Queen's Domain",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1799840",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.queen-s-domain.engine_ini",
+          "kind": "engine_ini",
+          "fallback_text": "Apply the following settings manually in Engine.ini.",
+          "code": "[SystemSettings]\nr.DefaultFeature.AntiAliasing=2\nr.PostProcessAAQuality=4",
+          "engine_ini": {
+            "schema_version": 1,
+            "revision": 1,
+            "sections": [
+              {
+                "name": "SystemSettings",
+                "entries": [
+                  {
+                    "key": "r.DefaultFeature.AntiAliasing",
+                    "value": "2"
+                  },
+                  {
+                    "key": "r.PostProcessAAQuality",
+                    "value": "4"
+                  }
+                ]
+              }
+            ],
+            "id": "luma.queen-s-domain.engine_ini"
+          }
+        }
+      ]
+    },
+    {
+      "id": "sprawl-0",
+      "name": "SPRAWL 0",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "3748520",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "the-bridge-curse-road-to-salvation",
+      "name": "The Bridge Curse: Road to Salvation",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1611430",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.the-bridge-curse-road-to-salvation.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, set FSR to \"Off\"."
+        }
+      ]
+    },
+    {
+      "id": "the-suicide-of-rachel-foster",
+      "name": "The Suicide of Rachel Foster",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1057750",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.the-suicide-of-rachel-foster.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, set Quality to at least \"High\"."
+        }
+      ]
+    },
+    {
+      "id": "transient",
+      "name": "Transient",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "962630",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.transient.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, use: AA \"Very High\"."
+        }
+      ]
+    },
+    {
+      "id": "visage",
+      "name": "Visage",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "594330",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      },
+      "guidance": [
+        {
+          "id": "luma.visage.game_setting",
+          "kind": "game_setting",
+          "fallback_text": "In the game settings, set AA to at least \"High\"."
         }
       ]
     }

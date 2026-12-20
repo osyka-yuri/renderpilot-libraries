@@ -49,7 +49,7 @@ test("manifest integrity - committed Luma v1 document is well-formed and interna
   assert.ok(Array.isArray(manifest.games), "Manifest should have a games array");
   assert.ok(manifest.games.length > 0, "Manifest should have at least one game");
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 203);
+  assert.equal(manifest.games.length, 220);
   assert.match(manifest.generated_at, /^\d{4}-\d{2}-\d{2}T00:00:00Z$/);
   assert.match(manifest.minimum_reshade_version, /^\d+\.\d+\.\d+$/);
   assert.equal("host" in manifest, false);
@@ -241,6 +241,42 @@ test("manifest integrity - committed Luma v1 document is well-formed and interna
     ),
   );
   assert.equal(shadowOfWar.guidance[0].id, "luma.middle-earth-shadow-of-war.dlss-only");
+
+  const nfs2016 = manifest.games.find((title) => title.id === "need-for-speed");
+  assert.ok(nfs2016, "Need for Speed (2016) must be published");
+  assert.equal(nfs2016.package.release_asset, "Luma-Need_for_Speed_2016.zip");
+  assert.equal(nfs2016.package.addon_file, "Luma-Need for Speed 2016.addon");
+  assert.equal(nfs2016.status, "working");
+  assert.deepEqual(nfs2016.match, [{ kind: "steam_appid", value: "1262540", tier: 100 }]);
+  assert.equal(nfs2016.guidance[0].id, "luma.need-for-speed.warning");
+
+  const strider = manifest.games.find((title) => title.id === "strider");
+  assert.ok(strider, "Strider must be published");
+  assert.equal(strider.package.release_asset, "Luma-Strider.zip");
+  assert.equal(strider.package.addon_file, "Luma-Strider.addon");
+  assert.equal(strider.status, "working");
+  assert.deepEqual(strider.match, [{ kind: "steam_appid", value: "235210", tier: 100 }]);
+
+  const ln2 = manifest.games.find((title) => title.id === "little-nightmares-2");
+  assert.ok(ln2, "Little Nightmares 2 must be published");
+  assert.equal(ln2.profile, "unreal");
+  assert.deepEqual(ln2.features, { dlss_fsr: "unknown", hdr: "supported" });
+  assert.deepEqual(ln2.match, [
+    { kind: "steam_appid", value: "860510", tier: 100 },
+    { kind: "exe_name", value: "Little Nightmares II.exe", tier: 70 },
+    { kind: "exe_name", value: "Little_Nightmares_II_Enhanced.exe", tier: 70 },
+  ]);
+
+  const queensDomain = manifest.games.find((title) => title.id === "queen-s-domain");
+  assert.ok(queensDomain, "Queen's Domain must be published");
+  assert.equal(queensDomain.profile, "unreal");
+  assert.deepEqual(queensDomain.features, { dlss_fsr: "supported", hdr: "supported" });
+  assert.equal(queensDomain.guidance[0].id, "luma.queen-s-domain.engine_ini");
+
+  const watchDogs2 = manifest.games.find((title) => title.id === "watch-dogs-2");
+  assert.ok(watchDogs2, "Watch Dogs 2 must be published");
+  assert.equal(watchDogs2.status, "working");
+  assert.equal(watchDogs2.guidance[0].id, "luma.watch-dogs-2.game_setting");
 
   const seen = new Map();
   const payloadByAsset = new Map();
