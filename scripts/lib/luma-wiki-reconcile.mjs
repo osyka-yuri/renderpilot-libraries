@@ -101,6 +101,17 @@ function resolveWikiRow(row, indexes) {
   return byName ?? byAsset ?? { kind: "unmatched" };
 }
 
+function sameFeatures(left, right) {
+  if (left === right) return true;
+  if (!left || !right) return false;
+  const leftKeys = Object.keys(left);
+  const rightKeys = Object.keys(right);
+  return (
+    leftKeys.length === rightKeys.length &&
+    leftKeys.every((key) => Object.hasOwn(right, key) && left[key] === right[key])
+  );
+}
+
 function resolveGameRows(game, rows) {
   if (rows.length === 1) return { kind: "matched", row: rows[0] };
 
@@ -116,7 +127,7 @@ function resolveGameRows(game, rows) {
         row.status === first.status &&
         row.note === null &&
         row.section === first.section &&
-        row.features === undefined,
+        sameFeatures(row.features, first.features),
     )
   ) {
     return { kind: "matched", row: first };

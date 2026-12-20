@@ -440,3 +440,131 @@ test("reconcileLumaStatuses ignores notes on uncurated completed mods without re
   assert.deepEqual(result.reviewDrift, []);
   assert.deepEqual(result.completenessIssues, []);
 });
+
+test("parseLumaWikiRows parses Super Resolution and Legacy/New HDR columns", () => {
+  const rows = parseLumaWikiRows(`
+# Unreal Engine
+
+| Name | Super Resolution (DLSS/FSR) | Legacy HDR | New HDR | Ultrawide | Head Tracking | Notes | UE version |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Legacy HDR Game | ❓ | ✅ | | ✅ | ✅ | Legacy note | 4.27 |
+| New HDR Game | ⛔ | ⛔ | ✅ | | | | 5.3 |
+| Exp HDR Game | ⛔ | ⛔ | 🚧 | | | | 5.1 |
+| Unsup HDR Game | ⛔ | ⛔ | | | | | 4.26 |
+| Unknown HDR Game | | | ❓ | | | | |
+`);
+
+  assert.equal(rows.length, 5);
+  assert.deepEqual(
+    rows.map((r) => ({
+      name: r.name,
+      status: r.status,
+      features: r.features,
+      note: r.note,
+    })),
+    [
+      {
+        name: "Legacy HDR Game",
+        status: "working",
+        features: { dlss_fsr: "unknown", hdr: "supported" },
+        note: "Legacy note",
+      },
+      {
+        name: "New HDR Game",
+        status: "working",
+        features: { dlss_fsr: "unsupported", hdr: "supported" },
+        note: null,
+      },
+      {
+        name: "Exp HDR Game",
+        status: "construction",
+        features: { dlss_fsr: "unsupported", hdr: "experimental" },
+        note: null,
+      },
+      {
+        name: "Unsup HDR Game",
+        status: "unknown",
+        features: { dlss_fsr: "unsupported", hdr: "unsupported" },
+        note: null,
+      },
+      {
+        name: "Unknown HDR Game",
+        status: "unknown",
+        features: { dlss_fsr: "unknown", hdr: "unknown" },
+        note: null,
+      },
+    ],
+  );
+});
+
+test("reconcileLumaStatuses collapses identical duplicate UE rows and rejects differing features", () => {
+  const identical = reconcileLumaStatuses({
+    curatedGames: [
+      {
+        id: "ln2",
+        name: "Little Nightmares 2",
+        wiki_aliases: ["Little Nightmares 2: Enhanced Edition"],
+        asset: "Luma-Unreal_Engine.zip",
+        profile: "unreal",
+        status: "unknown",
+        features: { dlss_fsr: "unknown", hdr: "unknown" },
+      },
+    ],
+    wikiRows: [
+      {
+        name: "Little Nightmares 2",
+        section: "unreal",
+        asset: "Luma-Unreal_Engine.zip",
+        status: "working",
+        features: { dlss_fsr: "unknown", hdr: "supported" },
+        note: null,
+      },
+      {
+        name: "Little Nightmares 2: Enhanced Edition",
+        section: "unreal",
+        asset: "Luma-Unreal_Engine.zip",
+        status: "working",
+        features: { dlss_fsr: "unknown", hdr: "supported" },
+        note: null,
+      },
+    ],
+  });
+
+  assert.deepEqual(identical.ambiguous, []);
+  assert.deepEqual(identical.unmatched, []);
+  assert.equal(identical.changes.length, 1);
+
+  const differing = reconcileLumaStatuses({
+    curatedGames: [
+      {
+        id: "ln2",
+        name: "Little Nightmares 2",
+        wiki_aliases: ["Little Nightmares 2: Enhanced Edition"],
+        asset: "Luma-Unreal_Engine.zip",
+        profile: "unreal",
+        status: "working",
+        features: { dlss_fsr: "unknown", hdr: "supported" },
+      },
+    ],
+    wikiRows: [
+      {
+        name: "Little Nightmares 2",
+        section: "unreal",
+        asset: "Luma-Unreal_Engine.zip",
+        status: "working",
+        features: { dlss_fsr: "supported", hdr: "supported" },
+        note: null,
+      },
+      {
+        name: "Little Nightmares 2: Enhanced Edition",
+        section: "unreal",
+        asset: "Luma-Unreal_Engine.zip",
+        status: "working",
+        features: { dlss_fsr: "unknown", hdr: "supported" },
+        note: null,
+      },
+    ],
+  });
+
+  assert.equal(differing.ambiguous.length, 1);
+});

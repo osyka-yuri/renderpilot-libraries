@@ -27,6 +27,15 @@ function featureStatusFromCell(cell) {
   return "unknown";
 }
 
+const FEATURE_PRIORITY = ["supported", "experimental", "unsupported", "unknown"];
+
+function combineFeatureStatuses(statuses) {
+  for (const status of FEATURE_PRIORITY) {
+    if (statuses.includes(status)) return status;
+  }
+  return "unknown";
+}
+
 function unrealStatus(features) {
   if (Object.values(features).includes("supported")) return "working";
   if (Object.values(features).includes("experimental")) return "construction";
@@ -92,10 +101,12 @@ function tableColumns(headers, type) {
   return {
     name: headers.indexOf("name"),
     dlss:
-      headers.indexOf("dlss/fsr") >= 0
-        ? headers.indexOf("dlss/fsr")
-        : headers.indexOf("dlss"),
-    hdr: headers.indexOf("hdr"),
+      ["super resolution (dlss/fsr)", "dlss/fsr", "dlss"]
+        .map((label) => headers.indexOf(label))
+        .find((index) => index >= 0) ?? -1,
+    hdrColumns: ["hdr", "legacy hdr", "new hdr"]
+      .map((label) => headers.indexOf(label))
+      .filter((index) => index >= 0),
     notes: headers.indexOf("notes"),
   };
 }
@@ -103,7 +114,15 @@ function tableColumns(headers, type) {
 function tableType(headers) {
   const has = (name) => headers.includes(name);
   if (has("name") && has("download link") && has("status")) return "completed";
-  if (has("name") && (has("dlss/fsr") || has("dlss") || has("hdr"))) {
+  if (
+    has("name") &&
+    (has("super resolution (dlss/fsr)") ||
+      has("dlss/fsr") ||
+      has("dlss") ||
+      has("hdr") ||
+      has("legacy hdr") ||
+      has("new hdr"))
+  ) {
     return "unreal";
   }
   if (
@@ -153,7 +172,9 @@ export function parseLumaWikiRows(markdown) {
       } else {
         const features = {
           dlss_fsr: featureStatusFromCell(cells[columns.dlss] ?? ""),
-          hdr: featureStatusFromCell(cells[columns.hdr] ?? ""),
+          hdr: combineFeatureStatuses(
+            columns.hdrColumns.map((index) => featureStatusFromCell(cells[index] ?? "")),
+          ),
         };
         rows.push({
           name,
