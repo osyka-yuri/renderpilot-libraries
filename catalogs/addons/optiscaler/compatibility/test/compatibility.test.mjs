@@ -1249,7 +1249,7 @@ test("re-audited identities are explicit source-to-target bindings", async () =>
     const rule = inputs.registry.targetsById.get(expected.targetId)?.rules[0];
     assert.deepEqual(rule?.provenance, {
       source: "optiscaler-reviewed-match",
-      locator: sourceKey,
+      locator: `catalogs/addons/optiscaler/compatibility/curated-games.json#${expected.entryId}`,
     });
     assert.deepEqual(runtimeById.get(expected.entryId)?.identities, [expected.identity]);
   }
@@ -1291,4 +1291,35 @@ test("published entry identifiers are unique source-neutral game or edition slug
     ids.some((id) => /^(?:steam-\d+-|gog-\d+(?:-|$)|epic-[0-9a-f]{8,}(?:-|$))/u.test(id)),
     false,
   );
+});
+
+test("active optiscaler-reviewed-match locators resolve to stable curated entry ids", async () => {
+  const inputs = await fixture();
+  const entriesByTarget = new Map();
+  for (const entry of inputs.curatedGames.entries) {
+    const existing = entriesByTarget.get(entry.game_target_id) ?? [];
+    existing.push(entry);
+    entriesByTarget.set(entry.game_target_id, existing);
+  }
+
+  let checked = 0;
+  for (const target of inputs.registry.targets) {
+    for (const rule of target.rules) {
+      if (rule.provenance.source !== "optiscaler-reviewed-match") continue;
+      const matches = entriesByTarget.get(target.id) ?? [];
+      assert.equal(
+        matches.length,
+        1,
+        `expected a single curated entry for optiscaler-reviewed-match target "${target.id}"`,
+      );
+      assert.equal(
+        rule.provenance.locator,
+        `catalogs/addons/optiscaler/compatibility/curated-games.json#${matches[0].id}`,
+        `target "${target.id}" rule "${rule.id}" must reference its curated entry id`,
+      );
+      checked += 1;
+    }
+  }
+
+  assert.ok(checked > 400);
 });
