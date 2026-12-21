@@ -909,3 +909,19 @@ test("review ledger leaves only genuinely incomplete or unverified notes pending
     ),
   );
 });
+
+test("committed RenoDX v2 manifest keeps DOOM Eternal external and Persona 5 Royal on fork URL", () => {
+  const doomEternal = manifest.games.find(({ id }) => id === "doom-eternal");
+  assert.ok(doomEternal);
+  assert.equal(doomEternal.status, "construction");
+  assert.equal(doomEternal.availability?.kind, "external");
+  assert.equal(doomEternal.availability?.url, "https://discord.com/invite/renodx");
+  assert.equal(doomEternal.availability?.message?.id, "renodx.external.discord");
+
+  const persona5Royal = manifest.games.find(({ id }) => id === "persona-5-royal");
+  assert.ok(persona5Royal);
+  assert.equal(
+    persona5Royal.addon?.source,
+    "https://danaforever.github.io/renodx/renodx-p5r.addon64",
+  );
+});

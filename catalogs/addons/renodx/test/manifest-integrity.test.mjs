@@ -250,6 +250,20 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
     "Mirror's Edge PE imports d3d9.dll, so it must not require static D3D11 PE detection",
   );
 
+  const doomEternal = manifest.games.find((title) => title.id === "doom-eternal");
+  assert.ok(doomEternal, "DOOM Eternal must be present");
+  assert.equal(doomEternal.status, "construction");
+  assert.equal(doomEternal.availability?.kind, "external");
+  assert.equal(doomEternal.availability?.url, "https://discord.com/invite/renodx");
+  assert.equal(doomEternal.availability?.message?.id, "renodx.external.discord");
+
+  const persona5Royal = manifest.games.find((title) => title.id === "persona-5-royal");
+  assert.ok(persona5Royal, "Persona 5 Royal must be present");
+  assert.equal(
+    persona5Royal.addon?.source,
+    "https://danaforever.github.io/renodx/renodx-p5r.addon64",
+  );
+
   const seen = new Map();
   for (const title of manifest.games) {
     for (const rule of title.match) {

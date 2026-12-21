@@ -4,6 +4,7 @@ import { buildManifest } from "../../catalogs/addons/renodx/lib/build-manifest.m
 import { extractMarkdownTables } from "../lib/wiki-markdown.mjs";
 import {
   getModsTableHeaderColumns,
+  parseDeprecatedOfficialAssets,
   parseRenodxWikiRows,
   parseStatus,
   parseWikiRow,
@@ -1226,4 +1227,212 @@ test("parseRenodxWikiRows splits two concatenated rows separated by a single pip
       },
     ],
   );
+});
+
+test("parseWikiRow extracts Discord invite and discord.gg links", () => {
+  const columnsMapping = { nameIndex: 0, statusIndex: 3, linksIndex: 2, notesIndex: -1 };
+  const inviteRow = parseWikiRow(
+    [
+      "DOOM Eternal",
+      "DecodedBrain",
+      "[![Discord](https://img.shields.io/static/v1?label=Discord&message=Join)](https://discord.com/invite/renodx)",
+      ":construction:",
+    ],
+    columnsMapping,
+    null,
+    "main",
+  );
+  const shortRow = parseWikiRow(
+    ["Example", "Author", "[Discord](https://discord.gg/renodx123).", ":construction:"],
+    columnsMapping,
+    null,
+    "main",
+  );
+
+  assert.equal(inviteRow?.discordUrl, "https://discord.com/invite/renodx");
+  assert.equal(shortRow?.discordUrl, "https://discord.gg/renodx123");
+});
+
+test("parseDeprecatedOfficialAssets ignores actively linked, related, note-only, and third-party assets", () => {
+  const markdown = `
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| DOOM Eternal | DecodedBrain | [Discord](https://discord.com/invite/renodx) | :construction: |
+| Still Active | Author | [Snapshot](https://clshortfuse.github.io/renodx/renodx-active.addon64) | :white_check_mark: |
+| Fork Replacement | ForkAuthor | [Snapshot](https://example.github.io/renodx/renodx-forked.addon64) | :white_check_mark: |
+
+### Related Mods
+| Name | Maintainer | Links | Notes |
+| --- | --- | --- | --- |
+| Related Active | Author | [Snapshot](https://clshortfuse.github.io/renodx/renodx-related.addon64) | Related |
+
+### Deprecated Mods
+| Name | Maintainer | Links | Notes |
+| --- | --- | --- | --- |
+| Doom Eternal | Ritsu | [Snapshot](https://github.com/clshortfuse/renodx/releases/download/snapshot/renodx-doom-eternal.addon64) | Broken |
+| Dual Deprecated | Old | [64](https://clshortfuse.github.io/renodx/renodx-dual.addon64) &middot; [32](https://clshortfuse.github.io/renodx/renodx-dual.addon32) | Replaced by [new](https://clshortfuse.github.io/renodx/renodx-replacement.addon64) |
+| Still Active | Old | [Snapshot](https://clshortfuse.github.io/renodx/renodx-active.addon64) | Replaced |
+| Fork Replacement | Old | [Snapshot](https://clshortfuse.github.io/renodx/renodx-forked.addon64) | Replaced |
+| Related Active | Old | [Snapshot](https://clshortfuse.github.io/renodx/renodx-related.addon64) | Moved |
+| Concat Old A | Old | [Snapshot](https://clshortfuse.github.io/renodx/renodx-concat-a.addon64) | Broken | Concat Old B | Old | [Snapshot](https://clshortfuse.github.io/renodx/renodx-concat-b.addon64) | Broken |
+| Third Party Old | Old | [Snapshot](https://oopydoopy.github.io/renodx/renodx-thirdparty.addon64) | Broken |
+`;
+
+  assert.deepEqual([...parseDeprecatedOfficialAssets(markdown)].sort(), [
+    "renodx-concat-a.addon64",
+    "renodx-concat-b.addon64",
+    "renodx-doom-eternal.addon64",
+    "renodx-dual.addon32",
+    "renodx-dual.addon64",
+    "renodx-forked.addon64",
+    "renodx-related.addon64",
+  ]);
+});
+
+test("reconcileRenodxWiki prefers Discord invite over deprecated official snapshot asset", () => {
+  const rows = parseRenodxWikiRows(`
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| DOOM Eternal | DecodedBrain | [Discord](https://discord.com/invite/renodx) | :construction: |
+`);
+  const result = reconcileRenodxWiki({
+    rows,
+    existingWiki: [
+      { id: "doom-eternal", name: "DOOM Eternal", slug: "doom-eternal", arch: "X64" },
+    ],
+    overlay: { "doom-eternal": { game_target_ids: ["doom-eternal"] } },
+    officialAssets: new Set(["renodx-doom-eternal.addon64"]),
+    deprecatedOfficialAssets: new Set(["renodx-DOOM-ETERNAL.addon64"]),
+  });
+
+  assert.equal(result.stats.external, 1);
+  assert.equal(result.stats.official, 0);
+  assert.deepEqual(result.overlay["doom-eternal"], {
+    game_target_ids: ["doom-eternal"],
+    external: {
+      url: "https://discord.com/invite/renodx",
+      label_key: "renodx.external.discord",
+    },
+  });
+});
+
+test("reconcileRenodxWiki preserves curated download_url when wiki only lists Discord invites", () => {
+  const downloadUrl =
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearstactics.addon64";
+  for (const inviteUrl of [
+    "https://discord.com/invite/renodx",
+    "https://ptb.discord.com/invite/renodx",
+    "https://discord.gg/renodx123",
+  ]) {
+    const rows = parseRenodxWikiRows(`
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| Gears Tactics | Lego Liam Neeson | [Discord](${inviteUrl}) | :construction: |
+`);
+    const result = reconcileRenodxWiki({
+      rows,
+      existingWiki: [
+        { id: "gears-tactics", name: "Gears Tactics", slug: "gearstactics", arch: "X64" },
+      ],
+      overlay: {
+        "gears-tactics": {
+          slug: "gearstactics",
+          download_url: downloadUrl,
+          game_target_ids: ["gears-tactics"],
+        },
+      },
+      officialAssets: new Set(),
+    });
+
+    assert.equal(result.stats.unchanged, 1, inviteUrl);
+    assert.equal(result.overlay["gears-tactics"].download_url, downloadUrl, inviteUrl);
+    assert.equal(Object.hasOwn(result.overlay["gears-tactics"], "external"), false);
+  }
+});
+
+test("reconcileRenodxWiki replaces curated download_url when wiki lists Nexus alongside a Discord invite", () => {
+  const nexusUrl = "https://www.nexusmods.com/example/mods/42";
+  const rows = parseRenodxWikiRows(`
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| Nexus Game | Author | [Nexus](${nexusUrl}) &middot; [Discord](https://discord.com/invite/renodx) | :white_check_mark: |
+`);
+  const result = reconcileRenodxWiki({
+    rows,
+    existingWiki: [
+      { id: "nexus-game", name: "Nexus Game", slug: "nexus-game", arch: "X64" },
+    ],
+    overlay: {
+      "nexus-game": {
+        download_url: "https://example.github.io/renodx/renodx-nexus-game.addon64",
+        game_target_ids: ["nexus-game"],
+      },
+    },
+    officialAssets: new Set(),
+  });
+
+  assert.equal(result.stats.external, 1);
+  assert.deepEqual(result.overlay["nexus-game"], {
+    game_target_ids: ["nexus-game"],
+    external: {
+      url: nexusUrl,
+      label_key: "renodx.external.nexus",
+    },
+  });
+});
+
+test("reconcileRenodxWiki replaces stale download_url when wiki moves to a Discord channel link", () => {
+  const channelUrl = "https://discord.com/channels/123456789012345678/987654321098765432";
+  const rows = parseRenodxWikiRows(`
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| Channel Game | Author | [Discord](${channelUrl}) | :construction: |
+`);
+  const result = reconcileRenodxWiki({
+    rows,
+    existingWiki: [
+      { id: "channel-game", name: "Channel Game", slug: "channel-game", arch: "X64" },
+    ],
+    overlay: {
+      "channel-game": {
+        download_url: "https://example.github.io/renodx/renodx-channel-game.addon64",
+        game_target_ids: ["channel-game"],
+      },
+    },
+    officialAssets: new Set(),
+  });
+
+  assert.equal(result.stats.external, 1);
+  assert.deepEqual(result.overlay["channel-game"], {
+    game_target_ids: ["channel-game"],
+    external: {
+      url: channelUrl,
+      label_key: "renodx.external.discord",
+    },
+  });
+});
+
+test("reconcileRenodxWiki still prefers explicit active official URL over deprecated list", () => {
+  const activeUrl = "https://clshortfuse.github.io/renodx/renodx-active.addon64";
+  const rows = parseRenodxWikiRows(`
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| Active Game | Author | [Snapshot](${activeUrl}) | :white_check_mark: |
+`);
+  const result = reconcileRenodxWiki({
+    rows,
+    existingWiki: [],
+    overlay: {},
+    officialAssets: new Set(["renodx-active.addon64"]),
+    deprecatedOfficialAssets: new Set(["renodx-active.addon64"]),
+  });
+
+  assert.equal(result.stats.official, 1);
+  assert.equal(result.wikiGames[0].slug, "active");
 });

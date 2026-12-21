@@ -12,7 +12,11 @@ import { runCliMain } from "./lib/cli-main.mjs";
 import { fetchSnapshotAssetNames } from "./lib/github.mjs";
 import { writeFormattedJsonFile } from "./lib/json.mjs";
 import { jsonChanged, fetchWikiMarkdown, parseWikiSyncArgs } from "./lib/wiki-sync.mjs";
-import { parseRenodxWikiRows, reconcileRenodxWiki } from "./lib/renodx-wiki.mjs";
+import {
+  parseDeprecatedOfficialAssets,
+  parseRenodxWikiRows,
+  reconcileRenodxWiki,
+} from "./lib/renodx-wiki.mjs";
 
 const WIKI_URL = "https://raw.githubusercontent.com/wiki/clshortfuse/renodx/Mods.md";
 
@@ -64,13 +68,20 @@ async function main(args) {
     content_sha256: createHash("sha256").update(markdown, "utf8").digest("hex"),
   };
   const rows = parseRenodxWikiRows(markdown);
+  const deprecatedOfficialAssets = parseDeprecatedOfficialAssets(markdown);
   console.log("Fetching official snapshot assets...");
   const officialAssets = await fetchSnapshotAssets();
   if (officialAssets.size === 0) {
     throw new Error("RenoDX snapshot contains no assets; refusing an incomplete sync");
   }
 
-  const result = reconcileRenodxWiki({ rows, existingWiki, overlay, officialAssets });
+  const result = reconcileRenodxWiki({
+    rows,
+    existingWiki,
+    overlay,
+    officialAssets,
+    deprecatedOfficialAssets,
+  });
   for (const warning of result.warnings) console.warn(warning);
   const changed =
     jsonChanged(existingWiki, result.wikiGames) ||

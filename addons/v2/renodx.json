@@ -1975,6 +1975,14 @@
       ],
       "addon": {
         "slug": "doom-eternal"
+      },
+      "availability": {
+        "kind": "external",
+        "url": "https://discord.com/invite/renodx",
+        "message": {
+          "id": "renodx.external.discord",
+          "fallback_text": "Get the add-on from Discord, then install the downloaded file."
+        }
       }
     },
     {
@@ -4249,7 +4257,8 @@
         }
       ],
       "addon": {
-        "slug": "p5r"
+        "slug": "p5r",
+        "source": "https://danaforever.github.io/renodx/renodx-p5r.addon64"
       }
     },
     {

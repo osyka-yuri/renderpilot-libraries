@@ -10,7 +10,11 @@ export const ADDON_URL_RE =
   /(https:\/\/[^\s\)\"'>]+\/renodx-[a-zA-Z0-9_-]+\.addon(32|64))/i;
 export const NEXUS_URL_RE =
   /(https:\/\/www\.nexusmods\.com\/(?:[a-zA-Z0-9_-]+\/mods\/\d+|mods\/\d+(?:\?[^\s\)\"'>]+)?))/i;
-export const DISCORD_URL_RE = /(https:\/\/(?:ptb\.)?discord\.com\/channels\/\d+\/\d+)/i;
+export const DISCORD_URL_RE =
+  /(https:\/\/(?:(?:ptb\.)?discord\.com\/(?:channels\/\d+\/\d+|invite\/[a-zA-Z0-9-]+)|discord\.gg\/[a-zA-Z0-9-]+))/i;
+const DISCORD_INVITE_URL_RE =
+  /^https:\/\/(?:(?:ptb\.)?discord\.com\/invite\/|discord\.gg\/)/i;
+const ADDON_URL_GLOBAL_RE = new RegExp(ADDON_URL_RE.source, "gi");
 
 export function getModsTableHeaderColumns(headers) {
   const nameIndex = headers.findIndex((header) => header === "name");
@@ -273,11 +277,71 @@ function uniqueNonEmpty(values) {
   ];
 }
 
-function resolveOfficialAddon({ addonUrl, slug, arch, name, officialAssets }) {
+function addonAssetNameFromUrl(addonUrl) {
+  if (!addonUrl) return null;
+  try {
+    const pathname = new URL(addonUrl).pathname;
+    const filename = pathname.slice(pathname.lastIndexOf("/") + 1);
+    return filename ? filename.toLowerCase() : null;
+  } catch {
+    return null;
+  }
+}
+
+function collectOfficialAssetNames(value, targetSet) {
+  for (const match of String(value).matchAll(ADDON_URL_GLOBAL_RE)) {
+    const addonUrl = match[1];
+    if (!isOfficialAddonUrl(addonUrl)) continue;
+    const assetName = addonAssetNameFromUrl(addonUrl);
+    if (assetName) targetSet.add(assetName);
+  }
+}
+
+export function parseDeprecatedOfficialAssets(markdown) {
+  const deprecated = new Set();
+  const active = new Set();
+
+  for (const table of extractMarkdownTables(markdown)) {
+    const columnsMapping = getModsTableHeaderColumns(table.headers);
+    if (!columnsMapping || (!table.isDeprecated && table.isExcluded)) continue;
+    if (columnsMapping.linksIndex < 0) continue;
+
+    const targetSet = table.isDeprecated ? deprecated : active;
+    for (const rawCells of table.rows) {
+      for (const cells of splitConcatenatedModsRows(
+        rawCells,
+        table.headers.length,
+        columnsMapping,
+      )) {
+        collectOfficialAssetNames(
+          getCellValue(cells, columnsMapping.linksIndex),
+          targetSet,
+        );
+      }
+    }
+  }
+
+  for (const activeAsset of active) deprecated.delete(activeAsset);
+  return deprecated;
+}
+
+function resolveOfficialAddon({
+  addonUrl,
+  slug,
+  arch,
+  name,
+  officialAssets,
+  deprecatedOfficialAssets = new Set(),
+}) {
   if (GENERIC_ENGINE_SLUGS.has(slug)) {
     return { isOfficial: false, slug, arch };
   }
-  if (isOfficialAddonUrl(addonUrl) || officialAssets.has(addonAssetName(slug, arch))) {
+  if (isOfficialAddonUrl(addonUrl)) {
+    return { isOfficial: true, slug, arch };
+  }
+  const isUsableOfficialAsset = (assetName) =>
+    officialAssets.has(assetName) && !deprecatedOfficialAssets.has(assetName.toLowerCase());
+  if (isUsableOfficialAsset(addonAssetName(slug, arch))) {
     return { isOfficial: true, slug, arch };
   }
   if (addonUrl || officialAssets.size === 0) {
@@ -291,7 +355,7 @@ function resolveOfficialAddon({ addonUrl, slug, arch, name, officialAssets }) {
     slugify(name),
   ])) {
     for (const bits of bitsOrder) {
-      if (officialAssets.has(`renodx-${candidateSlug}.addon${bits}`)) {
+      if (isUsableOfficialAsset(`renodx-${candidateSlug}.addon${bits}`)) {
         return {
           isOfficial: true,
           slug: candidateSlug,
@@ -342,7 +406,11 @@ function applyOverlayAvailability({
 
   const externalUrl = nexusUrl ?? discordUrl;
   if (externalUrl) {
-    const entry = ensureOverlayEntry(overlay, id);
+    const existing = getOverlayEntry(overlay, id);
+    if (existing?.download_url && !nexusUrl && DISCORD_INVITE_URL_RE.test(externalUrl)) {
+      return "unchanged";
+    }
+    const entry = existing ?? ensureOverlayEntry(overlay, id);
     entry.external = {
       url: externalUrl,
       label_key: externalUrl === nexusUrl ? EXTERNAL_LABELS.nexus : EXTERNAL_LABELS.discord,
@@ -370,13 +438,25 @@ export function shouldReplaceExistingUeGeneric(existing, row) {
   return row.addonSlug === "ue-extended";
 }
 
-export function reconcileRenodxWiki({ rows, existingWiki, overlay, officialAssets }) {
+export function reconcileRenodxWiki({
+  rows,
+  existingWiki,
+  overlay,
+  officialAssets,
+  deprecatedOfficialAssets = new Set(),
+}) {
   if (!Array.isArray(rows) || !Array.isArray(existingWiki) || !isPlainObject(overlay)) {
     throw new Error(
       "RenoDX reconciliation expects rows, existingWiki, and overlay JSON values",
     );
   }
   if (!(officialAssets instanceof Set)) throw new Error("officialAssets must be a Set");
+  if (!(deprecatedOfficialAssets instanceof Set)) {
+    throw new Error("deprecatedOfficialAssets must be a Set");
+  }
+  const normalizedDeprecatedAssets = new Set(
+    [...deprecatedOfficialAssets].map((asset) => String(asset).toLowerCase()),
+  );
 
   const nextOverlay = structuredClone(overlay);
   const lookups = buildIdLookups(existingWiki);
@@ -452,6 +532,7 @@ export function reconcileRenodxWiki({ rows, existingWiki, overlay, officialAsset
       arch: row.arch,
       name: row.name,
       officialAssets,
+      deprecatedOfficialAssets: normalizedDeprecatedAssets,
     });
 
     const snapshotGame = {

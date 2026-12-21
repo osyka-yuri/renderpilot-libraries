@@ -909,7 +909,11 @@
     "game_target_ids": ["doom-3-dhewm3"]
   },
   "doom-eternal": {
-    "game_target_ids": ["doom-eternal"]
+    "game_target_ids": ["doom-eternal"],
+    "external": {
+      "url": "https://discord.com/invite/renodx",
+      "label_key": "renodx.external.discord"
+    }
   },
   "doom-the-dark-ages": {
     "game_target_ids": ["doom-the-dark-ages"]
@@ -2214,7 +2218,8 @@
     "game_target_ids": ["persona-4-golden"]
   },
   "persona-5-royal": {
-    "game_target_ids": ["persona-5-royal"]
+    "game_target_ids": ["persona-5-royal"],
+    "download_url": "https://danaforever.github.io/renodx/renodx-p5r.addon64"
   },
   "phasmophobia": {
     "game_target_ids": ["phasmophobia"]
