@@ -6,6 +6,12 @@
     "arch": "X64"
   },
   {
+    "id": "call-of-duty-modern-warfare-2-campaign-remastered",
+    "name": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+    "slug": "CODDX11",
+    "arch": "X64"
+  },
+  {
     "id": "call-of-duty-black-ops-4",
     "name": "Call of Duty®: Black Ops 4",
     "slug": "call-of-duty-black-ops-4",

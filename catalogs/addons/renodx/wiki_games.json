@@ -353,11 +353,27 @@
     "id": "bulletstorm-full-clip-edition"
   },
   {
+    "name": "Call of Duty®: Modern Warfare® Remastered (2017)",
+    "slug": "CODDX11",
+    "arch": "X64",
+    "status": "construction",
+    "id": "call-of-duty-modern-warfare-remastered-2017",
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
+    "source_key": "main:call-of-duty-modern-warfare-remastered-2017"
+  },
+  {
     "name": "Call of Duty®: World at War",
     "slug": "CODWAW",
     "arch": "X86",
     "status": "working",
     "id": "call-of-duty-world-at-war"
+  },
+  {
+    "name": "Call of Duty®: Modern Warfare® 2 Campaign Remastered",
+    "slug": "CODDX11",
+    "arch": "X64",
+    "status": "construction",
+    "id": "call-of-duty-modern-warfare-2-campaign-remastered"
   },
   {
     "name": "Call of Duty®: Black Ops",
@@ -392,6 +408,24 @@
     "id": "call-of-duty-ghosts",
     "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
     "source_key": "main:call-of-duty-ghosts"
+  },
+  {
+    "name": "Call of Duty®: Advanced Warfare",
+    "slug": "CODDX11",
+    "arch": "X64",
+    "status": "construction",
+    "id": "call-of-duty-advanced-warfare",
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
+    "source_key": "main:call-of-duty-advanced-warfare"
+  },
+  {
+    "name": "Call of Duty®: Infinite Warfare",
+    "slug": "CODDX11",
+    "arch": "X64",
+    "status": "construction",
+    "id": "call-of-duty-infinite-warfare",
+    "notes": "Avoiding multiplayer is strongly recommended in case of a potential ban!",
+    "source_key": "main:call-of-duty-infinite-warfare"
   },
   {
     "name": "Call of Duty®: WWII",
@@ -532,15 +566,6 @@
     "source_key": "main:days-gone"
   },
   {
-    "name": "Dead Island (& Riptide) Definitive Edition",
-    "slug": "deadislandde",
-    "arch": "X64",
-    "status": "construction",
-    "id": "dead-island-definitive-edition",
-    "notes": "Currently broken",
-    "source_key": "main:dead-island-riptide-definitive-edition"
-  },
-  {
     "name": "Dead Island 2",
     "slug": "deadisland2",
     "arch": "X64",
@@ -643,7 +668,16 @@
     "slug": "doom-eternal",
     "arch": "X64",
     "status": "construction",
-    "id": "doom-eternal"
+    "id": "doom-eternal",
+    "notes": "SDR accurate version",
+    "source_key": "main:doom-eternal"
+  },
+  {
+    "name": "DOOM Eternal (Alt)",
+    "slug": "doom-eternal-alt",
+    "arch": "X64",
+    "status": "construction",
+    "id": "doom-eternal-alt"
   },
   {
     "name": "DOOM: The Dark Ages",

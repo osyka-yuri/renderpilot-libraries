@@ -22,7 +22,7 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
     "Manifest should have at least one engine profile",
   );
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 1050);
+  assert.equal(manifest.games.length, 1051);
 
   const pragmata = manifest.games.find((title) => title.id === "pragmata");
   assert.ok(pragmata, "PRAGMATA must be present in RenoDX manifest");
@@ -253,9 +253,11 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
   const doomEternal = manifest.games.find((title) => title.id === "doom-eternal");
   assert.ok(doomEternal, "DOOM Eternal must be present");
   assert.equal(doomEternal.status, "construction");
-  assert.equal(doomEternal.availability?.kind, "external");
-  assert.equal(doomEternal.availability?.url, "https://discord.com/invite/renodx");
-  assert.equal(doomEternal.availability?.message?.id, "renodx.external.discord");
+  assert.equal(doomEternal.availability, undefined);
+  assert.equal(
+    doomEternal.addon?.source,
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+  );
 
   const persona5Royal = manifest.games.find((title) => title.id === "persona-5-royal");
   assert.ok(persona5Royal, "Persona 5 Royal must be present");

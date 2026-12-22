@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T00:00:00Z",
+  "generated_at": "2026-12-22T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -428,7 +428,7 @@
       ],
       "addon": {
         "slug": "AssassinsCreedRogue",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-AssassinsCreedRogue.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-AssassinsCreedRogue.addon64"
       }
     },
     {
@@ -1055,6 +1055,23 @@
       }
     },
     {
+      "id": "call-of-duty-modern-warfare-remastered-2017",
+      "name": "Call of Duty®: Modern Warfare® Remastered (2017)",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "393080",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "CODDX11",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
+      }
+    },
+    {
       "id": "call-of-duty-world-at-war",
       "name": "Call of Duty®: World at War",
       "architecture": "X86",
@@ -1068,7 +1085,7 @@
       ],
       "addon": {
         "slug": "CODWAW",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWAW.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODWAW.addon32"
       }
     },
     {
@@ -1085,7 +1102,7 @@
       ],
       "addon": {
         "slug": "CODBLOPS",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODBLOPS.addon32"
       }
     },
     {
@@ -1102,7 +1119,7 @@
       ],
       "addon": {
         "slug": "CODMW3",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODMW3.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODMW3.addon64"
       }
     },
     {
@@ -1119,7 +1136,7 @@
       ],
       "addon": {
         "slug": "CODBLOPS2",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS2.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODBLOPS2.addon32"
       }
     },
     {
@@ -1136,7 +1153,41 @@
       ],
       "addon": {
         "slug": "CODGHOSTS",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODGHOSTS.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODGHOSTS.addon64"
+      }
+    },
+    {
+      "id": "call-of-duty-advanced-warfare",
+      "name": "Call of Duty®: Advanced Warfare",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "209650",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "CODDX11",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
+      }
+    },
+    {
+      "id": "call-of-duty-infinite-warfare",
+      "name": "Call of Duty®: Infinite Warfare",
+      "architecture": "X64",
+      "status": "construction",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "292730",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "CODDX11",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
       }
     },
     {
@@ -1153,7 +1204,7 @@
       ],
       "addon": {
         "slug": "CODWW2",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWW2.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODWW2.addon64"
       }
     },
     {
@@ -1170,7 +1221,7 @@
       ],
       "addon": {
         "slug": "CODColdWar",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODColdWar.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODColdWar.addon64"
       }
     },
     {
@@ -1502,50 +1553,6 @@
       }
     },
     {
-      "id": "dead-island-definitive-edition",
-      "name": "Dead Island (& Riptide) Definitive Edition",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "383150",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "DeadIslandGame.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "deadislandde",
-        "source": "https://notvoosh.github.io/renodx/renodx-deadislandde.addon64"
-      }
-    },
-    {
-      "id": "dead-island-riptide-definitive-edition",
-      "name": "Dead Island (& Riptide) Definitive Edition",
-      "architecture": "X64",
-      "status": "construction",
-      "match": [
-        {
-          "kind": "steam_appid",
-          "value": "383180",
-          "tier": 100
-        },
-        {
-          "kind": "exe_name",
-          "value": "DeadIslandRiptideGame.exe",
-          "tier": 70
-        }
-      ],
-      "addon": {
-        "slug": "deadislandde",
-        "source": "https://notvoosh.github.io/renodx/renodx-deadislandde.addon64"
-      }
-    },
-    {
       "id": "dead-island-2",
       "name": "Dead Island 2",
       "architecture": "X64",
@@ -1820,7 +1827,7 @@
       ],
       "addon": {
         "slug": "doom3",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-doom3.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom3.addon32"
       }
     },
     {
@@ -1860,15 +1867,8 @@
         }
       ],
       "addon": {
-        "slug": "doom-eternal"
-      },
-      "availability": {
-        "kind": "external",
-        "url": "https://discord.com/invite/renodx",
-        "message": {
-          "id": "renodx.external.discord",
-          "fallback_text": "Get the add-on from Discord, then install the downloaded file."
-        }
+        "slug": "doom-eternal",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64"
       }
     },
     {
@@ -2466,7 +2466,7 @@
       ],
       "addon": {
         "slug": "gears5",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gears5.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-gears5.addon64"
       }
     },
     {
@@ -4252,7 +4252,7 @@
       ],
       "addon": {
         "slug": "residentevil6",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-residentevil6.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-residentevil6.addon32"
       }
     },
     {
@@ -5289,7 +5289,7 @@
       ],
       "addon": {
         "slug": "skyrimse",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-skyrimse.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-skyrimse.addon64"
       }
     },
     {

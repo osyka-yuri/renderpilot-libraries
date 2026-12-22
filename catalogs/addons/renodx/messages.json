@@ -258,6 +258,22 @@
       }
     },
     {
+      "id": "renodx.main.call.of.duty.advanced.warfare.1",
+      "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "Vermeide den Mehrspielermodus bei Verwendung dieser Mod aufgrund eines möglichen Kontobanns.",
+        "es": "Evita el modo multijugador mientras usas este mod debido al posible riesgo de bloqueo de cuenta.",
+        "fr": "Évitez le mode multijoueur lorsque vous utilisez ce mod en raison d'un risque de bannissement de compte.",
+        "ja": "アカウント停止（BAN）の可能性があるため、この Mod の使用中はマルチプレイヤーの利用を避けてください。",
+        "pt-BR": "Evite o modo multijogador ao usar este mod devido ao risco de banimento da conta.",
+        "ru": "Во время использования этого мода избегайте сетевого режима из-за риска блокировки аккаунта.",
+        "zh-Hans": "由于存在账号被封禁的风险，使用此 Mod 时请避免进入多人模式。",
+        "zh-Hant": "由於存在帳號遭封鎖的風險，使用此 Mod 時請避免遊玩多人模式。"
+      }
+    },
+    {
       "id": "renodx.main.call.of.duty.black.ops.cold.war.1",
       "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban.",
       "kind": "warning",
@@ -291,6 +307,38 @@
     },
     {
       "id": "renodx.main.call.of.duty.ghosts.1",
+      "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "Vermeide den Mehrspielermodus bei Verwendung dieser Mod aufgrund eines möglichen Kontobanns.",
+        "es": "Evita el modo multijugador mientras usas este mod debido al posible riesgo de bloqueo de cuenta.",
+        "fr": "Évitez le mode multijoueur lorsque vous utilisez ce mod en raison d'un risque de bannissement de compte.",
+        "ja": "アカウント停止（BAN）の可能性があるため、この Mod の使用中はマルチプレイヤーの利用を避けてください。",
+        "pt-BR": "Evite o modo multijogador ao usar este mod devido ao risco de banimento da conta.",
+        "ru": "Во время использования этого мода избегайте сетевого режима из-за риска блокировки аккаунта.",
+        "zh-Hans": "由于存在账号被封禁的风险，使用此 Mod 时请避免进入多人模式。",
+        "zh-Hant": "由於存在帳號遭封鎖的風險，使用此 Mod 時請避免遊玩多人模式。"
+      }
+    },
+    {
+      "id": "renodx.main.call.of.duty.infinite.warfare.1",
+      "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "Vermeide den Mehrspielermodus bei Verwendung dieser Mod aufgrund eines möglichen Kontobanns.",
+        "es": "Evita el modo multijugador mientras usas este mod debido al posible riesgo de bloqueo de cuenta.",
+        "fr": "Évitez le mode multijoueur lorsque vous utilisez ce mod en raison d'un risque de bannissement de compte.",
+        "ja": "アカウント停止（BAN）の可能性があるため、この Mod の使用中はマルチプレイヤーの利用を避けてください。",
+        "pt-BR": "Evite o modo multijogador ao usar este mod devido ao risco de banimento da conta.",
+        "ru": "Во время использования этого мода избегайте сетевого режима из-за риска блокировки аккаунта.",
+        "zh-Hans": "由于存在账号被封禁的风险，使用此 Mod 时请避免进入多人模式。",
+        "zh-Hant": "由於存在帳號遭封鎖的風險，使用此 Mod 時請避免遊玩多人模式。"
+      }
+    },
+    {
+      "id": "renodx.main.call.of.duty.modern.warfare.remastered.2017.1",
       "fallback_text": "Avoid multiplayer while using this mod due to a potential account ban.",
       "kind": "warning",
       "context": "guidance.warning",
@@ -386,19 +434,19 @@
       }
     },
     {
-      "id": "renodx.main.dead.island.riptide.definitive.edition.1",
-      "fallback_text": "The current dedicated mod build is broken.",
-      "kind": "warning",
-      "context": "guidance.warning",
+      "id": "renodx.main.doom.eternal.1",
+      "fallback_text": "This build focuses on an SDR-accurate presentation.",
+      "kind": "compatibility",
+      "context": "guidance.compatibility",
       "translations": {
-        "de": "Der aktuelle spielspezifische Mod-Build ist fehlerhaft.",
-        "es": "La versión dedicada actual del mod no funciona correctamente.",
-        "fr": "La version dédiée actuelle du mod est défectueuse.",
-        "ja": "現在の専用 Mod ビルドは正常に機能していません。",
-        "pt-BR": "A versão dedicada atual do mod não está funcionando.",
-        "ru": "Текущая специализированная сборка мода не работает.",
-        "zh-Hans": "当前专用的 Mod 版本存在故障。",
-        "zh-Hant": "目前專用的 Mod 版本無法正常運作。"
+        "de": "Dieser Build legt den Schwerpunkt auf eine SDR-getreue Darstellung.",
+        "es": "Esta versión se centra en una presentación fiel al SDR.",
+        "fr": "Cette version privilégie un rendu fidèle au SDR.",
+        "ja": "このビルドは SDR に忠実な表現を重視しています。",
+        "pt-BR": "Esta versão prioriza uma apresentação fiel ao SDR.",
+        "ru": "Эта сборка ориентирована на точную передачу оригинального SDR-изображения.",
+        "zh-Hans": "此版本注重还原准确的原版 SDR 画面表现。",
+        "zh-Hant": "此版本著重還原準確的原版 SDR 畫面表現。"
       }
     },
     {
@@ -703,38 +751,6 @@
         "ru": "Проблемы с тонмаппингом сохраняются; тестирование было ограниченным.",
         "zh-Hans": "色调映射问题依然存在；测试较为有限。",
         "zh-Hant": "色調映射問題依然存在；測試相當有限。"
-      }
-    },
-    {
-      "id": "renodx.ue_extended.hdr_engine_ini",
-      "fallback_text": "For the UE5 HDR path, add these settings to Engine.ini.",
-      "kind": "engine_ini",
-      "context": "guidance.engine_ini",
-      "translations": {
-        "de": "Füge diese Einstellungen für den UE5-HDR-Pfad zu Engine.ini hinzu.",
-        "es": "Para la ruta HDR de UE5, añade estos ajustes a Engine.ini.",
-        "fr": "Pour le chemin HDR UE5, ajoutez ces paramètres à Engine.ini.",
-        "ja": "UE5 の HDR パスを利用するには、これらの設定を Engine.ini に追加してください。",
-        "pt-BR": "Para o caminho HDR da UE5, adicione estas configurações ao Engine.ini.",
-        "ru": "Для HDR-пути UE5 добавьте эти настройки в Engine.ini.",
-        "zh-Hans": "如需使用 UE5 HDR 路径，请将这些设置添加到 Engine.ini。",
-        "zh-Hant": "如需使用 UE5 HDR 路徑，請將這些設定加入 Engine.ini。"
-      }
-    },
-    {
-      "id": "renodx.ue_extended.lut_update",
-      "fallback_text": "For UE5.3 and newer, add this setting to enable real-time sliders.",
-      "kind": "engine_ini",
-      "context": "guidance.engine_ini",
-      "translations": {
-        "de": "Füge ab UE5.3 diese Einstellung hinzu, um Schieberegler in Echtzeit zu aktivieren.",
-        "es": "Para UE5.3 y versiones posteriores, añade este ajuste para activar los controles deslizantes en tiempo real.",
-        "fr": "Pour UE5.3 et versions ultérieures, ajoutez ce paramètre pour activer les curseurs en temps réel.",
-        "ja": "UE5.3 以降では、スライダーのリアルタイム反映を有効にするためにこの設定を追加してください。",
-        "pt-BR": "Para a UE5.3 e mais recentes, adicione esta configuração para ativar controles deslizantes em tempo real.",
-        "ru": "Для UE5.3 и новее добавьте этот параметр, чтобы включить регулировку ползунков в реальном времени.",
-        "zh-Hans": "对于 UE5.3 及更高版本，请添加此设置以启用滑块实时调节。",
-        "zh-Hant": "針對 UE5.3 及更新版本，請加入此設定以啟用滑桿即時調節。"
       }
     },
     {
@@ -2143,6 +2159,38 @@
         "ru": "Если HDR обрезается при высоком масштабировании DPI, временно установите масштаб Windows на 100%, запустите игру один раз, затем верните прежний масштаб.",
         "zh-Hans": "若在高 DPI 缩放下 HDR 受限，请暂时将 Windows 缩放设为 100%，启动一次游戏后再恢复首选缩放。",
         "zh-Hant": "若在高 DPI 縮放下 HDR 受限，請暫時將 Windows 縮放設為 100%，啟動一次遊戲後再恢復偏好縮放。"
+      }
+    },
+    {
+      "id": "renodx.ue_extended.hdr_engine_ini",
+      "fallback_text": "For the UE5 HDR path, add these settings to Engine.ini.",
+      "kind": "engine_ini",
+      "context": "guidance.engine_ini",
+      "translations": {
+        "de": "Füge diese Einstellungen für den UE5-HDR-Pfad zu Engine.ini hinzu.",
+        "es": "Para la ruta HDR de UE5, añade estos ajustes a Engine.ini.",
+        "fr": "Pour le chemin HDR UE5, ajoutez ces paramètres à Engine.ini.",
+        "ja": "UE5 の HDR パスを利用するには、これらの設定を Engine.ini に追加してください。",
+        "pt-BR": "Para o caminho HDR da UE5, adicione estas configurações ao Engine.ini.",
+        "ru": "Для HDR-пути UE5 добавьте эти настройки в Engine.ini.",
+        "zh-Hans": "如需使用 UE5 HDR 路径，请将这些设置添加到 Engine.ini。",
+        "zh-Hant": "如需使用 UE5 HDR 路徑，請將這些設定加入 Engine.ini。"
+      }
+    },
+    {
+      "id": "renodx.ue_extended.lut_update",
+      "fallback_text": "For UE5.3 and newer, add this setting to enable real-time sliders.",
+      "kind": "engine_ini",
+      "context": "guidance.engine_ini",
+      "translations": {
+        "de": "Füge ab UE5.3 diese Einstellung hinzu, um Schieberegler in Echtzeit zu aktivieren.",
+        "es": "Para UE5.3 y versiones posteriores, añade este ajuste para activar los controles deslizantes en tiempo real.",
+        "fr": "Pour UE5.3 et versions ultérieures, ajoutez ce paramètre pour activer les curseurs en temps réel.",
+        "ja": "UE5.3 以降では、スライダーのリアルタイム反映を有効にするためにこの設定を追加してください。",
+        "pt-BR": "Para a UE5.3 e mais recentes, adicione esta configuração para ativar controles deslizantes em tempo real.",
+        "ru": "Для UE5.3 и новее добавьте этот параметр, чтобы включить регулировку ползунков в реальном времени.",
+        "zh-Hans": "对于 UE5.3 及更高版本，请添加此设置以启用滑块实时调节。",
+        "zh-Hant": "針對 UE5.3 及更新版本，請加入此設定以啟用滑桿即時調節。"
       }
     },
     {

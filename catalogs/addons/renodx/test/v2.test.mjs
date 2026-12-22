@@ -293,7 +293,7 @@ test("structured guidance rejects presentation-code drift", () => {
 test("the checked-in ledger covers every active note and excludes unrelated sections", () => {
   const result = verifyCurationLedger(messages, wikiSource);
   assert.equal(result.entries.length, messages.length);
-  assert.equal(messages.length, 595);
+  assert.equal(messages.length, 598);
   assert.deepEqual(result.source.ignored_sections, ["Deprecated", "Related Mods"]);
   assert.equal(
     result.entries.filter((entry) => entry.disposition === "pending").length,
@@ -910,13 +910,19 @@ test("review ledger leaves only genuinely incomplete or unverified notes pending
   );
 });
 
-test("committed RenoDX v2 manifest keeps DOOM Eternal external and Persona 5 Royal on fork URL", () => {
+test("committed RenoDX v2 manifest keeps DOOM Eternal on legoliamneeson snapshot and Persona 5 Royal on fork URL", () => {
   const doomEternal = manifest.games.find(({ id }) => id === "doom-eternal");
   assert.ok(doomEternal);
   assert.equal(doomEternal.status, "construction");
-  assert.equal(doomEternal.availability?.kind, "external");
-  assert.equal(doomEternal.availability?.url, "https://discord.com/invite/renodx");
-  assert.equal(doomEternal.availability?.message?.id, "renodx.external.discord");
+  assert.equal(doomEternal.availability, undefined);
+  assert.equal(
+    doomEternal.addon?.source,
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+  );
+  assert.deepEqual(
+    doomEternal.guidance?.map(({ id }) => id),
+    ["renodx.main.doom.eternal.1"],
+  );
 
   const persona5Royal = manifest.games.find(({ id }) => id === "persona-5-royal");
   assert.ok(persona5Royal);

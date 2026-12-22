@@ -40,6 +40,14 @@
     "note": "Check the mod's thread Notes."
   },
   {
+    "source_key": "main:call-of-duty-modern-warfare-remastered-2017",
+    "game_id": "call-of-duty-modern-warfare-remastered-2017",
+    "title": "Call of Duty®: Modern Warfare® Remastered (2017)",
+    "section": "main",
+    "profile_source": "CODDX11",
+    "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
+  },
+  {
     "source_key": "main:call-of-duty-modern-warfare-3-2011",
     "game_id": "call-of-duty-modern-warfare-3-2011",
     "title": "Call of Duty®: Modern Warfare® 3 (2011)",
@@ -61,6 +69,22 @@
     "title": "Call of Duty®: Ghosts",
     "section": "main",
     "profile_source": "CODGHOSTS",
+    "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
+  },
+  {
+    "source_key": "main:call-of-duty-advanced-warfare",
+    "game_id": "call-of-duty-advanced-warfare",
+    "title": "Call of Duty®: Advanced Warfare",
+    "section": "main",
+    "profile_source": "CODDX11",
+    "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
+  },
+  {
+    "source_key": "main:call-of-duty-infinite-warfare",
+    "game_id": "call-of-duty-infinite-warfare",
+    "title": "Call of Duty®: Infinite Warfare",
+    "section": "main",
+    "profile_source": "CODDX11",
     "note": "Avoiding multiplayer is strongly recommended in case of a potential ban!"
   },
   {
@@ -112,12 +136,12 @@
     "note": "Functional, better than native, but could use some improvement."
   },
   {
-    "source_key": "main:dead-island-riptide-definitive-edition",
-    "game_id": "dead-island-definitive-edition",
-    "title": "Dead Island (& Riptide) Definitive Edition",
+    "source_key": "main:doom-eternal",
+    "game_id": "doom-eternal",
+    "title": "DOOM Eternal",
     "section": "main",
-    "profile_source": "deadislandde",
-    "note": "Currently broken"
+    "profile_source": "doom-eternal",
+    "note": "SDR accurate version"
   },
   {
     "source_key": "main:dragon-s-dogma-2",

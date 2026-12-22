@@ -3674,6 +3674,20 @@
       ]
     },
     {
+      "id": "call-of-duty-advanced-warfare",
+      "rules": [
+        {
+          "id": "steam-209650",
+          "kind": "steam_appid",
+          "value": "209650",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=209650&cc=us&l=english"
+          }
+        }
+      ]
+    },
+    {
       "id": "call-of-duty-black-ops",
       "rules": [
         {
@@ -3730,6 +3744,20 @@
       ]
     },
     {
+      "id": "call-of-duty-infinite-warfare",
+      "rules": [
+        {
+          "id": "steam-292730",
+          "kind": "steam_appid",
+          "value": "292730",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=292730&cc=us&l=english"
+          }
+        }
+      ]
+    },
+    {
       "id": "call-of-duty-modern-warfare-3-2011",
       "rules": [
         {
@@ -3739,6 +3767,20 @@
           "provenance": {
             "source": "steam-store-search",
             "locator": "pending:renodx:call-of-duty-modern-warfare-3-2011"
+          }
+        }
+      ]
+    },
+    {
+      "id": "call-of-duty-modern-warfare-remastered-2017",
+      "rules": [
+        {
+          "id": "steam-393080",
+          "kind": "steam_appid",
+          "value": "393080",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=393080&cc=us&l=english"
           }
         }
       ]

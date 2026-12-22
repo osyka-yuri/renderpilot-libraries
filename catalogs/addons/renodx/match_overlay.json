@@ -184,14 +184,14 @@
     "game_target_ids": ["assassin-s-creed-iii-remastered"]
   },
   "assassin-s-creed-liberation-remastered": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-AssassinsCreedLiberation.addon64"
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-AssassinsCreedLiberation.addon64"
   },
   "assassin-s-creed-revelations": {
     "download_url": "https://github.com/hartapfel/renodx/releases/download/asscreedeziotrilogy-snapshot/renodx-asscreedeziotrilogy.addon32",
     "game_target_ids": ["assassins-creed-revelations"]
   },
   "assassin-s-creed-rogue": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-AssassinsCreedRogue.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-AssassinsCreedRogue.addon64",
     "game_target_ids": ["assassin-s-creed-rogue"]
   },
   "assassin-s-creed-syndicate": {
@@ -530,7 +530,7 @@
     "game_target_ids": ["cakey-s-twisted-bakery"]
   },
   "call-of-duty-black-ops": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODBLOPS.addon32",
     "game_target_ids": ["call-of-duty-black-ops"]
   },
   "call-of-duty-black-ops-4": {
@@ -540,27 +540,27 @@
     }
   },
   "call-of-duty-black-ops-cold-war": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODColdWar.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODColdWar.addon64",
     "game_target_ids": ["call-of-duty-black-ops-cold-war"]
   },
   "call-of-duty-black-ops-ii": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODBLOPS2.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODBLOPS2.addon32",
     "game_target_ids": ["call-of-duty-black-ops-ii"]
   },
   "call-of-duty-ghosts": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODGHOSTS.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODGHOSTS.addon64",
     "game_target_ids": ["call-of-duty-ghosts"]
   },
   "call-of-duty-modern-warfare-3-2011": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODMW3.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODMW3.addon64",
     "game_target_ids": ["call-of-duty-modern-warfare-3-2011"]
   },
   "call-of-duty-world-at-war": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWAW.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODWAW.addon32",
     "game_target_ids": ["call-of-duty-world-at-war"]
   },
   "call-of-duty-wwii": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-CODWW2.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODWW2.addon64",
     "game_target_ids": ["call-of-duty-wwii"]
   },
   "call-of-juarez": {
@@ -772,13 +772,6 @@
   "dead-island-2": {
     "game_target_ids": ["dead-island-2"]
   },
-  "dead-island-definitive-edition": {
-    "download_url": "https://notvoosh.github.io/renodx/renodx-deadislandde.addon64",
-    "game_target_ids": [
-      "dead-island-definitive-edition",
-      "dead-island-riptide-definitive-edition"
-    ]
-  },
   "dead-letter-dept": {
     "game_target_ids": ["dead-letter-dept"]
   },
@@ -905,15 +898,12 @@
     }
   },
   "doom-3-dhewm3": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-doom3.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom3.addon32",
     "game_target_ids": ["doom-3-dhewm3"]
   },
   "doom-eternal": {
     "game_target_ids": ["doom-eternal"],
-    "external": {
-      "url": "https://discord.com/invite/renodx",
-      "label_key": "renodx.external.discord"
-    }
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64"
   },
   "doom-the-dark-ages": {
     "game_target_ids": ["doom-the-dark-ages"]
@@ -1257,7 +1247,7 @@
     "game_target_ids": ["gatekeeper"]
   },
   "gears-5": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gears5.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-gears5.addon64",
     "game_target_ids": ["gears-5"]
   },
   "gears-of-war-4": {
@@ -1270,7 +1260,7 @@
     "game_target_ids": ["gears-of-war-e-day"]
   },
   "gears-of-war-redux": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-gearsofwarredux.addon64"
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-gearsofwarredux.addon64"
   },
   "gears-of-war-reloaded": {
     "slug": "gearsreloaded",
@@ -2393,7 +2383,7 @@
     "game_target_ids": ["resident-evil-4-remake"]
   },
   "resident-evil-6": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-residentevil6.addon32",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-residentevil6.addon32",
     "game_target_ids": ["resident-evil-6"]
   },
   "resident-evil-7": {
@@ -2939,7 +2929,7 @@
     "game_target_ids": ["the-elder-scrolls-iv-oblivion-remastered"]
   },
   "the-elder-scrolls-v-skyrim-special-edition": {
-    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261214/renodx-skyrimse.addon64",
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-skyrimse.addon64",
     "game_target_ids": ["the-elder-scrolls-v-skyrim-special-edition"]
   },
   "the-enjenir": {
@@ -3483,5 +3473,27 @@
   "zenless-zone-zero": {
     "download_url": "https://github.com/skyline330/renodx/releases/download/snapshot/renodx-zenless-zone-zero.addon64",
     "game_target_ids": ["zenless-zone-zero"]
+  },
+  "call-of-duty-modern-warfare-remastered-2017": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64",
+    "game_target_ids": ["call-of-duty-modern-warfare-remastered-2017"]
+  },
+  "call-of-duty-modern-warfare-2-campaign-remastered": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
+  },
+  "call-of-duty-advanced-warfare": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64",
+    "game_target_ids": ["call-of-duty-advanced-warfare"]
+  },
+  "call-of-duty-infinite-warfare": {
+    "download_url": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64",
+    "game_target_ids": ["call-of-duty-infinite-warfare"]
+  },
+  "doom-eternal-alt": {
+    "external": {
+      "url": "https://discord.com/invite/renodx",
+      "label_key": "renodx.external.discord"
+    },
+    "ignore": true
   }
 }

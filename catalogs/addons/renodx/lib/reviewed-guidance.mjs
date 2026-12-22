@@ -180,8 +180,11 @@ assign(keyList("main", "crimson-desert-enhanced"), [
 assign(keyList("main", "days-gone"), [
   info("This dedicated build is functional, but its HDR result may still need refinement."),
 ]);
-assign(keyList("main", "dead-island-riptide-definitive-edition steelrising"), [
+assign(keyList("main", "steelrising"), [
   warn("The current dedicated mod build is broken."),
+]);
+assign(keyList("main", "doom-eternal"), [
+  info("This build focuses on an SDR-accurate presentation."),
 ]);
 assign(keyList("main", "dragon-s-dogma-2"), [
   warn(
@@ -2594,7 +2597,7 @@ pending(
 assign(
   keyList(
     "main",
-    "call-of-duty-black-ops-ii call-of-duty-ghosts call-of-duty-black-ops-cold-war call-of-duty-wwii",
+    "call-of-duty-advanced-warfare call-of-duty-black-ops-cold-war call-of-duty-black-ops-ii call-of-duty-ghosts call-of-duty-infinite-warfare call-of-duty-modern-warfare-remastered-2017 call-of-duty-wwii",
   ),
   [warn("Avoid multiplayer while using this mod due to a potential account ban.")],
 );

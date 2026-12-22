@@ -2,9 +2,9 @@
   "policy_version": "renodx-guidance-v2-2026-09-14",
   "source": {
     "wiki": "https://raw.githubusercontent.com/wiki/clshortfuse/renodx/Mods.md",
-    "wiki_content_sha256": "59def05f113818055f98f49172661b2c922c58593467a9a8c39c413f88b1ce45",
+    "wiki_content_sha256": "72716483e2fab02158f54c6f8aebe11b24f5d0a96260767623abbbd905d4f37c",
     "ignored_sections": ["Deprecated", "Related Mods"],
-    "active_message_fingerprint": "a6adf310a0887bba7d29eda5eb329f9e998701e251ed0db990ef4be6c98de816",
+    "active_message_fingerprint": "dc29523e81808a3ef09a4daf8cc65b75ab0446c452359499f1cda36afe2a62d2",
     "page_reviews": [
       {
         "id": "installation.reshade-addon",
@@ -129,6 +129,16 @@
       "reason": "The upstream note only redirects to another page and contains no actionable instruction."
     },
     {
+      "source_key": "main:call-of-duty-advanced-warfare",
+      "game_id": "call-of-duty-advanced-warfare",
+      "title": "Call of Duty®: Advanced Warfare",
+      "section": "main",
+      "profile_source": "CODDX11",
+      "note_sha256": "3419cd12592331272f47f55a7491658e412bf0c2c4899b45adb129d2355b2084",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "main:call-of-duty-black-ops-cold-war",
       "game_id": "call-of-duty-black-ops-cold-war",
       "title": "Call of Duty®: Black Ops Cold War",
@@ -159,6 +169,16 @@
       "reason": null
     },
     {
+      "source_key": "main:call-of-duty-infinite-warfare",
+      "game_id": "call-of-duty-infinite-warfare",
+      "title": "Call of Duty®: Infinite Warfare",
+      "section": "main",
+      "profile_source": "CODDX11",
+      "note_sha256": "3419cd12592331272f47f55a7491658e412bf0c2c4899b45adb129d2355b2084",
+      "disposition": "curated_manual",
+      "reason": null
+    },
+    {
       "source_key": "main:call-of-duty-modern-warfare-3-2011",
       "game_id": "call-of-duty-modern-warfare-3-2011",
       "title": "Call of Duty®: Modern Warfare® 3 (2011)",
@@ -167,6 +187,16 @@
       "note_sha256": "d22e52fe2ac01e3f014c4a00c45945e8ecabffffa90703d2ce164d2a43eca87a",
       "disposition": "pending",
       "reason": "Upstream third-party instructions and multiplayer advisories pending manual review."
+    },
+    {
+      "source_key": "main:call-of-duty-modern-warfare-remastered-2017",
+      "game_id": "call-of-duty-modern-warfare-remastered-2017",
+      "title": "Call of Duty®: Modern Warfare® Remastered (2017)",
+      "section": "main",
+      "profile_source": "CODDX11",
+      "note_sha256": "3419cd12592331272f47f55a7491658e412bf0c2c4899b45adb129d2355b2084",
+      "disposition": "curated_manual",
+      "reason": null
     },
     {
       "source_key": "main:call-of-duty-wwii",
@@ -239,12 +269,12 @@
       "reason": null
     },
     {
-      "source_key": "main:dead-island-riptide-definitive-edition",
-      "game_id": "dead-island-definitive-edition",
-      "title": "Dead Island (& Riptide) Definitive Edition",
+      "source_key": "main:doom-eternal",
+      "game_id": "doom-eternal",
+      "title": "DOOM Eternal",
       "section": "main",
-      "profile_source": "deadislandde",
-      "note_sha256": "cad8fa85e01868436dd07a0ba2d9c01665fd9a92e3ab51c2f5a3f14788b0f11a",
+      "profile_source": "doom-eternal",
+      "note_sha256": "46f143f646582d9682de78cf93b867721bc60904ec6496e7ea5435e4d2a1206b",
       "disposition": "curated_manual",
       "reason": null
     },
