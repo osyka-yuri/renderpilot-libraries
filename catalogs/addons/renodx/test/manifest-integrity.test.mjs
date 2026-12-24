@@ -22,7 +22,7 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
     "Manifest should have at least one engine profile",
   );
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 1051);
+  assert.equal(manifest.games.length, 1052);
 
   const pragmata = manifest.games.find((title) => title.id === "pragmata");
   assert.ok(pragmata, "PRAGMATA must be present in RenoDX manifest");
@@ -256,7 +256,41 @@ test("manifest integrity - committed RenoDX v1 document is well-formed and inter
   assert.equal(doomEternal.availability, undefined);
   assert.equal(
     doomEternal.addon?.source,
-    "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom-eternal.addon64",
+  );
+
+  const cod2 = manifest.games.find((title) => title.id === "call-of-duty-2");
+  assert.ok(cod2, "Call of Duty 2 must be present");
+  assert.equal(cod2.architecture, "X86");
+  assert.deepEqual(cod2.match, [{ kind: "steam_appid", value: "2630", tier: 100 }]);
+  assert.equal(
+    cod2.addon?.source,
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-COD2.addon32",
+  );
+
+  for (const [id, arch, asset] of [
+    ["call-of-duty-world-at-war", "X86", "renodx-CODWAW.addon32"],
+    ["call-of-duty-black-ops", "X86", "renodx-CODBLOPS.addon32"],
+    ["call-of-duty-black-ops-ii", "X86", "renodx-CODBLOPS2.addon32"],
+    ["call-of-duty-modern-warfare-3-2011", "X64", "renodx-CODMW3.addon64"],
+    ["call-of-duty-ghosts", "X64", "renodx-CODGHOSTS.addon64"],
+  ]) {
+    const cod = manifest.games.find((title) => title.id === id);
+    assert.ok(cod, `${id} must be present`);
+    assert.equal(cod.architecture, arch, `${id} architecture must stay ${arch}`);
+    assert.equal(
+      cod.addon?.source,
+      `https://github.com/legoliamneeson/renodx/releases/download/snapshot/${asset}`,
+      `${id} must not be overwritten by the broken CODDX11 wiki URL`,
+    );
+  }
+
+  const doom3 = manifest.games.find((title) => title.id === "doom-3-dhewm3");
+  assert.ok(doom3, "DOOM 3 (Dhewm3) must be present");
+  assert.equal(doom3.architecture, "X86");
+  assert.equal(
+    doom3.addon?.source,
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom3.addon32",
   );
 
   const persona5Royal = manifest.games.find((title) => title.id === "persona-5-royal");

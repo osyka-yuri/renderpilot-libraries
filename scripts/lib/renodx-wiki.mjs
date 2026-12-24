@@ -241,6 +241,62 @@ function getOverlayEntry(overlay, id) {
 
 export const GENERIC_ENGINE_SLUGS = new Set(["unityengine", "unrealengine", "ue-extended"]);
 
+// Temporary self-expiring corrections for upstream Mods.md copy-paste errors.
+// Each override applies only while row.addonUrl exactly matches brokenUrl, so
+// it stops taking effect automatically once upstream fixes the wiki link.
+const BROKEN_COD_DX11_URL =
+  "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64";
+const UPSTREAM_ADDON_URL_OVERRIDES = Object.freeze({
+  "main:call-of-duty-world-at-war": Object.freeze({
+    brokenUrl: BROKEN_COD_DX11_URL,
+    url: "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODWAW.addon32",
+    slug: "CODWAW",
+    arch: "X86",
+  }),
+  "main:call-of-duty-black-ops": Object.freeze({
+    brokenUrl: BROKEN_COD_DX11_URL,
+    url: "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODBLOPS.addon32",
+    slug: "CODBLOPS",
+    arch: "X86",
+  }),
+  "main:call-of-duty-modern-warfare-3-2011": Object.freeze({
+    brokenUrl: BROKEN_COD_DX11_URL,
+    url: "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODMW3.addon64",
+    slug: "CODMW3",
+    arch: "X64",
+  }),
+  "main:call-of-duty-black-ops-ii": Object.freeze({
+    brokenUrl: BROKEN_COD_DX11_URL,
+    url: "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODBLOPS2.addon32",
+    slug: "CODBLOPS2",
+    arch: "X86",
+  }),
+  "main:call-of-duty-ghosts": Object.freeze({
+    brokenUrl: BROKEN_COD_DX11_URL,
+    url: "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODGHOSTS.addon64",
+    slug: "CODGHOSTS",
+    arch: "X64",
+  }),
+  "main:doom-3-dhewm3": Object.freeze({
+    brokenUrl:
+      "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom3.addon32",
+    url: "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom3.addon32",
+    slug: "doom3",
+    arch: "X86",
+  }),
+});
+
+export function applyUpstreamRowOverride(row) {
+  const override = UPSTREAM_ADDON_URL_OVERRIDES[row?.sourceKey];
+  if (!override || row.addonUrl !== override.brokenUrl) return row;
+  return {
+    ...row,
+    addonUrl: override.url,
+    addonSlug: override.slug,
+    arch: override.arch,
+  };
+}
+
 function preferredSlugForGame({ id, row, overlayEntry, oldGame }) {
   let fallbackOldSlug = oldGame?.slug;
   if (GENERIC_ENGINE_SLUGS.has(fallbackOldSlug) && row.addonSlug !== fallbackOldSlug) {
@@ -467,7 +523,8 @@ export function reconcileRenodxWiki({
   const messages = [];
   const stats = { official: 0, download_url: 0, external: 0, unchanged: 0 };
 
-  for (const row of rows) {
+  for (const rawRow of rows) {
+    const row = applyUpstreamRowOverride(rawRow);
     const id = resolveId(row.name, lookups);
     if (row.notes) {
       messages.push({

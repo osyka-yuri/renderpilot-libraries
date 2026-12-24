@@ -3674,6 +3674,20 @@
       ]
     },
     {
+      "id": "call-of-duty-2",
+      "rules": [
+        {
+          "id": "steam-2630",
+          "kind": "steam_appid",
+          "value": "2630",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=2630&cc=us&l=english"
+          }
+        }
+      ]
+    },
+    {
       "id": "call-of-duty-advanced-warfare",
       "rules": [
         {

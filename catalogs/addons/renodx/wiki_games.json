@@ -353,6 +353,13 @@
     "id": "bulletstorm-full-clip-edition"
   },
   {
+    "name": "Call of Duty® 2",
+    "slug": "COD2",
+    "arch": "X86",
+    "status": "working",
+    "id": "call-of-duty-2"
+  },
+  {
     "name": "Call of Duty®: Modern Warfare® Remastered (2017)",
     "slug": "CODDX11",
     "arch": "X64",

@@ -917,7 +917,7 @@ test("committed RenoDX v2 manifest keeps DOOM Eternal on legoliamneeson snapshot
   assert.equal(doomEternal.availability, undefined);
   assert.equal(
     doomEternal.addon?.source,
-    "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64",
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom-eternal.addon64",
   );
   assert.deepEqual(
     doomEternal.guidance?.map(({ id }) => id),

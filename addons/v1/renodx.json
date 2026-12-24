@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T00:00:00Z",
+  "generated_at": "2026-12-24T00:00:00Z",
   "games": [
     {
       "id": "007-first-light",
@@ -428,7 +428,7 @@
       ],
       "addon": {
         "slug": "AssassinsCreedRogue",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-AssassinsCreedRogue.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-AssassinsCreedRogue.addon64"
       }
     },
     {
@@ -1055,6 +1055,23 @@
       }
     },
     {
+      "id": "call-of-duty-2",
+      "name": "Call of Duty® 2",
+      "architecture": "X86",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2630",
+          "tier": 100
+        }
+      ],
+      "addon": {
+        "slug": "COD2",
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-COD2.addon32"
+      }
+    },
+    {
       "id": "call-of-duty-modern-warfare-remastered-2017",
       "name": "Call of Duty®: Modern Warfare® Remastered (2017)",
       "architecture": "X64",
@@ -1068,7 +1085,7 @@
       ],
       "addon": {
         "slug": "CODDX11",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
       }
     },
     {
@@ -1085,7 +1102,7 @@
       ],
       "addon": {
         "slug": "CODWAW",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODWAW.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODWAW.addon32"
       }
     },
     {
@@ -1102,7 +1119,7 @@
       ],
       "addon": {
         "slug": "CODBLOPS",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODBLOPS.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODBLOPS.addon32"
       }
     },
     {
@@ -1119,7 +1136,7 @@
       ],
       "addon": {
         "slug": "CODMW3",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODMW3.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODMW3.addon64"
       }
     },
     {
@@ -1136,7 +1153,7 @@
       ],
       "addon": {
         "slug": "CODBLOPS2",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODBLOPS2.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODBLOPS2.addon32"
       }
     },
     {
@@ -1153,7 +1170,7 @@
       ],
       "addon": {
         "slug": "CODGHOSTS",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODGHOSTS.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODGHOSTS.addon64"
       }
     },
     {
@@ -1170,7 +1187,7 @@
       ],
       "addon": {
         "slug": "CODDX11",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
       }
     },
     {
@@ -1187,7 +1204,7 @@
       ],
       "addon": {
         "slug": "CODDX11",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODDX11.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64"
       }
     },
     {
@@ -1204,7 +1221,7 @@
       ],
       "addon": {
         "slug": "CODWW2",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODWW2.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODWW2.addon64"
       }
     },
     {
@@ -1221,7 +1238,7 @@
       ],
       "addon": {
         "slug": "CODColdWar",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-CODColdWar.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODColdWar.addon64"
       }
     },
     {
@@ -1868,7 +1885,7 @@
       ],
       "addon": {
         "slug": "doom-eternal",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-doom-eternal.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-doom-eternal.addon64"
       }
     },
     {
@@ -2466,7 +2483,7 @@
       ],
       "addon": {
         "slug": "gears5",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-gears5.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-gears5.addon64"
       }
     },
     {
@@ -4252,7 +4269,7 @@
       ],
       "addon": {
         "slug": "residentevil6",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-residentevil6.addon32"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-residentevil6.addon32"
       }
     },
     {
@@ -5289,7 +5306,7 @@
       ],
       "addon": {
         "slug": "skyrimse",
-        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot-20261221/renodx-skyrimse.addon64"
+        "source": "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-skyrimse.addon64"
       }
     },
     {

@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import { buildManifest } from "../../catalogs/addons/renodx/lib/build-manifest.mjs";
 import { extractMarkdownTables } from "../lib/wiki-markdown.mjs";
 import {
+  applyUpstreamRowOverride,
   getModsTableHeaderColumns,
   parseDeprecatedOfficialAssets,
   parseRenodxWikiRows,
@@ -1435,4 +1436,48 @@ test("reconcileRenodxWiki still prefers explicit active official URL over deprec
 
   assert.equal(result.stats.official, 1);
   assert.equal(result.wikiGames[0].slug, "active");
+});
+
+test("reconcileRenodxWiki corrects known broken CODDX11 wiki URLs only while exact broken URL is present", () => {
+  const brokenUrl =
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODDX11.addon64";
+  const expectedUrl =
+    "https://github.com/legoliamneeson/renodx/releases/download/snapshot/renodx-CODBLOPS2.addon32";
+  const brokenRow = parseRenodxWikiRows(`
+### Main
+| Name | Maintainer | Links | Status |
+| --- | --- | --- | --- |
+| Call of Duty®: Black Ops II | Lego Liam Neeson | [Snapshot](${brokenUrl}) | [:white_check_mark:](# "Avoiding multiplayer is strongly recommended in case of a potential ban!") |
+`)[0];
+
+  const reconciled = reconcileRenodxWiki({
+    rows: [brokenRow],
+    existingWiki: [
+      {
+        id: "call-of-duty-black-ops-ii",
+        name: "Call of Duty®: Black Ops II",
+        slug: "CODBLOPS2",
+        arch: "X86",
+      },
+    ],
+    overlay: {
+      "call-of-duty-black-ops-ii": {
+        download_url: expectedUrl,
+        game_target_ids: ["call-of-duty-black-ops-ii"],
+      },
+    },
+    officialAssets: new Set(),
+  });
+  assert.equal(reconciled.wikiGames[0].slug, "CODBLOPS2");
+  assert.equal(reconciled.wikiGames[0].arch, "X86");
+  assert.equal(reconciled.messages[0].profile_source, "CODBLOPS2");
+  assert.equal(reconciled.overlay["call-of-duty-black-ops-ii"].download_url, expectedUrl);
+
+  const fixedRow = {
+    ...brokenRow,
+    addonUrl: expectedUrl,
+    addonSlug: "CODBLOPS2",
+    arch: "X86",
+  };
+  assert.equal(applyUpstreamRowOverride(fixedRow), fixedRow);
 });
