@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-14.1",
+  "revision": "2026-12-23.1",
   "upstream": {
     "source": "optiscaler-wiki-compatibility-list",
-    "snapshot_revision": "2026-12-14",
-    "snapshot_sha256": "2130d6ad91e70ef575d183858fd79fdecbc6c8a923708de84226319bac5e5e85"
+    "snapshot_revision": "2026-12-23",
+    "snapshot_sha256": "992f0515a1c876a8369b9ccec58f203ba1f43f862665299b2208c751c4d6f277"
   },
   "entries": [
     {
@@ -18384,6 +18384,29 @@
           }
         }
       ],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ]
+    },
+    {
+      "id": "yakuza-kiwami-2",
+      "status": "working",
+      "identities": [
+        {
+          "kind": "steam_appid",
+          "value": "3717340"
+        }
+      ],
+      "declared_inputs": ["dlss2_plus", "fsr2_plus", "xess"],
+      "guidance": [],
       "variants": [
         {
           "proxy": {

@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "snapshot_sha256": "2130d6ad91e70ef575d183858fd79fdecbc6c8a923708de84226319bac5e5e85",
+  "snapshot_sha256": "992f0515a1c876a8369b9ccec58f203ba1f43f862665299b2208c751c4d6f277",
   "rows": [
     {
       "source_key": "luma_unreal:0001",
@@ -9094,7 +9094,15 @@
     },
     {
       "source_key": "main:0673",
-      "row_fingerprint": "8a46a4deeff4b1cd96ac4c463c66f018ece272b3a1b1716d8e1144960fae2d2d",
+      "row_fingerprint": "070c5ed162248d999c42dee83b9aa88b10f7f5d85d46b8ba503d4be92c52a583",
+      "disposition": {
+        "kind": "published",
+        "entry_id": "yakuza-kiwami-2"
+      }
+    },
+    {
+      "source_key": "main:0674",
+      "row_fingerprint": "db58cf76f4607ec309163fe27706786a8ce6f8c8c02ec65d9bc9ea65150da77a",
       "disposition": {
         "kind": "published",
         "entry_id": "yet-another-zombie-survivors"
@@ -9110,8 +9118,8 @@
       ]
     },
     {
-      "source_key": "main:0674",
-      "row_fingerprint": "33cdd3165d0dc6d9163d322f8880c6c3927b7f7cc452368f95089950340fb307",
+      "source_key": "main:0675",
+      "row_fingerprint": "d037ac257d6430ee710e191b4eb7c5efd441c0811ed9ed5880f716b7f4236afb",
       "disposition": {
         "kind": "published",
         "entry_id": "yooka-replaylee"
@@ -9127,8 +9135,8 @@
       ]
     },
     {
-      "source_key": "main:0675",
-      "row_fingerprint": "4e5ccfee32e94ea5775aa1ea978a55ee67f2268502f0359ae0006cfaf1c61307",
+      "source_key": "main:0676",
+      "row_fingerprint": "1715e52eaa595a459792362d4fc579cb789b29a29c102cd745fd070142331649",
       "disposition": {
         "kind": "published",
         "entry_id": "zenless-zone-zero"
@@ -9144,24 +9152,24 @@
       ]
     },
     {
-      "source_key": "main:0676",
-      "row_fingerprint": "4842ff9cc43a43832936dfd921eba566cb743ab795b2c88a82920d710158b136",
+      "source_key": "main:0677",
+      "row_fingerprint": "ad8074c74df95fe38fd82b613ff3a6814acd087c318dae1bfc0e0544cafca943",
       "disposition": {
         "kind": "published",
         "entry_id": "zombieville-usa-3d"
       }
     },
     {
-      "source_key": "main:0677",
-      "row_fingerprint": "304975a67de2126d7e88ecb2a23ae2ee8ba71afa59946e15355cf53c1b91decd",
+      "source_key": "main:0678",
+      "row_fingerprint": "5a72c5d9c25e41346298431f71161619763b12bd55974e524dc2f9dbd3655c3e",
       "disposition": {
         "kind": "published",
         "entry_id": "zoochosis"
       }
     },
     {
-      "source_key": "main:0678",
-      "row_fingerprint": "85fabf5db20be4d30b8d8d3ad81c5ac9cb0c3a971f75d586811d64b0f4939578",
+      "source_key": "main:0679",
+      "row_fingerprint": "fc51e06f5ed41cb259f1280880134bbb65ded1ea278bd56a136cf4a83f9dddcf",
       "disposition": {
         "kind": "published",
         "entry_id": "zouhri-the-cursed-blood-demo"

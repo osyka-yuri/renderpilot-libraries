@@ -13,11 +13,11 @@ import {
 import { createMatchRegistry } from "../../../../../scripts/lib/match-registry.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "../../../../..");
-const EXPECTED_PUBLISHED_ENTRY_COUNT = 707;
+const EXPECTED_PUBLISHED_ENTRY_COUNT = 708;
 const CURRENT_WIKI_SNAPSHOT = {
-  revision: "2026-12-14",
-  sha256: "2130d6ad91e70ef575d183858fd79fdecbc6c8a923708de84226319bac5e5e85",
-  rows: 724,
+  revision: "2026-12-23",
+  sha256: "992f0515a1c876a8369b9ccec58f203ba1f43f862665299b2208c751c4d6f277",
+  rows: 725,
 };
 const SHIFTED_MAIN_SOURCE_KEYS = [
   ...Array.from(
@@ -29,8 +29,12 @@ const SHIFTED_MAIN_SOURCE_KEYS = [
     (_, index) => `main:${String(505 + index).padStart(4, "0")}`,
   ),
   ...Array.from(
-    { length: 32 },
+    { length: 26 },
     (_, index) => `main:${String(647 + index).padStart(4, "0")}`,
+  ),
+  ...Array.from(
+    { length: 6 },
+    (_, index) => `main:${String(674 + index).padStart(4, "0")}`,
   ),
 ];
 const EXPECTED_REFRAMEWORK_FAMILY = [
@@ -985,7 +989,12 @@ test("current Wiki refresh preserves the verified ordinal rekey and exact Zero C
       `${sourceKey} must retain its exact post-rekey source binding`,
     );
   }
-  assert.equal(snapshotBySource.get("main:0678")?.title, "Zouhri: The Cursed Blood Demo");
+  assert.equal(snapshotBySource.get("main:0673")?.title, "Yakuza Kiwami 2");
+  assert.equal(snapshotBySource.get("main:0679")?.title, "Zouhri: The Cursed Blood Demo");
+  assert.deepEqual(
+    catalog.entries.find((entry) => entry.id === "yakuza-kiwami-2")?.identities,
+    [{ kind: "steam_appid", value: "3717340" }],
+  );
 
   const zero = entriesById.get("star-wars-zero-company");
   assert.deepEqual(zero, {

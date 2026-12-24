@@ -25782,6 +25782,20 @@
       ]
     },
     {
+      "id": "yakuza-kiwami-2",
+      "rules": [
+        {
+          "id": "steam-3717340",
+          "kind": "steam_appid",
+          "value": "3717340",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=3717340&cc=us&l=english"
+          }
+        }
+      ]
+    },
+    {
       "id": "yet-another-zombie-survivors",
       "rules": [
         {

@@ -1,8 +1,8 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-14.1",
+  "revision": "2026-12-23.1",
   "source": "optiscaler-wiki-compatibility-list",
-  "snapshot_sha256": "2130d6ad91e70ef575d183858fd79fdecbc6c8a923708de84226319bac5e5e85",
+  "snapshot_sha256": "992f0515a1c876a8369b9ccec58f203ba1f43f862665299b2208c751c4d6f277",
   "entries": [
     {
       "id": "007-first-light",
@@ -14537,8 +14537,27 @@
       "game_target_id": "xuan-yuan-sword-vii"
     },
     {
-      "id": "yet-another-zombie-survivors",
+      "id": "yakuza-kiwami-2",
       "source_ref": "main:0673",
+      "status": "working",
+      "declared_inputs": ["dlss2_plus", "fsr2_plus", "xess"],
+      "guidance": [],
+      "variants": [
+        {
+          "proxy": {
+            "kind": "automatic"
+          },
+          "ini_overrides": [],
+          "restricted_modules": [],
+          "optipatcher": "unspecified",
+          "prerequisite": "none"
+        }
+      ],
+      "game_target_id": "yakuza-kiwami-2"
+    },
+    {
+      "id": "yet-another-zombie-survivors",
+      "source_ref": "main:0674",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -14563,7 +14582,7 @@
     },
     {
       "id": "yooka-replaylee",
-      "source_ref": "main:0674",
+      "source_ref": "main:0675",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -14582,7 +14601,7 @@
     },
     {
       "id": "zenless-zone-zero",
-      "source_ref": "main:0675",
+      "source_ref": "main:0676",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "fsr2_plus"],
       "guidance": [],
@@ -14601,7 +14620,7 @@
     },
     {
       "id": "zombieville-usa-3d",
-      "source_ref": "main:0676",
+      "source_ref": "main:0677",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -14620,7 +14639,7 @@
     },
     {
       "id": "zoochosis",
-      "source_ref": "main:0677",
+      "source_ref": "main:0678",
       "status": "working",
       "declared_inputs": ["dlss2_plus"],
       "guidance": [],
@@ -14639,7 +14658,7 @@
     },
     {
       "id": "zouhri-the-cursed-blood-demo",
-      "source_ref": "main:0678",
+      "source_ref": "main:0679",
       "status": "working",
       "declared_inputs": ["dlss2_plus", "fsr2_plus"],
       "guidance": [],
