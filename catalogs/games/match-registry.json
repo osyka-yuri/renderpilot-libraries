@@ -6195,6 +6195,20 @@
       ]
     },
     {
+      "id": "denshattack",
+      "rules": [
+        {
+          "id": "steam-2524850",
+          "kind": "steam_appid",
+          "value": "2524850",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=2524850&cc=us&l=english"
+          }
+        }
+      ]
+    },
+    {
       "id": "derail-valley",
       "rules": [
         {
@@ -22680,6 +22694,20 @@
           "provenance": {
             "source": "optiscaler-reviewed-match",
             "locator": "catalogs/addons/optiscaler/compatibility/curated-games.json#the-persistence"
+          }
+        }
+      ]
+    },
+    {
+      "id": "the-plucky-squire",
+      "rules": [
+        {
+          "id": "steam-1627570",
+          "kind": "steam_appid",
+          "value": "1627570",
+          "provenance": {
+            "source": "steam-store-appdetails",
+            "locator": "https://store.steampowered.com/api/appdetails?appids=1627570&cc=us&l=english"
           }
         }
       ]

@@ -402,7 +402,23 @@
     "addon_file": "Luma-Persona 5 Royal.addon",
     "arch": "X64",
     "status": "working",
-    "game_target_ids": ["persona-5-royal"]
+    "game_target_ids": ["persona-5-royal"],
+    "guidance": [
+      {
+        "id": "luma.persona-5-royal.warning",
+        "kind": "warning",
+        "fallback_text": "This profile supports DLSS and FSR only; HDR is not currently supported."
+      }
+    ],
+    "wiki_note_reviews": [
+      {
+        "section": "completed",
+        "name": "Persona 5 Royal",
+        "fingerprint": "e2ac108a130b81ba5115e021b058687ed2a1a99fe4b23c998e9ce265dc02bcdd",
+        "disposition": "published",
+        "guidance_ids": ["luma.persona-5-royal.warning"]
+      }
+    ]
   },
   {
     "id": "prey-2017",
@@ -601,7 +617,16 @@
       "dlss_fsr": "unsupported",
       "hdr": "supported"
     },
-    "game_target_ids": ["abzu"]
+    "game_target_ids": ["abzu"],
+    "wiki_note_reviews": [
+      {
+        "section": "unreal",
+        "name": "Abzu",
+        "fingerprint": "6dd1c58df7768bb726e85b24d1b2987fd27617da4e87170504e1140fd97ccbd1",
+        "disposition": "omitted",
+        "reason": "Informative note summarizing ultrawide feature improvement; no client action needed."
+      }
+    ]
   },
   {
     "id": "ace-combat-7",
@@ -779,6 +804,20 @@
       "hdr": "supported"
     },
     "game_target_ids": ["ashen"]
+  },
+  {
+    "id": "atomic-heart",
+    "name": "Atomic Heart",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "unknown",
+      "hdr": "supported"
+    },
+    "game_target_ids": ["atomic-heart"]
   },
   {
     "id": "bloodstained-ritual-of-the-night",
@@ -1220,6 +1259,20 @@
     "game_target_ids": ["deadline-delivery"]
   },
   {
+    "id": "denshattack",
+    "name": "Denshattack",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "unknown",
+      "hdr": "supported"
+    },
+    "game_target_ids": ["denshattack"]
+  },
+  {
     "id": "desolate",
     "name": "DESOLATE",
     "asset": "Luma-Unreal_Engine.zip",
@@ -1519,6 +1572,24 @@
       }
     ],
     "game_target_ids": ["goat-simulator-3"]
+  },
+  {
+    "id": "grand-theft-auto-the-trilogy-the-definitive-edition",
+    "name": "Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas)",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "supported",
+      "hdr": "supported"
+    },
+    "game_target_ids": [
+      "grand-theft-auto-iii-definitive-edition",
+      "grand-theft-auto-san-andreas-definitive-edition",
+      "grand-theft-auto-vice-city-definitive-edition"
+    ]
   },
   {
     "id": "grounded",
@@ -2449,7 +2520,7 @@
       "dlss_fsr": "supported",
       "hdr": "supported"
     },
-    "wiki_aliases": ["Shenmue3"],
+    "wiki_aliases": ["Shenmue3", "Shenmue 3"],
     "game_target_ids": ["shenmue-3"]
   },
   {
@@ -2707,6 +2778,20 @@
       }
     ],
     "game_target_ids": ["supraland"]
+  },
+  {
+    "id": "system-shock-remake",
+    "name": "System Shock",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "unknown",
+      "hdr": "supported"
+    },
+    "game_target_ids": ["system-shock-remake"]
   },
   {
     "id": "tales-of-arise",
@@ -2979,6 +3064,20 @@
       "hdr": "supported"
     },
     "game_target_ids": ["the-pathless"]
+  },
+  {
+    "id": "the-plucky-squire",
+    "name": "The Plucky Squire",
+    "asset": "Luma-Unreal_Engine.zip",
+    "addon_file": "Luma-Unreal Engine.addon",
+    "arch": "X64",
+    "status": "working",
+    "profile": "unreal",
+    "features": {
+      "dlss_fsr": "supported",
+      "hdr": "supported"
+    },
+    "game_target_ids": ["the-plucky-squire"]
   },
   {
     "id": "the-sinking-city",
@@ -3988,11 +4087,11 @@
     "asset": "Luma-Unreal_Engine.zip",
     "addon_file": "Luma-Unreal Engine.addon",
     "arch": "X64",
-    "status": "construction",
+    "status": "working",
     "profile": "unreal",
     "features": {
       "dlss_fsr": "experimental",
-      "hdr": "unknown"
+      "hdr": "supported"
     },
     "guidance": [
       {
@@ -4005,7 +4104,7 @@
       {
         "section": "unreal",
         "name": "Borderlands 3",
-        "fingerprint": "db92d62dae823df14a46b34105a90264f876f6b8dca2cc10ccd3fb70c686c1d7",
+        "fingerprint": "98f15f0384b9eb5d5c5483e923f508cd4620f142043e8514c8fce3792630ed20",
         "disposition": "published",
         "guidance_ids": ["luma.borderlands-3.warning"]
       }

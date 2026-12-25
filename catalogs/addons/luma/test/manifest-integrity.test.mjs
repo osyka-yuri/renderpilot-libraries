@@ -49,7 +49,7 @@ test("manifest integrity - committed Luma v1 document is well-formed and interna
   assert.ok(Array.isArray(manifest.games), "Manifest should have a games array");
   assert.ok(manifest.games.length > 0, "Manifest should have at least one game");
   assert.equal(manifest.schema_version, 1);
-  assert.equal(manifest.games.length, 220);
+  assert.equal(manifest.games.length, 227);
   assert.match(manifest.generated_at, /^\d{4}-\d{2}-\d{2}T00:00:00Z$/);
   assert.match(manifest.minimum_reshade_version, /^\d+\.\d+\.\d+$/);
   assert.equal("host" in manifest, false);
@@ -277,6 +277,41 @@ test("manifest integrity - committed Luma v1 document is well-formed and interna
   assert.ok(watchDogs2, "Watch Dogs 2 must be published");
   assert.equal(watchDogs2.status, "working");
   assert.equal(watchDogs2.guidance[0].id, "luma.watch-dogs-2.game_setting");
+
+  const persona5Royal = manifest.games.find((title) => title.id === "persona-5-royal");
+  assert.ok(persona5Royal, "Persona 5 Royal must be published");
+  assert.equal(persona5Royal.guidance[0].id, "luma.persona-5-royal.warning");
+
+  for (const gtaId of [
+    "grand-theft-auto-iii-definitive-edition",
+    "grand-theft-auto-san-andreas-definitive-edition",
+    "grand-theft-auto-vice-city-definitive-edition",
+  ]) {
+    const gta = manifest.games.find((title) => title.id === gtaId);
+    assert.ok(gta, `${gtaId} must be published`);
+    assert.equal(gta.profile, "unreal");
+    assert.deepEqual(gta.features, { dlss_fsr: "supported", hdr: "supported" });
+  }
+
+  const borderlands3 = manifest.games.find((title) => title.id === "borderlands-3");
+  assert.ok(borderlands3, "Borderlands 3 must be published");
+  assert.equal(borderlands3.status, "working");
+  assert.deepEqual(borderlands3.features, { dlss_fsr: "experimental", hdr: "supported" });
+  assert.equal(borderlands3.guidance[0].id, "luma.borderlands-3.warning");
+
+  for (const [id, appid, expectedFeatures] of [
+    ["atomic-heart", "668580", { dlss_fsr: "unknown", hdr: "supported" }],
+    ["denshattack", "2524850", { dlss_fsr: "unknown", hdr: "supported" }],
+    ["system-shock-remake", "482400", { dlss_fsr: "unknown", hdr: "supported" }],
+    ["the-plucky-squire", "1627570", { dlss_fsr: "supported", hdr: "supported" }],
+  ]) {
+    const entry = manifest.games.find((title) => title.id === id);
+    assert.ok(entry, `${id} must be published`);
+    assert.equal(entry.profile, "unreal");
+    assert.equal(entry.status, "working");
+    assert.deepEqual(entry.features, expectedFeatures);
+    assert.deepEqual(entry.match, [{ kind: "steam_appid", value: appid, tier: 100 }]);
+  }
 
   const seen = new Map();
   const payloadByAsset = new Map();

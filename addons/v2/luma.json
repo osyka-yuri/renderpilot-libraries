@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-20T00:00:00Z",
+  "generated_at": "2026-12-25T00:00:00Z",
   "minimum_reshade_version": "6.7.0",
   "games": [
     {
@@ -693,7 +693,14 @@
         "release_asset": "Luma-Persona_5_Royal.zip",
         "addon_file": "Luma-Persona 5 Royal.addon"
       },
-      "profile": "game"
+      "profile": "game",
+      "guidance": [
+        {
+          "id": "luma.persona-5-royal.warning",
+          "kind": "warning",
+          "fallback_text": "This profile supports DLSS and FSR only; HDR is not currently supported."
+        }
+      ]
     },
     {
       "id": "prey-2017",
@@ -1253,6 +1260,28 @@
       }
     },
     {
+      "id": "atomic-heart",
+      "name": "Atomic Heart",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "668580",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
       "id": "bloodstained-ritual-of-the-night",
       "name": "Bloodstained: Ritual of the Night",
       "architecture": "X64",
@@ -1780,6 +1809,28 @@
       ]
     },
     {
+      "id": "denshattack",
+      "name": "Denshattack",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "2524850",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
       "id": "desolate",
       "name": "DESOLATE",
       "architecture": "X64",
@@ -2163,6 +2214,72 @@
           "fallback_text": "In the game settings, use: High AA."
         }
       ]
+    },
+    {
+      "id": "grand-theft-auto-iii-definitive-edition",
+      "name": "Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas)",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1546970",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "grand-theft-auto-san-andreas-definitive-edition",
+      "name": "Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas)",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1547000",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "grand-theft-auto-vice-city-definitive-edition",
+      "name": "Grand Theft Auto: The Trilogy – The Definitive Edition (III, Vice City, San Andreas)",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1546990",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      }
     },
     {
       "id": "grounded",
@@ -3676,6 +3793,28 @@
       ]
     },
     {
+      "id": "system-shock-remake",
+      "name": "System Shock",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "482400",
+          "tier": 100
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "unknown",
+        "hdr": "supported"
+      }
+    },
+    {
       "id": "tales-of-arise",
       "name": "Tales of Arise",
       "architecture": "X64",
@@ -4021,6 +4160,28 @@
           "kind": "exe_name",
           "value": "Pathless.exe",
           "tier": 70
+        }
+      ],
+      "package": {
+        "release_asset": "Luma-Unreal_Engine.zip",
+        "addon_file": "Luma-Unreal Engine.addon"
+      },
+      "profile": "unreal",
+      "features": {
+        "dlss_fsr": "supported",
+        "hdr": "supported"
+      }
+    },
+    {
+      "id": "the-plucky-squire",
+      "name": "The Plucky Squire",
+      "architecture": "X64",
+      "status": "working",
+      "match": [
+        {
+          "kind": "steam_appid",
+          "value": "1627570",
+          "tier": 100
         }
       ],
       "package": {
@@ -5413,7 +5574,7 @@
       "id": "borderlands-3",
       "name": "Borderlands 3",
       "architecture": "X64",
-      "status": "construction",
+      "status": "working",
       "match": [
         {
           "kind": "steam_appid",
@@ -5428,7 +5589,7 @@
       "profile": "unreal",
       "features": {
         "dlss_fsr": "experimental",
-        "hdr": "unknown"
+        "hdr": "supported"
       },
       "guidance": [
         {

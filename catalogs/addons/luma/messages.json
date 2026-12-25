@@ -914,6 +914,22 @@
       }
     },
     {
+      "id": "luma.persona-5-royal.warning",
+      "fallback_text": "This profile supports DLSS and FSR only; HDR is not currently supported.",
+      "kind": "warning",
+      "context": "guidance.warning",
+      "translations": {
+        "de": "Dieses Profil unterstützt nur DLSS und FSR; HDR wird derzeit nicht unterstützt.",
+        "es": "Este perfil solo admite DLSS y FSR; HDR no es compatible actualmente.",
+        "fr": "Ce profil prend en charge uniquement le DLSS et le FSR ; le HDR n’est pas pris en charge actuellement.",
+        "ja": "このプロファイルは DLSS と FSR のみをサポートしており、現在 HDR には対応していません。",
+        "pt-BR": "Este perfil é compatível apenas com DLSS e FSR; HDR não é compatível no momento.",
+        "ru": "Этот профиль поддерживает только DLSS и FSR; HDR сейчас не поддерживается.",
+        "zh-Hans": "此配置文件仅支持 DLSS 和 FSR，目前不支持 HDR。",
+        "zh-Hant": "此設定檔僅支援 DLSS 和 FSR，目前不支援 HDR。"
+      }
+    },
+    {
       "id": "luma.predecessor.compatibility",
       "fallback_text": "Blocked by Easy Anti-Cheat.",
       "kind": "compatibility",
