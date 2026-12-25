@@ -16,7 +16,7 @@ import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 
 import { repoRoot } from "./catalog.mjs";
-import { UsageError, generatedAtFromEnv } from "./lib/common.mjs";
+import { UsageError } from "./lib/common.mjs";
 import { parseCliArgs, wantsHelp } from "./lib/cli-args.mjs";
 import { runCliMain } from "./lib/cli-main.mjs";
 import { appendGithubOutput } from "./lib/github-actions.mjs";
@@ -35,6 +35,7 @@ import {
   DETECT_KIND,
   detectReshadeStableUpdate,
   probeAddon,
+  resolveReshadeSourceDateEpoch,
 } from "./lib/upstream/reshade.mjs";
 
 const SOURCES_REL = path.join("scripts", "lib", "reshade-sources.mjs");
@@ -139,7 +140,7 @@ async function reportStatus({
   });
 }
 
-async function applyUpdate(version, { dryRun }) {
+async function applyUpdate(version, { dryRun, lastModified = null }) {
   const nextUrl = buildStableAddonUrl(version);
   const previous = currentStableVersion();
 
@@ -163,8 +164,10 @@ async function applyUpdate(version, { dryRun }) {
     console.log(`Updated ${SOURCES_REL} (${previousUrl} → ${nextUrl})`);
   }
 
-  // Same UTC-midnight contract as every manifest generator.
-  const epoch = String(Math.floor(Date.parse(generatedAtFromEnv()) / 1000));
+  // Same UTC-midnight contract as every manifest generator, pinned to the
+  // installer's Last-Modified date when available so daily bot re-runs stay
+  // byte-identical until a newer release is published.
+  const epoch = resolveReshadeSourceDateEpoch({ lastModified });
   const env = { SOURCE_DATE_EPOCH: epoch };
   console.log(`Regenerating manifests with SOURCE_DATE_EPOCH=${epoch}...`);
 
@@ -218,7 +221,7 @@ async function applyExplicitVersion(version, { dryRun, currentVersion }) {
   });
 
   console.log(`Safety probe OK for ${version} (HTTP ${probe.status})`);
-  await applyUpdate(version, { dryRun });
+  await applyUpdate(version, { dryRun, lastModified: probe.lastModified ?? null });
 }
 
 async function main(args) {
@@ -253,7 +256,10 @@ async function main(args) {
     return;
   }
 
-  await applyUpdate(detection.preferredVersion, { dryRun: args.dryRun });
+  await applyUpdate(detection.preferredVersion, {
+    dryRun: args.dryRun,
+    lastModified: detection.probe?.lastModified ?? null,
+  });
 }
 
 runCliMain({

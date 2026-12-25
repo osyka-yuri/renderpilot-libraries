@@ -8,7 +8,7 @@ import {
   parseStableAddonUrl,
 } from "../reshade-sources.mjs";
 import { githubHeaders } from "../github.mjs";
-import { errorMessage } from "../common.mjs";
+import { errorMessage, generatedAtFromEnv, parseSourceDateEpoch } from "../common.mjs";
 import {
   DEFAULT_TIMEOUT_MS,
   HttpStatusError,
@@ -217,16 +217,45 @@ function detectionResult({
   return Object.freeze(result);
 }
 
+export function resolveReshadeSourceDateEpoch({
+  lastModified = null,
+  env = process.env,
+} = {}) {
+  if (parseSourceDateEpoch(env) !== null) {
+    return String(Math.floor(Date.parse(generatedAtFromEnv(env)) / 1000));
+  }
+  if (typeof lastModified === "string" && lastModified.trim() !== "") {
+    const parsedMs = Date.parse(lastModified);
+    if (Number.isFinite(parsedMs) && parsedMs >= 0) {
+      const utcDate = new Date(parsedMs).toISOString().slice(0, 10);
+      return String(Math.floor(Date.parse(`${utcDate}T00:00:00Z`) / 1000));
+    }
+  }
+  return String(Math.floor(Date.parse(generatedAtFromEnv(env)) / 1000));
+}
+
 export async function probeAddon(version, options = {}) {
   const fetchFn = options.fetchFn ?? globalThis.fetch;
   const timeoutMs = options.timeoutMs ?? DEFAULT_TIMEOUT_MS;
   const url = buildStableAddonUrl(version);
   try {
-    const probe = await probeUrl(url, { fetchFn, timeoutMs, method: "HEAD" });
+    const probe = await probeUrl(url, {
+      fetchFn,
+      timeoutMs,
+      method: "HEAD",
+      includeLastModified: true,
+    });
     return { url, version, ...probe };
   } catch (error) {
     if (error instanceof UpstreamNetworkError) {
-      return { url, version, ok: false, status: 0, networkError: error.message };
+      return {
+        url,
+        version,
+        ok: false,
+        status: 0,
+        lastModified: null,
+        networkError: error.message,
+      };
     }
     throw error;
   }
@@ -289,7 +318,11 @@ export async function detectReshadeStableUpdate(options = {}) {
           preferredVersion: version,
           url: probe.url,
           sources,
-          probe: { status: probe.status, ok: true },
+          probe: {
+            status: probe.status,
+            ok: true,
+            lastModified: probe.lastModified ?? null,
+          },
           detail: `stable ${version} is available (current pin ${currentVersion})`,
         });
       }

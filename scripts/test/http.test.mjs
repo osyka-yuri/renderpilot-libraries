@@ -107,6 +107,23 @@ test("probeUrl marks redirectOk 3xx with Location as ok", async () => {
   assert.equal(result.ok, true);
   assert.equal(result.status, 302);
   assert.equal(result.location, "https://cdn.example.test/file");
+  assert.equal(Object.hasOwn(result, "lastModified"), false);
+});
+
+test("probeUrl surfaces Last-Modified only when requested", async () => {
+  const fetchFn = async () =>
+    new Response(null, {
+      status: 200,
+      headers: { "Last-Modified": "Sat, 19 Dec 2026 15:09:30 GMT" },
+    });
+
+  const result = await probeUrl("https://example.test/setup.exe", {
+    fetchFn,
+    includeLastModified: true,
+  });
+  assert.equal(result.ok, true);
+  assert.equal(result.status, 200);
+  assert.equal(result.lastModified, "Sat, 19 Dec 2026 15:09:30 GMT");
 });
 
 test("probeUrl cancels response body", async () => {

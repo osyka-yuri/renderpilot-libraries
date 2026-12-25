@@ -73,7 +73,7 @@ jobs:
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ secrets.BOT_GITHUB_TOKEN || secrets.GITHUB_TOKEN }}
-          branch: chore/reshade-stable-${{ steps.detect.outputs.version }}
+          branch: chore/reshade-stable
           delete-branch: true
           commit-message: "chore(reshade): bump stable to ${{ steps.detect.outputs.version }}"
           title: "chore(reshade): bump stable to ${{ steps.detect.outputs.version }}"

@@ -107,7 +107,7 @@ export function addCaseInsensitiveUnique(out, value) {
 
 const SOURCE_DATE_EPOCH = "SOURCE_DATE_EPOCH";
 
-function parseSourceDateEpoch(env) {
+export function parseSourceDateEpoch(env) {
   if (!Object.hasOwn(env, SOURCE_DATE_EPOCH)) {
     return null;
   }

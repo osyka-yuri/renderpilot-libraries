@@ -34,6 +34,7 @@ import {
   extractVersionsFromHomepage,
   latestVersionFromTagsPayload,
   newerCandidatesDescending,
+  resolveReshadeSourceDateEpoch,
   versionsFromTagsPayload,
   RESHADE_HOME_URL,
   RESHADE_TAGS_URL,
@@ -153,12 +154,19 @@ function jsonResponse(body, status = 200) {
   };
 }
 
-function headResponse(status) {
+function headResponse(status, headerMap = {}) {
+  const normalized = new Map(
+    Object.entries(headerMap).map(([key, value]) => [key.toLowerCase(), value]),
+  );
   return {
     ok: status >= 200 && status < 300,
     status,
     statusText: status === 200 ? "OK" : "Error",
-    headers: emptyHeaders(),
+    headers: {
+      get(name) {
+        return normalized.get(name.toLowerCase()) ?? null;
+      },
+    },
     json: async () => {
       throw new Error("no body");
     },
@@ -219,10 +227,13 @@ test("detectReshadeStableUpdate reports up_to_date when pin matches upstream", a
 });
 
 test("detectReshadeStableUpdate reports update_available when newer Addon is live", async () => {
+  const lastModified = "Sat, 19 Dec 2026 15:09:30 GMT";
   const fetchFn = mockFetch({
     [`GET ${RESHADE_TAGS_URL}`]: jsonResponse([{ name: "v6.7.4" }]),
     [`GET ${RESHADE_HOME_URL}`]: jsonResponse(`Version 6.7.4`),
-    [`HEAD ${buildStableAddonUrl("6.7.4")}`]: headResponse(200),
+    [`HEAD ${buildStableAddonUrl("6.7.4")}`]: headResponse(200, {
+      "Last-Modified": lastModified,
+    }),
   });
 
   const result = await detectReshadeStableUpdate({
@@ -233,6 +244,40 @@ test("detectReshadeStableUpdate reports update_available when newer Addon is liv
   assert.equal(result.kind, DETECT_KIND.updateAvailable);
   assert.equal(result.preferredVersion, "6.7.4");
   assert.equal(result.url, buildStableAddonUrl("6.7.4"));
+  assert.equal(result.probe?.lastModified, lastModified);
+});
+
+test("resolveReshadeSourceDateEpoch pins UTC midnight from Last-Modified and respects env override", () => {
+  const dec19Epoch = String(Date.UTC(2026, 11, 19) / 1000);
+  const dec10Epoch = String(Date.UTC(2026, 11, 10) / 1000);
+
+  assert.equal(
+    resolveReshadeSourceDateEpoch({
+      lastModified: "Sat, 19 Dec 2026 15:09:30 GMT",
+      env: {},
+    }),
+    dec19Epoch,
+  );
+  assert.equal(
+    resolveReshadeSourceDateEpoch({
+      lastModified: "Sat, 19 Dec 2026 15:09:30 GMT",
+      env: { SOURCE_DATE_EPOCH: String(Date.UTC(2026, 11, 10, 14, 30) / 1000) },
+    }),
+    dec10Epoch,
+  );
+  assert.throws(() =>
+    resolveReshadeSourceDateEpoch({
+      lastModified: "Sat, 19 Dec 2026 15:09:30 GMT",
+      env: { SOURCE_DATE_EPOCH: "not-a-number" },
+    }),
+  );
+
+  const fallbackEpoch = resolveReshadeSourceDateEpoch({
+    lastModified: "not-a-date",
+    env: {},
+  });
+  assert.match(fallbackEpoch, /^\d+$/);
+  assert.equal(Number(fallbackEpoch) % 86400, 0);
 });
 
 test("detectReshadeStableUpdate picks intermediate live Addon when newest is pending", async () => {

@@ -223,11 +223,11 @@ jobs:
         uses: peter-evans/create-pull-request@3ffccacd46053766916f087ce41d627c0b8cf2d1 # v8.1.3
         with:
           token: ${{ secrets.GITHUB_TOKEN }}
-          branch: chore/xiph-source-${{ github.run_id }}
+          branch: ${{ inputs.exceptional_rebuild && format('chore/xiph-source-rebuild-{0}', github.run_id) || 'chore/xiph-source' }}
           base: ${{ github.event.repository.default_branch }}
           delete-branch: true
-          commit-message: "chore(libraries): refresh Xiph source build"
-          title: "chore(libraries): refresh Xiph Vorbis/Ogg source build"
+          commit-message: "${{ inputs.exceptional_rebuild && format('chore(libraries): rebuild Xiph source pair {0}', inputs.pair) || 'chore(libraries): refresh Xiph source build' }}"
+          title: "${{ inputs.exceptional_rebuild && format('chore(libraries): rebuild Xiph source pair {0}', inputs.pair) || 'chore(libraries): refresh Xiph Vorbis/Ogg source build' }}"
           body: |
             Reproducible MSVC C17 builds from reviewed stable Vorbis/Ogg
             history. Upstream code ran in an isolated read-only build job.

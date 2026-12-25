@@ -161,8 +161,8 @@ export async function fetchWithTimeout(url, options = {}) {
 }
 
 /**
- * HEAD/GET probe that returns `{ ok, status, url, location? }` without
- * reading the body. Network failures throw `UpstreamNetworkError`.
+ * HEAD/GET probe that returns `{ ok, status, url, location?, lastModified? }`
+ * without reading the body. Network failures throw `UpstreamNetworkError`.
  *
  * Modes:
  * - default: HEAD (or caller-chosen method), `ok` when response.ok
@@ -170,7 +170,13 @@ export async function fetchWithTimeout(url, options = {}) {
  *   as ok (used for nightly.link, which 404s HEAD)
  */
 export async function probeUrl(url, options = {}) {
-  const { redirectOk = false, method, redirect, ...rest } = options;
+  const {
+    redirectOk = false,
+    includeLastModified = false,
+    method,
+    redirect,
+    ...rest
+  } = options;
 
   const response = await fetchWithTimeout(url, {
     method: method ?? (redirectOk ? "GET" : "HEAD"),
@@ -192,6 +198,9 @@ export async function probeUrl(url, options = {}) {
     // probes intentionally omit it.
     if (redirectOk) {
       result.location = location;
+    }
+    if (includeLastModified) {
+      result.lastModified = response.headers?.get?.("last-modified") ?? null;
     }
     return result;
   } finally {
